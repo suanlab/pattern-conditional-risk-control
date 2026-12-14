@@ -158,6 +158,23 @@ SUBMISSION_TEX = next((p for p in (Path("paper/ecml/main.tex"), Path("paper/main
                       Path("paper/ecml/main.tex"))
 
 
+
+def commit_order_check(label, earlier, later):
+    """A protocol-before-run claim is checkable only where the development history is present.
+
+    Outside it (the supplementary archive, the public clean export) the check is reported as
+    skipped, not counted as passed.
+    """
+    import subprocess as _s
+    have = Path(".git").exists() and all(
+        _s.run(["git", "cat-file", "-e", f"{c}^{{commit}}"], capture_output=True).returncode == 0
+        for c in (earlier, later))
+    if not have:
+        print(f"NOTE: commit-order check skipped (history not present): {label}")
+        return
+    chk_bool(label, _s.run(["git", "merge-base", "--is-ancestor", earlier, later],
+                           capture_output=True).returncode == 0)
+
 def sub_has(*needles):
     """Assert the SUBMITTED build states these, not just the neutral master.
 
@@ -1353,9 +1370,7 @@ def main() -> int:
     # ---------- conditional rules (research/breakthrough/t1, protocol 97f6564) ----------
     T1D = Path("research/breakthrough/t1")
     if (T1D / "t1_decisions.json").exists():
-        chk_bool("t1: protocol committed before the script (97f6564 before 4c4bf90)",
-                 subprocess.run(["git", "merge-base", "--is-ancestor", "97f6564", "4c4bf90"], capture_output=True).returncode == 0
-                 if Path(".git").exists() else True)
+        commit_order_check("t1: protocol committed before the script (97f6564 before 4c4bf90)", "97f6564", "4c4bf90")
         td = json.loads((T1D / "t1_decisions.json").read_text())
         chk_bool("t1: H1 held, H2 failed, V held, kill fired", td["H1"] and not td["H2"] and td["V"] and td["kill"])
         pr, ca = td["primary"], td["canonical"]
@@ -1649,9 +1664,7 @@ def main() -> int:
     # ---------- outcome-dependent mechanisms and pattern-record correctness (protocol_natural_y.json) ----------
     ny = load(C / "natural_y_decisions.json")
     if ny:
-        chk_bool("natural_y: protocol frozen before the scripts (commit order)",
-                 subprocess.run(["git", "merge-base", "--is-ancestor", "0901829", "84cc09a"], capture_output=True).returncode == 0
-                 if Path(".git").exists() else True)
+        commit_order_check("natural_y: protocol frozen before the scripts (commit order)", "0901829", "84cc09a")
         chk_bool("natural_y: Y1, Y2 and C1 hold", ny["Y1"] and ny["Y2"] and ny["C1"])
         e1 = ny["exp1"]; h_ = e1["hmeq"]
         chk_bool("natural_y: decisions match the stored runs", all(
@@ -1689,9 +1702,7 @@ def main() -> int:
     nd = load(C / "natural_prereg_decisions.json")
     if nd:
         pn = json.loads(Path("results/protocol_natural.json").read_text())
-        chk_bool("natural: protocol frozen before the models (commit order)",
-                 subprocess.run(["git", "merge-base", "--is-ancestor", "b5b98d8", "HEAD"], capture_output=True).returncode == 0
-                 if Path(".git").exists() else True)
+        commit_order_check("natural: protocol frozen before the models (commit order)", "b5b98d8", "HEAD")
         chk_bool("natural: decisions recomputed from the stored runs match", all(
             nd["datasets"][n_]["true_max"] == json.loads((C / f"u1_natural_{n_}.json").read_text())["cells"]["s1.0_a0.10"]["true"]["violation_rate_max"]
             for n_ in pn["datasets"]))

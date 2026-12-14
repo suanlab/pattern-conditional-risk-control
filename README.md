@@ -10,8 +10,9 @@ decision rules and amendments; the development history in which each protocol wa
 committed before its run is not part of this export.
 
 `scripts/verify_v2_numbers.py` checks every reported quantity against the stored
-artifacts. Without the manuscript it runs every artifact check and skips the checks of
-the paper's text (it prints a note saying so).
+artifacts. Here it runs every artifact check and skips, with a note for each, the checks
+of the paper's text and of the commit order of protocols and runs, which need the manuscript
+and the development history.
 
 ## Reproduce
 
