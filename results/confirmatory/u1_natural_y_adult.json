@@ -1,0 +1,563 @@
+{
+ "_note": "Outcome-dependent missingness learned from real data (results/protocol_natural_y.json, exp. 1).",
+ "patterns": [
+  [],
+  [
+   "native-country"
+  ],
+  [
+   "workclass",
+   "occupation"
+  ],
+  [
+   "workclass",
+   "occupation",
+   "native-country"
+  ]
+ ],
+ "train_pattern_freq": [
+  36198,
+  641,
+  2184,
+  40
+ ],
+ "n_pool_complete": 9024,
+ "cells": {
+  "s1.0_a0.10": {
+   "n_pool": 9024,
+   "draws": 1000,
+   "naive": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9999999999999999,
+    "records_used_mean": 4195.128
+   },
+   "xo": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.998502900053599,
+    "records_used_mean": 300.57933333333335
+   },
+   "full": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9998410781628977,
+    "records_used_mean": 304.4456666666667
+   },
+   "est_q95": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9999999999999999,
+    "records_used_mean": 1371.6906666666666
+   },
+   "gamma": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.970129717007581,
+    "records_used_mean": 300.57933333333335
+   },
+   "xo_G1.25": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9890052757819476,
+    "records_used_mean": 300.57933333333335
+   },
+   "xo_G1.5": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9783679137577337,
+    "records_used_mean": 300.57933333333335
+   },
+   "xo_G2": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.966680499145615,
+    "records_used_mean": 300.57933333333335
+   },
+   "xo_G3": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9636212552824058,
+    "records_used_mean": 300.57933333333335
+   },
+   "marginal": {
+    "frac_patterns_truly_over_mean": 0.0
+   },
+   "pattern_probs": [
+    0.9297,
+    0.0164,
+    0.0529,
+    0.001
+   ],
+   "delta_y": [
+    0.0,
+    -0.05357634088822949,
+    -0.5654551783364454,
+    -0.912829960054319
+   ],
+   "gamma_m": [
+    1.0,
+    1.0550375311955733,
+    1.7602488275319086,
+    2.491363024371719
+   ],
+   "tipping_gamma": 1.0
+  },
+  "s1.0_a0.05": {
+   "n_pool": 9024,
+   "draws": 1000,
+   "naive": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9637971523719727,
+    "records_used_mean": 4194.499
+   },
+   "xo": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9670210680449941,
+    "records_used_mean": 301.12733333333335
+   },
+   "full": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9736485222835995,
+    "records_used_mean": 305.2266666666667
+   },
+   "est_q95": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9759278446249591,
+    "records_used_mean": 1372.2666666666667
+   },
+   "gamma": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.122,
+    "coverage": 0.9570839889865647,
+    "records_used_mean": 301.12733333333335
+   },
+   "xo_G1.25": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9644284686172108,
+    "records_used_mean": 301.12733333333335
+   },
+   "xo_G1.5": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9634032347728605,
+    "records_used_mean": 301.12733333333335
+   },
+   "xo_G2": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0006666666666666666,
+    "coverage": 0.9603116957559491,
+    "records_used_mean": 301.12733333333335
+   },
+   "xo_G3": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.32866666666666666,
+    "coverage": 0.9353192061312087,
+    "records_used_mean": 301.12733333333335
+   },
+   "marginal": {
+    "frac_patterns_truly_over_mean": 0.0
+   },
+   "pattern_probs": [
+    0.9297,
+    0.0164,
+    0.0529,
+    0.001
+   ],
+   "delta_y": [
+    0.0,
+    -0.05357634088822949,
+    -0.5654551783364454,
+    -0.912829960054319
+   ],
+   "gamma_m": [
+    1.0,
+    1.0550375311955733,
+    1.7602488275319086,
+    2.491363024371719
+   ],
+   "tipping_gamma": 1.0
+  },
+  "s2.0_a0.10": {
+   "n_pool": 9024,
+   "draws": 1000,
+   "naive": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 1.0,
+    "records_used_mean": 4020.126
+   },
+   "xo": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6573333333333333,
+    "coverage": 0.24662888246082315,
+    "records_used_mean": 36.03633333333333
+   },
+   "full": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6629999999999999,
+    "coverage": 0.23342650191195088,
+    "records_used_mean": 36.985
+   },
+   "est_q95": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 1.0,
+    "records_used_mean": 1259.222
+   },
+   "gamma": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6666666666666666,
+    "coverage": 0.22595814143071336,
+    "records_used_mean": 36.03633333333333
+   },
+   "xo_G1.25": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6666666666666666,
+    "coverage": 0.2259481265468106,
+    "records_used_mean": 36.03633333333333
+   },
+   "xo_G1.5": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6666666666666666,
+    "coverage": 0.22590472871656522,
+    "records_used_mean": 36.03633333333333
+   },
+   "xo_G2": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6696666666666666,
+    "coverage": 0.22361731993985565,
+    "records_used_mean": 36.03633333333333
+   },
+   "xo_G3": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.9486666666666667,
+    "coverage": 0.034738749720347344,
+    "records_used_mean": 36.03633333333333
+   },
+   "marginal": {
+    "frac_patterns_truly_over_mean": 0.0
+   },
+   "pattern_probs": [
+    0.8912,
+    0.0246,
+    0.0818,
+    0.0025
+   ],
+   "delta_y": [
+    0.0,
+    -0.10715268177645898,
+    -1.1309103566728909,
+    -1.825659920108638
+   ],
+   "gamma_m": [
+    1.0,
+    1.1131041922312503,
+    3.0984759348274586,
+    6.206889719206599
+   ],
+   "tipping_gamma": 1.0
+  },
+  "s2.0_a0.05": {
+   "n_pool": 9024,
+   "draws": 1000,
+   "naive": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9809693931407462,
+    "records_used_mean": 4020.355
+   },
+   "xo": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6686666666666667,
+    "coverage": 0.22429188110672327,
+    "records_used_mean": 35.876333333333335
+   },
+   "full": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6699999999999999,
+    "coverage": 0.22339636089463974,
+    "records_used_mean": 36.868
+   },
+   "est_q95": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.0,
+    "coverage": 0.9830607501385356,
+    "records_used_mean": 1259.0383333333334
+   },
+   "gamma": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.6836666666666668,
+    "coverage": 0.2141150434476092,
+    "records_used_mean": 35.876333333333335
+   },
+   "xo_G1.25": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.7583333333333333,
+    "coverage": 0.16356698536213657,
+    "records_used_mean": 35.876333333333335
+   },
+   "xo_G1.5": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 0.9573333333333333,
+    "coverage": 0.028870297643266093,
+    "records_used_mean": 35.876333333333335
+   },
+   "xo_G2": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 1.0,
+    "coverage": 0.0,
+    "records_used_mean": 35.876333333333335
+   },
+   "xo_G3": {
+    "violation_rate_per_pattern": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "violation_rate_max": 0.0,
+    "conditional_violation_rate_max": 0.0,
+    "abstain_rate_mean": 1.0,
+    "coverage": 0.0,
+    "records_used_mean": 35.876333333333335
+   },
+   "marginal": {
+    "frac_patterns_truly_over_mean": 0.0
+   },
+   "pattern_probs": [
+    0.8912,
+    0.0246,
+    0.0818,
+    0.0025
+   ],
+   "delta_y": [
+    0.0,
+    -0.10715268177645898,
+    -1.1309103566728909,
+    -1.825659920108638
+   ],
+   "gamma_m": [
+    1.0,
+    1.1131041922312503,
+    3.0984759348274586,
+    6.206889719206599
+   ],
+   "tipping_gamma": 1.0
+  }
+ }
+}

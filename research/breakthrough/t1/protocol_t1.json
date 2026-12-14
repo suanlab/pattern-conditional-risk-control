@@ -1,0 +1,31 @@
+{
+ "_comment": "T1 confirmatory protocol, frozen BEFORE the experiment script was written or run. Prior contact: an exploratory probe (research/breakthrough/probes/probe_a_conditional.py) on the nine canonical datasets only, with MARGINAL calibration and four arms (box, unconditional mean+-sd, conditional set, conditional-mean margin); it found the conditional set +7.4 points over the box and +2.4 over the conditional-mean margin. The four primary datasets below were not used by the probe; they were used in earlier, unrelated experiments (pattern replication; natural-missingness transplant), never with any conditional rule.",
+ "frozen_on": "2026-11-17",
+ "question": "Does a completion set that uses the observed features (conditional interval for the hidden additive contribution sum) certify more than (a) the best rule without a completion set and (b) a Baghi-style conditional rule, under per-pattern calibration, while keeping each pattern's risk within budget?",
+ "datasets_primary": {
+  "covertype": "models/extra; pool = all 10,000 held-out records",
+  "support2": "models/extra; pool = the 749 naturally complete held-out records",
+  "hmeq": "models/extra; pool = the 670 naturally complete held-out records",
+  "bank_nat": "models/extra; pool = the 6,162 naturally complete held-out records"
+ },
+ "datasets_secondary": "the nine canonical datasets (models/), same design; secondary because the exploratory probe used them",
+ "design": "resampling as in scripts/run_u1_pattern_validity.py: the pool is the population (pattern risks known); calibration halves of floor(n_pool/2) records drawn i.i.d. with replacement, 1000 draws per cell, shared by all arms (paired); MCAR patterns: the first 20 of pat.sample_patterns(RandomState(700000 + k), d, k); missing rates 0.30 and 0.50 (k = max(1, floor(r d))), alpha 0.10 and 0.05, delta 0.05; a cell is skipped if floor(n_pool/2) is below the Clopper-Pearson floor; per-pattern calibration by the paper's fixed-sequence walk (Clopper-Pearson, delta) on each grid from the most to the least conservative point",
+ "nuisances": "Gaussian moments (mean, covariance) of the per-feature contribution vector, fitted on the training split only; for the three natural-missingness datasets on the naturally complete training records only; covertype on a 20,000-record training subsample (seed 0)",
+ "arms": {
+  "box": "the paper's marginal quantile box (101-point tau grid)",
+  "margin_global": "median imputation, certify if |f(x_hat)| > t (101 points, t from 1.5 max |f| on training to 0)",
+  "margin_sd": "median imputation, certify if |f(x_hat)| > c * sum_{j in M} sd_j (101 points, c from 20 to 0)",
+  "margin_asym": "the paper's asymmetric margin rule (101 points, c from 20 to 0)",
+  "cmean": "conditional-mean plug-in z = base + m(x_O), certify sign(z) if |z| > t (101 points, t as margin_global)",
+  "cavg": "completion-averaged probability p = E[sigmoid(base + T)], T ~ N(m(x_O), s^2) by 20-node Gauss-Hermite; certify 1{p > 0.5} if max(p, 1-p) >= lambda (101 points, lambda from 1 to 0.5); the analogue of Baghi 2026's RouteCert-Risk",
+  "cond": "conditional interval base + m(x_O) +- q * s, certify if it lies on one side of 0 (101 points, q from 8 to 0)"
+ },
+ "metrics": "per cell and arm, averaged over 1000 draws and the 20 patterns: certified fraction of the pool under the pattern at the selected grid point (0 if the walk abstains everywhere); per-pattern violation rate Pr(true pool risk at the selection > alpha); R2 = 1 - s^2 / Var(T)",
+ "decision_rules": {
+  "H1": "cond minus the per-cell best of {margin_global, margin_sd, margin_asym} (an envelope, conservative for cond): the mean over the four primary datasets of each dataset's mean gain over its feasible cells is >= 2.9 points AND the dataset gain is positive on at least 3 of the 4 datasets",
+  "H2": "cond minus the per-cell best of {cmean, cavg}: mean over primary datasets >= 2.0 points AND positive on at least 3 of 4",
+  "V": "cond: largest per-pattern violation rate <= 0.0707 (delta plus three Monte-Carlo standard errors at 1000 draws) in every primary cell",
+  "kill": "if the H2 mean is below 1.0 point, the paper does not claim that the completion SET adds anything over conditional imputation; it reports 'use the observed features + per-pattern calibration' instead"
+ },
+ "reporting": "all arms, all cells, primary and secondary datasets, whatever the outcome; the outcome of every rule is stated as held or failed"
+}

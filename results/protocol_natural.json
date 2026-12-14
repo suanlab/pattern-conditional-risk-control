@@ -1,0 +1,53 @@
+{
+ "_comment": "Pre-registered BEFORE training any model on these datasets and BEFORE running scripts/run_u1_natural.py on them. Prior contact with the data: a survey (2026-10-16) computed, for each candidate, the held-out pool of naturally complete records, the number and frequency of natural patterns, the AUC of 'incomplete vs complete' from always-observed columns, and a gradient-boosting proxy for the fraction of class-1 decisions. No NAM was trained, no box, certificate or risk was computed, and run_u1_natural.py was not run on any of them.",
+ "frozen_on": "2026-10-16",
+ "question": "Under missingness mechanisms learned from real incomplete records on datasets never analysed before, (i) does per-pattern calibration with the true ratio keep every pattern's risk within budget, (ii) does the MCAR procedure (every complete calibration record under pattern m) fail, and (iii) does a single marginal walk leave patterns over budget more often than per-pattern calibration?",
+ "design": "scripts/run_u1_natural.py unchanged, as for adult and sick: natural patterns read before encoding; patterns in >= 0.1% of training records kept; mechanism P(M = m | always-observed features) learned on the training records by multinomial logistic regression and transplanted onto the naturally complete held-out records (population, risks known); slopes of the learned mechanism scaled by 1.0 (learned strength) and 2.0; 1000 i.i.d. redraws of the calibration half; delta = 0.05",
+ "datasets": {
+  "support2": "SUPPORT2 (OpenML 46860), target hospdead; src/data._support2_frame (drop list SUPPORT2_DROP; records missing scoma/meanbp/hrt/resp/temp/sod/crea removed); missable alb, bili, pafi, ph, wblc",
+  "hmeq": "HMEQ (OpenML 46483), target bad; src/data._hmeq_frame (records missing value/clage/clno/job/reason removed); missable debtinc, derog, delinq, mortdue, yoj, ninq",
+  "bank_nat": "bank marketing (OpenML 1461), target Class == '2'; src/data._bank_nat_frame ('unknown' in job/education/contact is missing; poutcome 'unknown' kept as a value; duration kept, as distributed); missable job, education, contact"
+ },
+ "datasets_contingent": {
+  "heloc_nat": "FICO HELOC from the official CSV only (data/heloc_dataset_v1.csv; the OpenML copy is a third-party mirror of a licence-gated file); src/data._heloc_nat_frame; included only if the CSV is obtained before the other three datasets are run"
+ },
+ "excluded": "surveyed and rejected before any model was trained: small pools (hepatitis, horse-colic, credit-approval, mammographic, house-votes, chronic kidney disease, Pima, 4-site heart disease, pbc, soybean and others, <= 168 complete held-out records); rare positive class (Give-Me-Some-Credit, kick, polish bankruptcy, Census-Income-KDD); duplicates of sick (OpenML 57, 1000); SpeedDating (dependent rows, 279 patterns, 3 always-observed columns)",
+ "training": "scripts/train_extra_models.py into models/extra, seed 0, canonical identifiable recipe as in that script; 100 epochs at batch 256 when the training split has <= 10000 records (support2, hmeq, heloc_nat), 30 epochs at batch 2048 otherwise (bank_nat), as for sick and covertype",
+ "inclusion_rule": "a dataset is analysed only if its NAM is non-degenerate: the fraction of held-out records with full-information decision 1 lies in [0.05, 0.95] (the rule of protocol_mar.json); a dataset that fails is reported as excluded with its fraction",
+ "primary_cell": {
+  "slope": 1.0,
+  "alpha": 0.1
+ },
+ "cells": {
+  "slopes": [
+   1.0,
+   2.0
+  ],
+  "alphas": [
+   0.1,
+   0.05
+  ]
+ },
+ "decision_rules": {
+  "P1_true_max": 0.0707,
+  "P1": "true-ratio arm: largest per-pattern violation rate <= 0.0707 (delta plus three Monte-Carlo standard errors at 1000 redraws) on every included dataset at the primary cell -- a check of Prop. 2(i)",
+  "P2_naive_fail": 0.1,
+  "P2": "naive arm (MCAR procedure): some pattern has violation rate > 0.10 at the primary cell on at least half of the included datasets; if this fails the paper reports that the MCAR procedure was robust to these mechanisms",
+  "P3": "on every included dataset at the primary cell, the marginal arm's mean fraction of patterns truly over budget exceeds the true-ratio arm's mean per-pattern violation rate"
+ },
+ "secondary": [
+  "coverage of the true-ratio arm against the naive arm (cost of reweighting)",
+  "records kept after rejection and abstention rates",
+  "estimated-ratio arms (est_max, est_q95) and the betting arms (web, wcrc)",
+  "slope 2.0 and alpha = 0.05 cells",
+  "TV distance of each estimated ratio"
+ ],
+ "reporting": "every included and excluded dataset is reported; results enter the paper as pre-registered (App. natural) next to adult and sick, which were not pre-registered",
+ "amendments": [
+  {
+   "date": "2026-10-17",
+   "change": "run_u1_natural.py looked up each training record's pattern with its missable columns in data order but labelled patterns with sorted indices; when the missable columns are not in ascending column order (support2, hmeq) no record matched and the script crashed before computing any risk. Keys are now sorted. No design change; adult, sick and bank_nat (ascending columns) are unaffected bit for bit.",
+   "results_seen_before": "bank_nat only (all risks zero); support2 and hmeq had produced no output"
+  }
+ ]
+}

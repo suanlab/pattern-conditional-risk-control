@@ -1,0 +1,443 @@
+{
+  "_missing_rate": 0.1,
+  "_seeds": [
+    0,
+    1,
+    2
+  ],
+  "_n_mc": 64,
+  "datasets": {
+    "breast_cancer": {
+      "XGBoost": {
+        "acc_missing": 0.9385964912280702,
+        "flip_rate": 0.07017543859649122,
+        "hyperparameters": {
+          "n_estimators": 500,
+          "max_depth": 6,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.967032967032967,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.9532163742690059,
+        "flip_rate": 0.07602339181286549,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.978021978021978,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.9502923976608186,
+        "flip_rate": 0.06432748538011696,
+        "hyperparameters": {
+          "n_estimators": 500,
+          "max_depth": 6,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.978021978021978,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.9298245614035087,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.947 of samples)",
+        "cert_coverage": 0.9385964912280702,
+        "abst_acc": 0.9378306878306878
+      }
+    },
+    "credit": {
+      "XGBoost": {
+        "acc_missing": 0.6733333333333333,
+        "flip_rate": 0.32833333333333337,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.75,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.715,
+        "flip_rate": 0.3233333333333333,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.775,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.7066666666666667,
+        "flip_rate": 0.30166666666666664,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.8,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.7266666666666667,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.720 of samples)",
+        "cert_coverage": 0.7166666666666667,
+        "abst_acc": 0.7998826291079811
+      }
+    },
+    "adult": {
+      "XGBoost": {
+        "acc_missing": 0.8198041423550687,
+        "flip_rate": 0.157505032927287,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.8701215611004478,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.862797283925342,
+        "flip_rate": 0.09287883440816187,
+        "hyperparameters": {
+          "n_estimators": 500,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.872552783109405,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.8588733067185315,
+        "flip_rate": 0.09376599447231038,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.8702495201535508,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.8526631862694919,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.937 of samples)",
+        "cert_coverage": 0.935203193776231,
+        "abst_acc": 0.8732145901737866
+      }
+    },
+    "heart_disease": {
+      "XGBoost": {
+        "acc_missing": 0.7704918032786884,
+        "flip_rate": 0.14207650273224046,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.8163265306122449,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.7650273224043715,
+        "flip_rate": 0.11475409836065574,
+        "hyperparameters": {
+          "n_estimators": 500,
+          "max_depth": 3,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.8367346938775511,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.7814207650273225,
+        "flip_rate": 0.11475409836065574,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.03,
+          "val_accuracy": 0.8367346938775511,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.8251366120218578,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.885 of samples)",
+        "cert_coverage": 0.8524590163934427,
+        "abst_acc": 0.8657454890788224
+      }
+    },
+    "diabetes": {
+      "XGBoost": {
+        "acc_missing": 0.6406926406926406,
+        "flip_rate": 0.34848484848484845,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.03,
+          "val_accuracy": 0.7235772357723578,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.7316017316017316,
+        "flip_rate": 0.2597402597402597,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.03,
+          "val_accuracy": 0.7154471544715447,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.7467532467532468,
+        "flip_rate": 0.30735930735930733,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.03,
+          "val_accuracy": 0.7317073170731707,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.7510822510822511,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.721 of samples)",
+        "cert_coverage": 0.7337662337662337,
+        "abst_acc": 0.7847740006262516
+      }
+    },
+    "spambase": {
+      "XGBoost": {
+        "acc_missing": 0.8537821208830981,
+        "flip_rate": 0.16286644951140064,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 3,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.9565217391304348,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.9174809989142236,
+        "flip_rate": 0.10170104958378574,
+        "hyperparameters": {
+          "n_estimators": 500,
+          "max_depth": 6,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.9605978260869565,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.9363011219688744,
+        "flip_rate": 0.1020629750271444,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.9660326086956522,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.9370249728555917,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.881 of samples)",
+        "cert_coverage": 0.8896127397756062,
+        "abst_acc": 0.9532044235983171
+      }
+    },
+    "phoneme": {
+      "XGBoost": {
+        "acc_missing": 0.732963305581252,
+        "flip_rate": 0.46592661116250383,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.03,
+          "val_accuracy": 0.9109826589595376,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.8063521430773974,
+        "flip_rate": 0.47733580018501387,
+        "hyperparameters": {
+          "n_estimators": 500,
+          "max_depth": 9,
+          "learning_rate": 0.1,
+          "val_accuracy": 0.9144508670520232,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.7884674683934628,
+        "flip_rate": 0.5183472093740363,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.03,
+          "val_accuracy": 0.915606936416185,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.7659574468085107,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.669 of samples)",
+        "cert_coverage": 0.6753006475485662,
+        "abst_acc": 0.8812915848096217
+      }
+    },
+    "ilpd": {
+      "XGBoost": {
+        "acc_missing": 0.7008547008547009,
+        "flip_rate": 0.20512820512820515,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.7446808510638298,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.7407407407407408,
+        "flip_rate": 0.2820512820512821,
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 3,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.7446808510638298,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.6809116809116809,
+        "flip_rate": 0.24501424501424504,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.03,
+          "val_accuracy": 0.7553191489361702,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.6980056980056979,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.726 of samples)",
+        "cert_coverage": 0.7549857549857549,
+        "abst_acc": 0.7592727343287636
+      }
+    },
+    "cylinder_bands": {
+      "XGBoost": {
+        "acc_missing": 0.8117283950617283,
+        "flip_rate": 0.19444444444444442,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 9,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.8160919540229885,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "LightGBM": {
+        "acc_missing": 0.8333333333333334,
+        "flip_rate": 0.1697530864197531,
+        "hyperparameters": {
+          "n_estimators": 1000,
+          "max_depth": 3,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.8275862068965517,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "CatBoost": {
+        "acc_missing": 0.79320987654321,
+        "flip_rate": 0.17901234567901236,
+        "hyperparameters": {
+          "n_estimators": 500,
+          "max_depth": 6,
+          "learning_rate": 0.3,
+          "val_accuracy": 0.8505747126436781,
+          "tuned": true,
+          "n_configs": 15
+        }
+      },
+      "Ours": {
+        "acc_missing": 0.7870370370370371,
+        "flip_rate": 0.0,
+        "flip_rate_is_measured": false,
+        "flip_rate_scope": "certified subset only (0.769 of samples)",
+        "cert_coverage": 0.7314814814814815,
+        "abst_acc": 0.8691080914220045
+      }
+    }
+  },
+  "_summary": {
+    "XGBoost": {
+      "mean_acc": 0.7713607703631756,
+      "mean_flip": 0.23054898514675048
+    },
+    "LightGBM": {
+      "mean_acc": 0.8139499920295719,
+      "mean_flip": 0.210841237321679
+    },
+    "CatBoost": {
+      "mean_acc": 0.804766281182646,
+      "mean_flip": 0.2140344808148328
+    },
+    "Ours": {
+      "mean_acc": 0.8081553813500681,
+      "mean_flip": 0.0
+    }
+  }
+}

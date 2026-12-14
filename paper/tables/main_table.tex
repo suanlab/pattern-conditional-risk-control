@@ -1,0 +1,15 @@
+\begin{tabular}{l l c l r r r r}
+\toprule
+Model / set construction & Set & Sound? & Set validity & CertCov & Risk UCB & MissAcc & In-box flip \\
+\midrule
+NAM + Q10--Q90 (uncalibrated default) & fixed quantile box & yes & none & 80.9\% & 0.092 & 80.8\% & 0 (certified) \\
+Risk box calibrated, robustness-first ($\rho$$\geq$0.8) & LTT-calibrated box & yes & P(risk$\leq$$\alpha$)$\geq$1-$\delta$ & 80.3\% & 0.092 & -- & 0 (certified) \\
+Risk box calibrated, risk-first (no floor) & LTT-calibrated box & yes & P(risk$\leq$$\alpha$)$\geq$1-$\delta$ & 94.1\% & 0.102 & -- & 0 (certified) \\
+Risk box robust, 9/9 feasible & LTT, worst over mechanisms & yes & P(risk$\leq$$\alpha$ for all $\mu$)$\geq$1-$\delta$ & 84.3\% & 0.101 & -- & 0 (certified) \\
+EBM (interactions=0) & fixed quantile box & yes & none & 83.0\% & -- & 82.1\% & 0 (certified) \\
+Spline GAM & fixed quantile box & yes & none & 74.6\% & -- & 82.5\% & 0 (certified) \\
+XGBoost (tuned) & native NaN (no set) & no & none & n/a & n/a & 77.1\% & $\geq$23.1\% (all) \\
+LightGBM (tuned) & native NaN (no set) & no & none & n/a & n/a & 81.4\% & $\geq$21.1\% (all) \\
+CatBoost (tuned) & native NaN (no set) & no & none & n/a & n/a & 80.5\% & $\geq$21.4\% (all) \\
+\bottomrule
+\end{tabular}

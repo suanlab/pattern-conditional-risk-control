@@ -1,0 +1,14 @@
+{
+ "support2": {
+  "frac_decision_1": 0.144358407079646,
+  "non_degenerate": true
+ },
+ "hmeq": {
+  "frac_decision_1": 0.16462841015992474,
+  "non_degenerate": true
+ },
+ "bank_nat": {
+  "frac_decision_1": 0.17007630211213093,
+  "non_degenerate": true
+ }
+}

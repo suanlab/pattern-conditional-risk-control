@@ -1,0 +1,105 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_k": 4,
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_datasets_loop_worse": 5,
+  "datasets": {
+    "adult": {
+      "R_step0": 0.07975435005117708,
+      "R_loop": 0.07975435005117708,
+      "cov_step0": 1.0,
+      "cov_loop": 1.0,
+      "promoted_err": 0.0,
+      "tau_hat": 0.5,
+      "R_loop_max_over_seeds": 0.08454452405322416,
+      "exceeds_alpha_any_seed": false
+    },
+    "spambase": {
+      "R_step0": 0.012581344902386115,
+      "R_loop": 0.012581344902386115,
+      "cov_step0": 1.0,
+      "cov_loop": 1.0,
+      "promoted_err": 0.0,
+      "tau_hat": 0.5,
+      "R_loop_max_over_seeds": 0.015184381778741865,
+      "exceeds_alpha_any_seed": false
+    },
+    "heart_disease": {
+      "R_step0": 0.03225806451612903,
+      "R_loop": 0.03225806451612903,
+      "cov_step0": 0.6129032258064516,
+      "cov_loop": 1.0,
+      "promoted_err": 0.0,
+      "tau_hat": 0.35,
+      "R_loop_max_over_seeds": 0.0967741935483871,
+      "exceeds_alpha_any_seed": false
+    },
+    "credit": {
+      "R_step0": 0.038,
+      "R_loop": 0.068,
+      "cov_step0": 0.73,
+      "cov_loop": 1.0,
+      "promoted_err": 3.0,
+      "tau_hat": 0.4,
+      "R_loop_max_over_seeds": 0.13,
+      "exceeds_alpha_any_seed": true
+    },
+    "breast_cancer": {
+      "R_step0": 0.021052631578947368,
+      "R_loop": 0.021052631578947368,
+      "cov_step0": 0.9929824561403509,
+      "cov_loop": 1.0,
+      "promoted_err": 0.0,
+      "tau_hat": 0.5,
+      "R_loop_max_over_seeds": 0.03508771929824561,
+      "exceeds_alpha_any_seed": false
+    },
+    "diabetes": {
+      "R_step0": 0.02077922077922078,
+      "R_loop": 0.04415584415584416,
+      "cov_step0": 0.4337662337662337,
+      "cov_loop": 1.0,
+      "promoted_err": 1.8,
+      "tau_hat": 0.2,
+      "R_loop_max_over_seeds": 0.11688311688311688,
+      "exceeds_alpha_any_seed": true
+    },
+    "phoneme": {
+      "R_step0": 0.041035120147874304,
+      "R_loop": 0.17412199630314235,
+      "cov_step0": 0.31127541589648794,
+      "cov_loop": 1.0,
+      "promoted_err": 72.0,
+      "tau_hat": 0.4,
+      "R_loop_max_over_seeds": 0.18299445471349354,
+      "exceeds_alpha_any_seed": true
+    },
+    "ilpd": {
+      "R_step0": 0.023728813559322035,
+      "R_loop": 0.06101694915254237,
+      "cov_step0": 0.5152542372881356,
+      "cov_loop": 1.0,
+      "promoted_err": 2.2,
+      "tau_hat": 0.35,
+      "R_loop_max_over_seeds": 0.13559322033898305,
+      "exceeds_alpha_any_seed": true
+    },
+    "cylinder_bands": {
+      "R_step0": 0.025925925925925925,
+      "R_loop": 0.029629629629629627,
+      "cov_step0": 0.825925925925926,
+      "cov_loop": 1.0,
+      "promoted_err": 0.2,
+      "tau_hat": 0.2,
+      "R_loop_max_over_seeds": 0.07407407407407407,
+      "exceeds_alpha_any_seed": false
+    }
+  }
+}

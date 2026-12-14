@@ -1,0 +1,3211 @@
+{
+ "_protocol": "results/protocol_decisive.json",
+ "_ckpt_dir": "models/seeds/s1",
+ "cells": {
+  "r0.10_a0.10": {
+   "adult": {
+    "k_missing": 1,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.9540634595701126,
+     "risk": 0.00736949846468782,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 1.0,
+     "risk": 0.023950870010235416,
+     "feasible_seeds": 5,
+     "rho": 0.0,
+     "n_degenerate_seeds": 5
+    },
+    "margin_global": {
+     "cov": 1.0,
+     "risk": 0.023950870010235416,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 1.0,
+     "risk": 0.023950870010235416,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.8745957011258956,
+     "risk": 0.0012282497441146367,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 5,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.9791757049891541,
+     "risk": 0.01735357917570499,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 1.0,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": 0.0,
+     "n_degenerate_seeds": 5
+    },
+    "margin_global": {
+     "cov": 1.0,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 1.0,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.5783080260303688,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 1,
+    "d": 13,
+    "quantile_floor": {
+     "cov": 0.8387096774193548,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": 0.764,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8774193548387098,
+     "risk": 0.03225806451612903,
+     "feasible_seeds": 5,
+     "rho": 0.6639999999999999,
+     "n_degenerate_seeds": 1
+    },
+    "margin_global": {
+     "cov": 0.8193548387096774,
+     "risk": 0.03225806451612903,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.8774193548387098,
+     "risk": 0.03225806451612903,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.7806451612903226,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 2,
+    "d": 20,
+    "quantile_floor": {
+     "cov": 0.784,
+     "risk": 0.04,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.876,
+     "risk": 0.06,
+     "feasible_seeds": 5,
+     "rho": 0.13999999999999999,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.8540000000000001,
+     "risk": 0.07,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.89,
+     "risk": 0.08,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.544,
+     "risk": 0.01,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 3,
+    "d": 30,
+    "quantile_floor": {
+     "cov": 0.9473684210526315,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 1.0,
+     "risk": 0.017543859649122806,
+     "feasible_seeds": 5,
+     "rho": 0.017999999999999995,
+     "n_degenerate_seeds": 4
+    },
+    "margin_global": {
+     "cov": 1.0,
+     "risk": 0.017543859649122806,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 1.0,
+     "risk": 0.017543859649122806,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.8245614035087719,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 1,
+    "d": 8,
+    "quantile_floor": {
+     "cov": 0.8727272727272727,
+     "risk": 0.025974025974025976,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9792207792207792,
+     "risk": 0.07792207792207792,
+     "feasible_seeds": 5,
+     "rho": 0.07999999999999999,
+     "n_degenerate_seeds": 2
+    },
+    "margin_global": {
+     "cov": 0.9506493506493505,
+     "risk": 0.07792207792207792,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.9662337662337663,
+     "risk": 0.07792207792207792,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.6961038961038961,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 1,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.7597042513863216,
+     "risk": 0.022181146025878003,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9142329020332717,
+     "risk": 0.12199630314232902,
+     "feasible_seeds": 5,
+     "rho": 0.14600000000000002,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.8587800369685766,
+     "risk": 0.11275415896487985,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.866543438077634,
+     "risk": 0.11460258780036968,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.7094269870609982,
+     "risk": 0.0073937153419593345,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 1,
+    "d": 10,
+    "quantile_floor": {
+     "cov": 0.8474576271186441,
+     "risk": 0.01694915254237288,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.945762711864407,
+     "risk": 0.06779661016949153,
+     "feasible_seeds": 5,
+     "rho": 0.158,
+     "n_degenerate_seeds": 1
+    },
+    "margin_global": {
+     "cov": 0.9254237288135594,
+     "risk": 0.06779661016949153,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.9457627118644067,
+     "risk": 0.06779661016949153,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.5627118644067796,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 3,
+    "d": 37,
+    "quantile_floor": {
+     "cov": 0.8555555555555555,
+     "risk": 0.037037037037037035,
+     "feasible_seeds": 5,
+     "rho": 0.53,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9111111111111111,
+     "risk": 0.05555555555555555,
+     "feasible_seeds": 5,
+     "rho": 0.382,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.9,
+     "risk": 0.037037037037037035,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.8962962962962961,
+     "risk": 0.037037037037037035,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.28518518518518515,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.10_a0.05": {
+   "adult": {
+    "k_missing": 1,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.9540634595701126,
+     "risk": 0.00736949846468782,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 1.0,
+     "risk": 0.023950870010235416,
+     "feasible_seeds": 5,
+     "rho": 0.0,
+     "n_degenerate_seeds": 5
+    },
+    "margin_global": {
+     "cov": 1.0,
+     "risk": 0.023950870010235416,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 1.0,
+     "risk": 0.023950870010235416,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.8526100307062437,
+     "risk": 0.0008188331627430911,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 5,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.9791757049891541,
+     "risk": 0.01735357917570499,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 1.0,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": 0.0,
+     "n_degenerate_seeds": 5
+    },
+    "margin_global": {
+     "cov": 1.0,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 1.0,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.4351409978308026,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 1,
+    "d": 13,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 2,
+    "d": 20,
+    "quantile_floor": {
+     "cov": 0.77,
+     "risk": 0.04,
+     "feasible_seeds": 5,
+     "rho": 0.548,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7859999999999999,
+     "risk": 0.05,
+     "feasible_seeds": 5,
+     "rho": 0.386,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.6900000000000001,
+     "risk": 0.05,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.75,
+     "risk": 0.04,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.49000000000000005,
+     "risk": 0.01,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 3,
+    "d": 30,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 1,
+    "d": 8,
+    "quantile_floor": {
+     "cov": 0.7896103896103897,
+     "risk": 0.012987012987012988,
+     "feasible_seeds": 5,
+     "rho": 0.7620000000000001,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7896103896103897,
+     "risk": 0.012987012987012988,
+     "feasible_seeds": 5,
+     "rho": 0.7620000000000001,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.6337662337662338,
+     "risk": 0.012987012987012988,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.7844155844155843,
+     "risk": 0.025974025974025976,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.6103896103896104,
+     "risk": 0.0,
+     "feasible_seeds": 4,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 1,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.7597042513863216,
+     "risk": 0.022181146025878003,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8166358595194085,
+     "risk": 0.04436229205175601,
+     "feasible_seeds": 5,
+     "rho": 0.308,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.699815157116451,
+     "risk": 0.051756007393715345,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.7075785582255083,
+     "risk": 0.053604436229205174,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.6576709796672827,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 1,
+    "d": 10,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 3,
+    "d": 37,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.10_a0.02": {
+   "adult": {
+    "k_missing": 1,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.9540634595701126,
+     "risk": 0.00736949846468782,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9772773797338792,
+     "risk": 0.016786079836233366,
+     "feasible_seeds": 5,
+     "rho": 0.21199999999999997,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.9450562947799386,
+     "risk": 0.016376663254861822,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.9620470829068578,
+     "risk": 0.017400204708290685,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.7905424769703173,
+     "risk": 0.00020470829068577277,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 5,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.9783080260303688,
+     "risk": 0.01735357917570499,
+     "feasible_seeds": 5,
+     "rho": 0.508,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9891540130151844,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": 0.30599999999999994,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.977006507592191,
+     "risk": 0.019522776572668113,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.9800433839479392,
+     "risk": 0.019522776572668113,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.24555314533622558,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 1,
+    "d": 13,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 2,
+    "d": 20,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 3,
+    "d": 30,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 1,
+    "d": 8,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 1,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.7426987060998151,
+     "risk": 0.009242144177449169,
+     "feasible_seeds": 5,
+     "rho": 0.634,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7426987060998151,
+     "risk": 0.009242144177449169,
+     "feasible_seeds": 5,
+     "rho": 0.634,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.5486136783733826,
+     "risk": 0.022181146025878003,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.5434380776340111,
+     "risk": 0.02033271719038817,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.6229205175600739,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 1,
+    "d": 10,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 3,
+    "d": 37,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.30_a0.10": {
+   "adult": {
+    "k_missing": 4,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.8133060388945752,
+     "risk": 0.013101330603889457,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 1.0,
+     "risk": 0.08679631525076766,
+     "feasible_seeds": 5,
+     "rho": 0.0,
+     "n_degenerate_seeds": 5
+    },
+    "margin_global": {
+     "cov": 1.0,
+     "risk": 0.08679631525076766,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 1.0,
+     "risk": 0.08679631525076766,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.3324053224155578,
+     "risk": 0.00040941658137154553,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 17,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.8889370932754881,
+     "risk": 0.015184381778741865,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9995661605206074,
+     "risk": 0.06073752711496746,
+     "feasible_seeds": 5,
+     "rho": 0.017999999999999995,
+     "n_degenerate_seeds": 4
+    },
+    "margin_global": {
+     "cov": 0.9995661605206074,
+     "risk": 0.06073752711496746,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.9956616052060738,
+     "risk": 0.06073752711496746,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0008676789587852495,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 3,
+    "d": 13,
+    "quantile_floor": {
+     "cov": 0.6193548387096774,
+     "risk": 0.03225806451612903,
+     "feasible_seeds": 5,
+     "rho": 0.532,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7419354838709676,
+     "risk": 0.0967741935483871,
+     "feasible_seeds": 5,
+     "rho": 0.322,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.7419354838709677,
+     "risk": 0.12903225806451613,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.7741935483870968,
+     "risk": 0.0967741935483871,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.22580645161290325,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 6,
+    "d": 20,
+    "quantile_floor": {
+     "cov": 0.41,
+     "risk": 0.03,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.5780000000000001,
+     "risk": 0.07,
+     "feasible_seeds": 5,
+     "rho": 0.21600000000000003,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.51,
+     "risk": 0.08,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.518,
+     "risk": 0.07,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.033999999999999996,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 9,
+    "d": 30,
+    "quantile_floor": {
+     "cov": 0.7263157894736842,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9929824561403509,
+     "risk": 0.03508771929824561,
+     "feasible_seeds": 5,
+     "rho": 0.08,
+     "n_degenerate_seeds": 2
+    },
+    "margin_global": {
+     "cov": 0.9894736842105264,
+     "risk": 0.03508771929824561,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.982456140350877,
+     "risk": 0.03508771929824561,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.24210526315789474,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 2,
+    "d": 8,
+    "quantile_floor": {
+     "cov": 0.7324675324675325,
+     "risk": 0.03896103896103896,
+     "feasible_seeds": 5,
+     "rho": 0.516,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7610389610389611,
+     "risk": 0.03896103896103896,
+     "feasible_seeds": 5,
+     "rho": 0.45600000000000007,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.7532467532467533,
+     "risk": 0.06493506493506493,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.7558441558441559,
+     "risk": 0.07792207792207792,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.42597402597402595,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 1,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.7597042513863216,
+     "risk": 0.022181146025878003,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9142329020332717,
+     "risk": 0.12199630314232902,
+     "feasible_seeds": 5,
+     "rho": 0.14600000000000002,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.8587800369685766,
+     "risk": 0.11275415896487985,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.866543438077634,
+     "risk": 0.11460258780036968,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.7094269870609982,
+     "risk": 0.0073937153419593345,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 3,
+    "d": 10,
+    "quantile_floor": {
+     "cov": 0.5728813559322034,
+     "risk": 0.01694915254237288,
+     "feasible_seeds": 5,
+     "rho": 0.506,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.6542372881355932,
+     "risk": 0.05084745762711865,
+     "feasible_seeds": 5,
+     "rho": 0.396,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.6644067796610169,
+     "risk": 0.06779661016949153,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.6677966101694915,
+     "risk": 0.05084745762711865,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.03389830508474577,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 11,
+    "d": 37,
+    "quantile_floor": {
+     "cov": 0.3555555555555555,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7185185185185186,
+     "risk": 0.07407407407407407,
+     "feasible_seeds": 5,
+     "rho": 0.24,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.7518518518518518,
+     "risk": 0.1111111111111111,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.6777777777777778,
+     "risk": 0.1111111111111111,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.30_a0.05": {
+   "adult": {
+    "k_missing": 4,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.8133060388945752,
+     "risk": 0.013101330603889457,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9058341862845445,
+     "risk": 0.03500511770726714,
+     "feasible_seeds": 5,
+     "rho": 0.21999999999999997,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.8893346980552712,
+     "risk": 0.04257932446264074,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.8876560900716479,
+     "risk": 0.04278403275332651,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.24233367451381782,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 17,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.8889370932754881,
+     "risk": 0.015184381778741865,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9704989154013015,
+     "risk": 0.05422993492407809,
+     "feasible_seeds": 5,
+     "rho": 0.252,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.9639913232104123,
+     "risk": 0.049891540130151846,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.945770065075922,
+     "risk": 0.04121475054229935,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 3,
+    "d": 13,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 6,
+    "d": 20,
+    "quantile_floor": {
+     "cov": 0.398,
+     "risk": 0.03,
+     "feasible_seeds": 5,
+     "rho": 0.54,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.42400000000000004,
+     "risk": 0.03,
+     "feasible_seeds": 5,
+     "rho": 0.426,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.426,
+     "risk": 0.05,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.392,
+     "risk": 0.03,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.012,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 9,
+    "d": 30,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 2,
+    "d": 8,
+    "quantile_floor": {
+     "cov": 0.5818181818181818,
+     "risk": 0.012987012987012988,
+     "feasible_seeds": 5,
+     "rho": 0.776,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.5818181818181818,
+     "risk": 0.012987012987012988,
+     "feasible_seeds": 5,
+     "rho": 0.776,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.4779220779220779,
+     "risk": 0.012987012987012988,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.5168831168831168,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.35714285714285715,
+     "risk": 0.0,
+     "feasible_seeds": 4,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 1,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.7597042513863216,
+     "risk": 0.022181146025878003,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8166358595194085,
+     "risk": 0.04436229205175601,
+     "feasible_seeds": 5,
+     "rho": 0.308,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.699815157116451,
+     "risk": 0.051756007393715345,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.7075785582255083,
+     "risk": 0.053604436229205174,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.6576709796672827,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 3,
+    "d": 10,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 11,
+    "d": 37,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.30_a0.02": {
+   "adult": {
+    "k_missing": 4,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.8133060388945752,
+     "risk": 0.013101330603889457,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8184646878198567,
+     "risk": 0.013510747185261003,
+     "feasible_seeds": 5,
+     "rho": 0.43999999999999995,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.753367451381781,
+     "risk": 0.018014329580348005,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.7482906857727738,
+     "risk": 0.014329580348004094,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.19697031729785058,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 17,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.8581344902386118,
+     "risk": 0.015184381778741865,
+     "feasible_seeds": 5,
+     "rho": 0.522,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8585683297180043,
+     "risk": 0.01735357917570499,
+     "feasible_seeds": 5,
+     "rho": 0.52,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.8164859002169198,
+     "risk": 0.019522776572668113,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.8195227765726681,
+     "risk": 0.02386117136659436,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 3,
+    "d": 13,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 6,
+    "d": 20,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 9,
+    "d": 30,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 2,
+    "d": 8,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 1,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.7426987060998151,
+     "risk": 0.009242144177449169,
+     "feasible_seeds": 5,
+     "rho": 0.634,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7426987060998151,
+     "risk": 0.009242144177449169,
+     "feasible_seeds": 5,
+     "rho": 0.634,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.5486136783733826,
+     "risk": 0.022181146025878003,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.5434380776340111,
+     "risk": 0.02033271719038817,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.6229205175600739,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 3,
+    "d": 10,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 11,
+    "d": 37,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.50_a0.10": {
+   "adult": {
+    "k_missing": 7,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.6655475946775844,
+     "risk": 0.012691914022517911,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9188126919140226,
+     "risk": 0.09273285568065506,
+     "feasible_seeds": 5,
+     "rho": 0.20399999999999996,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.9268372569089047,
+     "risk": 0.09682702149437052,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.9143500511770727,
+     "risk": 0.09211873080859775,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.02149437052200614,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 28,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.6663774403470716,
+     "risk": 0.008676789587852495,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.9596529284164859,
+     "risk": 0.09761388286334056,
+     "feasible_seeds": 5,
+     "rho": 0.16799999999999998,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.9383947939262474,
+     "risk": 0.09761388286334056,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.8928416485900217,
+     "risk": 0.07158351409978309,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 6,
+    "d": 13,
+    "quantile_floor": {
+     "cov": 0.1870967741935484,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.4,
+     "risk": 0.06451612903225806,
+     "feasible_seeds": 5,
+     "rho": 0.28200000000000003,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.4129032258064516,
+     "risk": 0.06451612903225806,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.3483870967741936,
+     "risk": 0.03225806451612903,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.008064516129032258,
+     "risk": 0.0,
+     "feasible_seeds": 4,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 10,
+    "d": 20,
+    "quantile_floor": {
+     "cov": 0.126,
+     "risk": 0.01,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.35600000000000004,
+     "risk": 0.05,
+     "feasible_seeds": 5,
+     "rho": 0.17000000000000004,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.35200000000000004,
+     "risk": 0.1,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.29400000000000004,
+     "risk": 0.04,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 15,
+    "d": 30,
+    "quantile_floor": {
+     "cov": 0.26315789473684215,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8982456140350876,
+     "risk": 0.03508771929824561,
+     "feasible_seeds": 5,
+     "rho": 0.16799999999999998,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.8736842105263157,
+     "risk": 0.03508771929824561,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.8456140350877194,
+     "risk": 0.03508771929824561,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.017543859649122806,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 4,
+    "d": 8,
+    "quantile_floor": {
+     "cov": 0.42597402597402595,
+     "risk": 0.05194805194805195,
+     "feasible_seeds": 5,
+     "rho": 0.534,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.44675324675324674,
+     "risk": 0.05194805194805195,
+     "feasible_seeds": 5,
+     "rho": 0.506,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.5272727272727273,
+     "risk": 0.1038961038961039,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.4701298701298701,
+     "risk": 0.1038961038961039,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.046753246753246755,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 2,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.4491682070240296,
+     "risk": 0.0166358595194085,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.7637707948243992,
+     "risk": 0.09981515711645102,
+     "feasible_seeds": 5,
+     "rho": 0.17200000000000001,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.7057301293900184,
+     "risk": 0.10536044362292052,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.6883548983364141,
+     "risk": 0.09242144177449169,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.2842883548983364,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 5,
+    "d": 10,
+    "quantile_floor": {
+     "cov": 0.29152542372881357,
+     "risk": 0.01694915254237288,
+     "feasible_seeds": 5,
+     "rho": 0.502,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.4135593220338983,
+     "risk": 0.03389830508474576,
+     "feasible_seeds": 5,
+     "rho": 0.372,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.42711864406779665,
+     "risk": 0.05084745762711865,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.41694915254237286,
+     "risk": 0.03389830508474576,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 18,
+    "d": 37,
+    "quantile_floor": {
+     "cov": 0.08888888888888888,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.45925925925925926,
+     "risk": 0.14814814814814814,
+     "feasible_seeds": 5,
+     "rho": 0.238,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.4481481481481481,
+     "risk": 0.14814814814814814,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.3740740740740741,
+     "risk": 0.07407407407407407,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.50_a0.05": {
+   "adult": {
+    "k_missing": 7,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.6655475946775844,
+     "risk": 0.012691914022517911,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8051177072671443,
+     "risk": 0.04339815762538383,
+     "feasible_seeds": 5,
+     "rho": 0.27999999999999997,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.782231320368475,
+     "risk": 0.04667349027635619,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.7708495394063458,
+     "risk": 0.04278403275332651,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.016131013306038895,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 28,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.6663774403470716,
+     "risk": 0.008676789587852495,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.8429501084598698,
+     "risk": 0.052060737527114966,
+     "feasible_seeds": 5,
+     "rho": 0.352,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.7973969631236443,
+     "risk": 0.039045553145336226,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.747939262472885,
+     "risk": 0.03253796095444685,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 6,
+    "d": 13,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 10,
+    "d": 20,
+    "quantile_floor": {
+     "cov": 0.126,
+     "risk": 0.01,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.248,
+     "risk": 0.04,
+     "feasible_seeds": 5,
+     "rho": 0.21199999999999997,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.16,
+     "risk": 0.03,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.15599999999999997,
+     "risk": 0.03,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 15,
+    "d": 30,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 4,
+    "d": 8,
+    "quantile_floor": {
+     "cov": 0.3246753246753247,
+     "risk": 0.025974025974025976,
+     "feasible_seeds": 5,
+     "rho": 0.666,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.3246753246753247,
+     "risk": 0.025974025974025976,
+     "feasible_seeds": 5,
+     "rho": 0.666,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.3168831168831169,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.3064935064935065,
+     "risk": 0.025974025974025976,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.03571428571428571,
+     "risk": 0.0,
+     "feasible_seeds": 4,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 2,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.4491682070240296,
+     "risk": 0.0166358595194085,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.5903881700554529,
+     "risk": 0.038817005545286505,
+     "feasible_seeds": 5,
+     "rho": 0.276,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.5160813308687616,
+     "risk": 0.04066543438077634,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.4872458410351202,
+     "risk": 0.04621072088724584,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.24695009242144175,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 5,
+    "d": 10,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 18,
+    "d": 37,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  },
+  "r0.50_a0.02": {
+   "adult": {
+    "k_missing": 7,
+    "d": 14,
+    "quantile_floor": {
+     "cov": 0.6655475946775844,
+     "risk": 0.012691914022517911,
+     "feasible_seeds": 5,
+     "rho": 0.5,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.6709518935516888,
+     "risk": 0.01330603889457523,
+     "feasible_seeds": 5,
+     "rho": 0.43999999999999995,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.6033572159672467,
+     "risk": 0.017195496417604914,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.5905015353121802,
+     "risk": 0.018014329580348005,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.00998976458546571,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "spambase": {
+    "k_missing": 28,
+    "d": 57,
+    "quantile_floor": {
+     "cov": 0.631236442516269,
+     "risk": 0.008676789587852495,
+     "feasible_seeds": 5,
+     "rho": 0.512,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.672885032537961,
+     "risk": 0.008676789587852495,
+     "feasible_seeds": 5,
+     "rho": 0.48600000000000004,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.6442516268980477,
+     "risk": 0.021691973969631236,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.5913232104121475,
+     "risk": 0.013015184381778741,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.0,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "heart_disease": {
+    "k_missing": 6,
+    "d": 13,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "credit": {
+    "k_missing": 10,
+    "d": 20,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "breast_cancer": {
+    "k_missing": 15,
+    "d": 30,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "diabetes": {
+    "k_missing": 4,
+    "d": 8,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "phoneme": {
+    "k_missing": 2,
+    "d": 5,
+    "quantile_floor": {
+     "cov": 0.4414048059149723,
+     "risk": 0.012939001848428836,
+     "feasible_seeds": 5,
+     "rho": 0.538,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": 0.4606284658040665,
+     "risk": 0.0166358595194085,
+     "feasible_seeds": 5,
+     "rho": 0.462,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": 0.2861367837338262,
+     "risk": 0.0166358595194085,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": 0.2669131238447319,
+     "risk": 0.012939001848428836,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": 0.21293900184842887,
+     "risk": 0.0,
+     "feasible_seeds": 5,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "ilpd": {
+    "k_missing": 5,
+    "d": 10,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   },
+   "cylinder_bands": {
+    "k_missing": 18,
+    "d": 37,
+    "quantile_floor": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "quantile_free": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_global": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "margin_adaptive": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    },
+    "contain_walk": {
+     "cov": null,
+     "risk": null,
+     "feasible_seeds": 0,
+     "rho": null,
+     "n_degenerate_seeds": 0
+    }
+   }
+  }
+ },
+ "_primary": {
+  "binding_cells": [
+   "r0.10_a0.05",
+   "r0.10_a0.02",
+   "r0.30_a0.10",
+   "r0.30_a0.05",
+   "r0.30_a0.02",
+   "r0.50_a0.10",
+   "r0.50_a0.05",
+   "r0.50_a0.02"
+  ],
+  "per_dataset_gain_pp": {
+   "adult": -6.612589559877177,
+   "spambase": -5.19522776572668,
+   "credit": -5.6000000000000005,
+   "diabetes": 0.41558441558441794,
+   "phoneme": 3.6645101663585944,
+   "heart_disease": -15.806451612903224,
+   "breast_cancer": -41.9298245614035,
+   "ilpd": -11.016949152542374,
+   "cylinder_bands": -30.370370370370374
+  },
+  "mean_gain_pp": -12.494590937875593,
+  "wins": 2,
+  "losses": 7,
+  "sign_p": 0.1796875,
+  "set_earns_its_place": false
+ }
+}

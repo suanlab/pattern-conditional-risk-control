@@ -1,0 +1,268 @@
+{
+  "dataset": "covertype",
+  "d": 54,
+  "K": 7,
+  "n_train": 20000,
+  "n_test": 10000,
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_taus": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.45,
+    0.5
+  ],
+  "_epochs": 30,
+  "seeds": {
+    "0": {
+      "accuracy_full": 0.7377,
+      "tau_hat": 0.5,
+      "monotone": true,
+      "baseline_q10q90": {
+        "cal_cov": 0.7708,
+        "cal_risk": 0.0076,
+        "cal_ucb": 0.009949917622168895,
+        "eval_cov": 0.7836,
+        "eval_risk": 0.0112
+      },
+      "selected": {
+        "cal_cov": 1.0,
+        "cal_risk": 0.0804,
+        "cal_ucb": 0.08700836585224993,
+        "eval_cov": 1.0,
+        "eval_risk": 0.0736
+      },
+      "cov_gain_pp": 21.640000000000004,
+      "curve": {
+        "0.0": {
+          "cal_cov": 0.1442,
+          "cal_risk": 0.0,
+          "cal_ucb": 0.0005989670023149134,
+          "eval_cov": 0.1536,
+          "eval_risk": 0.0
+        },
+        "0.05": {
+          "cal_cov": 0.6518,
+          "cal_risk": 0.003,
+          "cal_ucb": 0.004615684985634328,
+          "eval_cov": 0.6578,
+          "eval_risk": 0.004
+        },
+        "0.1": {
+          "cal_cov": 0.7708,
+          "cal_risk": 0.0076,
+          "cal_ucb": 0.009949917622168895,
+          "eval_cov": 0.7836,
+          "eval_risk": 0.0112
+        },
+        "0.2": {
+          "cal_cov": 0.8278,
+          "cal_risk": 0.0164,
+          "cal_ucb": 0.019673718989289102,
+          "eval_cov": 0.843,
+          "eval_risk": 0.0206
+        },
+        "0.3": {
+          "cal_cov": 0.8732,
+          "cal_risk": 0.0288,
+          "cal_ucb": 0.0330007002025152,
+          "eval_cov": 0.8846,
+          "eval_risk": 0.0314
+        },
+        "0.4": {
+          "cal_cov": 0.916,
+          "cal_risk": 0.0458,
+          "cal_ucb": 0.0509634545271885,
+          "eval_cov": 0.927,
+          "eval_risk": 0.0436
+        },
+        "0.45": {
+          "cal_cov": 0.969,
+          "cal_risk": 0.0664,
+          "cal_ucb": 0.0724817402949306,
+          "eval_cov": 0.9732,
+          "eval_risk": 0.0616
+        },
+        "0.5": {
+          "cal_cov": 1.0,
+          "cal_risk": 0.0804,
+          "cal_ucb": 0.08700836585224993,
+          "eval_cov": 1.0,
+          "eval_risk": 0.0736
+        }
+      },
+      "train_sec": 10839.776015996933
+    },
+    "1": {
+      "accuracy_full": 0.7352,
+      "tau_hat": 0.5,
+      "monotone": true,
+      "baseline_q10q90": {
+        "cal_cov": 0.774,
+        "cal_risk": 0.0128,
+        "cal_ucb": 0.015737609608989615,
+        "eval_cov": 0.7628,
+        "eval_risk": 0.0122
+      },
+      "selected": {
+        "cal_cov": 1.0,
+        "cal_risk": 0.084,
+        "cal_ucb": 0.09073403591513465,
+        "eval_cov": 1.0,
+        "eval_risk": 0.0838
+      },
+      "cov_gain_pp": 23.719999999999995,
+      "curve": {
+        "0.0": {
+          "cal_cov": 0.1346,
+          "cal_risk": 0.0,
+          "cal_ucb": 0.0005989670023149134,
+          "eval_cov": 0.1298,
+          "eval_risk": 0.0
+        },
+        "0.05": {
+          "cal_cov": 0.638,
+          "cal_risk": 0.0036,
+          "cal_ucb": 0.0053337129166909185,
+          "eval_cov": 0.6264,
+          "eval_risk": 0.004
+        },
+        "0.1": {
+          "cal_cov": 0.774,
+          "cal_risk": 0.0128,
+          "cal_ucb": 0.015737609608989615,
+          "eval_cov": 0.7628,
+          "eval_risk": 0.0122
+        },
+        "0.2": {
+          "cal_cov": 0.8322,
+          "cal_risk": 0.0208,
+          "cal_ucb": 0.024435537440680215,
+          "eval_cov": 0.8218,
+          "eval_risk": 0.0196
+        },
+        "0.3": {
+          "cal_cov": 0.8786,
+          "cal_risk": 0.0316,
+          "cal_ucb": 0.03597782372670268,
+          "eval_cov": 0.872,
+          "eval_risk": 0.0334
+        },
+        "0.4": {
+          "cal_cov": 0.9182,
+          "cal_risk": 0.0474,
+          "cal_ucb": 0.05264266516321531,
+          "eval_cov": 0.9178,
+          "eval_risk": 0.0492
+        },
+        "0.45": {
+          "cal_cov": 0.969,
+          "cal_risk": 0.0684,
+          "cal_ucb": 0.07456103360370527,
+          "eval_cov": 0.9686,
+          "eval_risk": 0.069
+        },
+        "0.5": {
+          "cal_cov": 1.0,
+          "cal_risk": 0.084,
+          "cal_ucb": 0.09073403591513465,
+          "eval_cov": 1.0,
+          "eval_risk": 0.0838
+        }
+      },
+      "train_sec": 15386.200640201569
+    },
+    "2": {
+      "accuracy_full": 0.7332,
+      "tau_hat": 0.5,
+      "monotone": true,
+      "baseline_q10q90": {
+        "cal_cov": 0.7694,
+        "cal_risk": 0.0114,
+        "cal_ucb": 0.01419378271157681,
+        "eval_cov": 0.7604,
+        "eval_risk": 0.0112
+      },
+      "selected": {
+        "cal_cov": 1.0,
+        "cal_risk": 0.0896,
+        "cal_ucb": 0.09652259181983992,
+        "eval_cov": 1.0,
+        "eval_risk": 0.093
+      },
+      "cov_gain_pp": 23.960000000000004,
+      "curve": {
+        "0.0": {
+          "cal_cov": 0.1432,
+          "cal_risk": 0.0,
+          "cal_ucb": 0.0005989670023149134,
+          "eval_cov": 0.1362,
+          "eval_risk": 0.0
+        },
+        "0.05": {
+          "cal_cov": 0.6458,
+          "cal_risk": 0.0046,
+          "cal_ucb": 0.00651082732017026,
+          "eval_cov": 0.6404,
+          "eval_risk": 0.0052
+        },
+        "0.1": {
+          "cal_cov": 0.7694,
+          "cal_risk": 0.0114,
+          "cal_ucb": 0.01419378271157681,
+          "eval_cov": 0.7604,
+          "eval_risk": 0.0112
+        },
+        "0.2": {
+          "cal_cov": 0.8308,
+          "cal_risk": 0.0218,
+          "cal_ucb": 0.02551193153522197,
+          "eval_cov": 0.8224,
+          "eval_risk": 0.0218
+        },
+        "0.3": {
+          "cal_cov": 0.8734,
+          "cal_risk": 0.0332,
+          "cal_ucb": 0.037675164051636886,
+          "eval_cov": 0.8658,
+          "eval_risk": 0.035
+        },
+        "0.4": {
+          "cal_cov": 0.9152,
+          "cal_risk": 0.05,
+          "cal_ucb": 0.055368119640891014,
+          "eval_cov": 0.9094,
+          "eval_risk": 0.052
+        },
+        "0.45": {
+          "cal_cov": 0.9666,
+          "cal_risk": 0.072,
+          "cal_ucb": 0.07830016650279997,
+          "eval_cov": 0.965,
+          "eval_risk": 0.0754
+        },
+        "0.5": {
+          "cal_cov": 1.0,
+          "cal_risk": 0.0896,
+          "cal_ucb": 0.09652259181983992,
+          "eval_cov": 1.0,
+          "eval_risk": 0.093
+        }
+      },
+      "train_sec": 379.4508798122406
+    }
+  },
+  "_summary": {
+    "mean_accuracy": 0.7353666666666667,
+    "mean_cov_baseline": 0.7689333333333334,
+    "mean_cov_selected": 1.0,
+    "mean_cov_gain_pp": 23.10666666666667,
+    "mean_eval_risk": 0.08346666666666665,
+    "all_monotone": true,
+    "risk_within_alpha": true
+  }
+}

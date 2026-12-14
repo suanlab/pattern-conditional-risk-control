@@ -1,0 +1,14 @@
+\begin{tabular}{@{}l p{0.17\linewidth} p{0.42\linewidth} p{0.24\linewidth}@{}}
+\toprule
+date & item & change & effect on reported results \\
+\midrule
+2026-08-12 & self-masking mechanism & reference point is the training median, not the calibration median (the frozen text made the mask depend on the calibration sample) & no conclusion changed (shift still $4/9$; matched MNAR still $0/9$) \\
+2026-08-14 & vector allocation grid & implemented on the pre-registered $\tau$ grid instead of a $13$-step ramp that omitted $s = 0.10$ & stress-test arm only \\
+2026-08-14 & shared masks & mask pairing across methods, asserted but not enforced, is now enforced and gated & no protocol conclusion changed; an unpaired effect size ($4.03\times$) fell to $1.00\times$ and is not claimed \\
+2026-08-14 & loop multiplicity & a $\delta/G$ union bound over the $G$ grid points of the loop walk replaced by the plain fixed-sequence walk at $\delta$ (valid for any fixed order) & loop calibration only \\
+2026-08-14 & post-freeze experiments & added experiments labelled exploratory rather than pre-registered & text only \\
+2026-09-08 & header comment & free-text comment edited; no rule, grid or level & none \\
+2026-09-09 & model-seed reporting & violations also reported by distinct (dataset, split) pair & reporting only \\
+2026-09-09 & script default & a script's default dataset list corrected to the nine confirmatory datasets & tooling only; artifact regenerated \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,48 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_k": 4,
+  "_seeds": [
+    0,
+    1,
+    2
+  ],
+  "_policy": "GDFS-style learned selector on our NAM (protocol P-a: policy transplanted, certificate stopping rule fixed)",
+  "datasets": {
+    "heart_disease": {
+      "greedy": 1.662037037037037,
+      "learned": 1.9736111111111114,
+      "diff": 0.31157407407407445
+    },
+    "credit": {
+      "greedy": 1.3379420144126026,
+      "learned": 1.584632143455673,
+      "diff": 0.2466901290430703
+    },
+    "diabetes": {
+      "greedy": 1.6129474011826952,
+      "learned": 1.7736694677871148,
+      "diff": 0.16072206660441957
+    },
+    "phoneme": {
+      "greedy": 1.7082290665237663,
+      "learned": 2.138261283888769,
+      "diff": 0.43003221736500263
+    },
+    "ilpd": {
+      "greedy": 1.5843185550082104,
+      "learned": 2.4093869731800766,
+      "diff": 0.8250684181718662
+    },
+    "cylinder_bands": {
+      "greedy": 1.6333333333333335,
+      "learned": 2.111111111111111,
+      "diff": 0.47777777777777763
+    }
+  },
+  "_summary": {
+    "mean_greedy": 1.5898012345829409,
+    "mean_learned": 1.9984453484223093,
+    "learned_better": false
+  }
+}

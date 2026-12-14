@@ -1,0 +1,18 @@
+{
+ "_comment": "Round-16 protocol, frozen BEFORE any script for its arm was written or run. Motivation: the coverage-optimal certify-or-abstain rule under a per-pattern agreement-risk budget certifies argmax_c Pr(yhat = c | x_O, M = m) when min(eta, 1 - eta) is below a threshold (a Neyman-Pearson / fractional-knapsack argument; prior art being checked), and under MCAR or CCMV eta is identified from complete records with the pattern applied. The Gaussian conditional rules of T1 are plug-ins of this rule under a Gaussian model of the hidden score. This protocol tests a model-free plug-in. Prior contact: the same datasets, pools, patterns and seeds as T1 and E1 (research/breakthrough/t1/, research/r15/), whose results are known (best conditional rule per cell: 73.7, 83.9, 98.0, 86.4 on covertype, support2, hmeq, bank_nat). No learned-eta rule has been computed on any dataset.",
+ "frozen_on": "2026-11-30",
+ "design": "the T1 resampling design unchanged (research/breakthrough/t1/run_t1.py: pools, the first 20 MCAR patterns of pat.sample_patterns(RandomState(700000 + k), d, k), missing rates 0.30 and 0.50, alpha 0.10 and 0.05, delta 0.05, calibration halves of floor(n_pool/2) drawn with replacement, 1000 draws, seeds 12345 + 100 k + 1000 alpha, fixed-sequence Clopper-Pearson walk per pattern); the T1 arms cmean, cavg and cond are recomputed in the same run and must reproduce t1_primary.json / t1_canonical.json (violation and abstention rates exactly, certified fractions to 1e-12)",
+ "datasets_primary": ["covertype", "support2", "hmeq", "bank_nat"],
+ "datasets_secondary": "the nine canonical datasets",
+ "arm": {
+  "learned": "for each cell (dataset, k), one sklearn HistGradientBoostingClassifier (default hyperparameters, random_state 0) trained to predict the model's full-information decision yhat from the features with an MCAR mask of size k applied (masked entries set to NaN, which the classifier handles natively). Training data: the training records T1 uses for its nuisances (naturally complete training records for the natural-missingness datasets; the 20,000-record subsample, seed 0, for covertype), each replicated 5 times with independent uniform masks of size k (numpy RandomState(55000 + k)), capped at 100,000 rows by subsampling records (RandomState(0)). For a pool record under pattern m: eta_hat = predicted Pr(yhat = 1) with the features in m set to NaN; certified label 1{eta_hat >= 1/2}; certify when min(eta_hat, 1 - eta_hat) <= t, with t on 101 points from 0 to 0.5 (most conservative first)."
+ },
+ "metrics": "as T1: certified fraction (0 when a pattern abstains everywhere), per-pattern violation rate, abstention; plus the training log-loss and accuracy of the classifier on held-out masked training records (20% of the augmented rows, RandomState(1))",
+ "decision_rules": {
+  "L1": "non-inferiority: mean over the four primary datasets of each dataset's mean over its feasible cells of (learned minus the per-cell best of cmean, cavg, cond) >= -1.0 point",
+  "L2": "superiority: the same mean >= +1.0 point AND positive on at least 3 of the 4 primary datasets",
+  "V": "learned: largest per-pattern violation rate <= 0.0707 in every primary cell"
+ },
+ "paper_consequence": "if L2 holds, the paper recommends the learned plug-in as the default rule; if only L1 holds, it reports the learned plug-in as matching the Gaussian rules without a model assumption; if L1 fails, it reports that the Gaussian plug-in is better at these sizes. Either way the comparison is reported with all cells.",
+ "reporting": "every cell, primary and secondary, whatever the outcome"
+}

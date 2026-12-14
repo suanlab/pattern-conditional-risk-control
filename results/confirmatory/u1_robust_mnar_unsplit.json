@@ -1,0 +1,380 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_split": "none",
+  "_mechanisms": [
+    "mcar",
+    "extreme"
+  ],
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "datasets": {
+    "adult": {
+      "mcar": {
+        "naive": {
+          "cov": 1.0,
+          "risk": 0.022395087001023543,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 1.0,
+          "risk": 0.022395087001023543,
+          "violation": false
+        },
+        "robust": {
+          "cov": 1.0,
+          "risk": 0.022395087001023543,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 1.0,
+          "risk": 0.0643193449334698,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 1.0,
+          "risk": 0.0643193449334698,
+          "violation": false
+        },
+        "robust": {
+          "cov": 1.0,
+          "risk": 0.0643193449334698,
+          "violation": false
+        }
+      }
+    },
+    "spambase": {
+      "mcar": {
+        "naive": {
+          "cov": 1.0,
+          "risk": 0.015184381778741865,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 1.0,
+          "risk": 0.015184381778741865,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.9822125813449023,
+          "risk": 0.009978308026030369,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 1.0,
+          "risk": 0.13622559652928418,
+          "violation": true
+        },
+        "oracle": {
+          "cov": 0.9149674620390454,
+          "risk": 0.07245119305856831,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.9149674620390454,
+          "risk": 0.07245119305856831,
+          "violation": false
+        }
+      }
+    },
+    "heart_disease": {
+      "mcar": {
+        "naive": {
+          "cov": 0.8774193548387098,
+          "risk": 0.012903225806451613,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.8774193548387098,
+          "risk": 0.012903225806451613,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.8516129032258064,
+          "risk": 0.0064516129032258064,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 0.8838709677419356,
+          "risk": 0.01935483870967742,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.8903225806451613,
+          "risk": 0.025806451612903226,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.8774193548387098,
+          "risk": 0.012903225806451613,
+          "violation": false
+        }
+      }
+    },
+    "credit": {
+      "mcar": {
+        "naive": {
+          "cov": 0.914,
+          "risk": 0.048,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.914,
+          "risk": 0.048,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.7140000000000001,
+          "risk": 0.004,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 0.916,
+          "risk": 0.12,
+          "violation": true
+        },
+        "oracle": {
+          "cov": 0.732,
+          "risk": 0.038,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.732,
+          "risk": 0.038,
+          "violation": false
+        }
+      }
+    },
+    "breast_cancer": {
+      "mcar": {
+        "naive": {
+          "cov": 1.0,
+          "risk": 0.017543859649122806,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 1.0,
+          "risk": 0.017543859649122806,
+          "violation": false
+        },
+        "robust": {
+          "cov": 1.0,
+          "risk": 0.017543859649122806,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 1.0,
+          "risk": 0.017543859649122806,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.9964912280701753,
+          "risk": 0.017543859649122806,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.9964912280701753,
+          "risk": 0.017543859649122806,
+          "violation": false
+        }
+      }
+    },
+    "diabetes": {
+      "mcar": {
+        "naive": {
+          "cov": 0.9662337662337661,
+          "risk": 0.04155844155844156,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.9662337662337661,
+          "risk": 0.04155844155844156,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.8337662337662337,
+          "risk": 0.007792207792207792,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 0.9584415584415584,
+          "risk": 0.1090909090909091,
+          "violation": true
+        },
+        "oracle": {
+          "cov": 0.8103896103896104,
+          "risk": 0.033766233766233764,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.8103896103896104,
+          "risk": 0.033766233766233764,
+          "violation": false
+        }
+      }
+    },
+    "phoneme": {
+      "mcar": {
+        "naive": {
+          "cov": 0.8913123844731977,
+          "risk": 0.06950092421441775,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.8913123844731977,
+          "risk": 0.06950092421441775,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.800739371534196,
+          "risk": 0.025508317929759706,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 0.8709796672828096,
+          "risk": 0.15194085027726434,
+          "violation": true
+        },
+        "oracle": {
+          "cov": 0.7460258780036968,
+          "risk": 0.07874306839186693,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.7460258780036968,
+          "risk": 0.07874306839186693,
+          "violation": false
+        }
+      }
+    },
+    "ilpd": {
+      "mcar": {
+        "naive": {
+          "cov": 0.9423728813559322,
+          "risk": 0.023728813559322035,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.9423728813559322,
+          "risk": 0.023728813559322035,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.7661016949152543,
+          "risk": 0.0,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 0.9220338983050848,
+          "risk": 0.09152542372881355,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.7796610169491526,
+          "risk": 0.006779661016949152,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.7796610169491526,
+          "risk": 0.006779661016949152,
+          "violation": false
+        }
+      }
+    },
+    "cylinder_bands": {
+      "mcar": {
+        "naive": {
+          "cov": 0.8777777777777777,
+          "risk": 0.018518518518518517,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.8777777777777777,
+          "risk": 0.018518518518518517,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.8296296296296296,
+          "risk": 0.007407407407407407,
+          "violation": false
+        }
+      },
+      "extreme": {
+        "naive": {
+          "cov": 0.774074074074074,
+          "risk": 0.025925925925925925,
+          "violation": false
+        },
+        "oracle": {
+          "cov": 0.7407407407407407,
+          "risk": 0.018518518518518517,
+          "violation": false
+        },
+        "robust": {
+          "cov": 0.7296296296296296,
+          "risk": 0.014814814814814814,
+          "violation": false
+        }
+      }
+    }
+  },
+  "_summary": {
+    "naive": {
+      "mcar": {
+        "violations": 0,
+        "n": 9,
+        "mean_cov": 0.9410129071865982
+      },
+      "extreme": {
+        "violations": 4,
+        "n": 9,
+        "mean_cov": 0.925044462871718
+      }
+    },
+    "oracle": {
+      "mcar": {
+        "violations": 0,
+        "n": 9,
+        "mean_cov": 0.9410129071865982
+      },
+      "extreme": {
+        "violations": 0,
+        "n": 9,
+        "mean_cov": 0.845622057426398
+      }
+    },
+    "robust": {
+      "mcar": {
+        "violations": 0,
+        "n": 9,
+        "mean_cov": 0.8642291571573358
+      },
+      "extreme": {
+        "violations": 0,
+        "n": 9,
+        "mean_cov": 0.8429537977688911
+      }
+    }
+  }
+}

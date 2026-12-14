@@ -1,0 +1,318 @@
+{
+ "breast_cancer": {
+  "k9_a0.10": {
+   "n_pool": 114,
+   "n_cal": 57,
+   "k": 9,
+   "P": 20,
+   "R2": 0.9407183212786056,
+   "grid_error_max": 1.3506940739179199e-05,
+   "grid_error_checks": 1800,
+   "box": {
+    "cert": 0.944003947368421,
+    "viol_max": 0.012,
+    "viol_mean": 0.00105,
+    "abstain": 0.0,
+    "containment": 0.00021228070175438596,
+    "joint_walk_selective_viol_max": 0.016,
+    "selective_walk": {
+     "cert": 0.0,
+     "selective_viol_max": 0.0,
+     "selective_viol_mean": 0.0,
+     "joint_viol_max": 0.0,
+     "abstain": 1.0,
+     "start_index": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ]
+    }
+   },
+   "margin_global": {
+    "cert": 0.9189241228070175,
+    "viol_max": 0.009,
+    "viol_mean": 0.00065,
+    "abstain": 0.0
+   },
+   "margin_sd": {
+    "cert": 0.9112447368421054,
+    "viol_max": 0.009,
+    "viol_mean": 0.0006,
+    "abstain": 0.0
+   },
+   "margin_asym": {
+    "cert": 0.9326574561403508,
+    "viol_max": 0.003,
+    "viol_mean": 0.00015,
+    "abstain": 0.0
+   },
+   "cmean": {
+    "cert": 0.997236403508772,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.9970061403508771,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0,
+    "joint_walk_selective_viol_max": 0.0,
+    "selective_walk": {
+     "cert": 0.0,
+     "selective_viol_max": 0.0,
+     "selective_viol_mean": 0.0,
+     "joint_viol_max": 0.0,
+     "abstain": 1.0,
+     "start_index": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ]
+    }
+   },
+   "cond": {
+    "cert": 0.9976201754385964,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0,
+    "joint_walk_selective_viol_max": 0.0,
+    "selective_walk": {
+     "cert": 0.0,
+     "selective_viol_max": 0.0,
+     "selective_viol_mean": 0.0,
+     "joint_viol_max": 0.0,
+     "abstain": 1.0,
+     "start_index": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ]
+    }
+   },
+   "mbox": {
+    "cert": 0.9817214912280702,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0,
+    "containment": 0.0
+   },
+   "cbox": {
+    "cert": 0.9991201754385965,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0,
+    "containment": 8.859649122807016e-05
+   },
+   "reproduction": true
+  },
+  "k15_a0.10": {
+   "n_pool": 114,
+   "n_cal": 57,
+   "k": 15,
+   "P": 20,
+   "R2": 0.9378056699444629,
+   "grid_error_max": 0.0,
+   "grid_error_checks": 0,
+   "box": {
+    "cert": 0.8285162280701756,
+    "viol_max": 0.017,
+    "viol_mean": 0.0027,
+    "abstain": 0.0,
+    "containment": 0.0,
+    "joint_walk_selective_viol_max": 0.19,
+    "selective_walk": {
+     "cert": 0.0,
+     "selective_viol_max": 0.0,
+     "selective_viol_mean": 0.0,
+     "joint_viol_max": 0.0,
+     "abstain": 1.0,
+     "start_index": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ]
+    }
+   },
+   "margin_global": {
+    "cert": 0.7897960526315789,
+    "viol_max": 0.017,
+    "viol_mean": 0.0023,
+    "abstain": 0.0
+   },
+   "margin_sd": {
+    "cert": 0.7565381578947369,
+    "viol_max": 0.017,
+    "viol_mean": 0.00195,
+    "abstain": 0.0
+   },
+   "margin_asym": {
+    "cert": 0.7968004385964913,
+    "viol_max": 0.017,
+    "viol_mean": 0.00085,
+    "abstain": 0.0
+   },
+   "cmean": {
+    "cert": 0.9762583333333333,
+    "viol_max": 0.016,
+    "viol_mean": 0.0008,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.9768438596491227,
+    "viol_max": 0.016,
+    "viol_mean": 0.0008,
+    "abstain": 0.0,
+    "joint_walk_selective_viol_max": 0.016,
+    "selective_walk": {
+     "cert": 0.0,
+     "selective_viol_max": 0.0,
+     "selective_viol_mean": 0.0,
+     "joint_viol_max": 0.0,
+     "abstain": 1.0,
+     "start_index": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ]
+    }
+   },
+   "cond": {
+    "cert": 0.9784149122807018,
+    "viol_max": 0.016,
+    "viol_mean": 0.0008,
+    "abstain": 0.0,
+    "joint_walk_selective_viol_max": 0.016,
+    "selective_walk": {
+     "cert": 0.0,
+     "selective_viol_max": 0.0,
+     "selective_viol_mean": 0.0,
+     "joint_viol_max": 0.0,
+     "abstain": 1.0,
+     "start_index": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ]
+    }
+   },
+   "mbox": {
+    "cert": 0.9022745614035088,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0,
+    "containment": 0.0
+   },
+   "cbox": {
+    "cert": 0.9897802631578947,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0,
+    "containment": 0.0010925438596491228
+   },
+   "reproduction": false
+  }
+ }
+}

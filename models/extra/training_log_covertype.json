@@ -1,0 +1,9 @@
+{
+ "test_accuracy": 0.7718999981880188,
+ "seconds": 38777.8,
+ "epochs": 30,
+ "batch_size": 2048,
+ "seed": 0,
+ "n_train": 40000,
+ "d": 54
+}

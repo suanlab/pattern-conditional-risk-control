@@ -1,0 +1,276 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_k": 4,
+  "_budget": 4,
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "datasets": {
+    "adult": {
+      "mono_loop_frac": 0.8,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.5,
+        "loop_risk": 0.07975435005117708,
+        "loop_cov": 1.0,
+        "mean_acq": 0.0,
+        "violations": 0
+      },
+      "loop": {
+        "tau_hat": 0.5,
+        "loop_risk": 0.07975435005117708,
+        "loop_cov": 1.0,
+        "mean_acq": 0.0,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.5,
+        "loop_risk": 0.07975435005117708,
+        "loop_cov": 1.0,
+        "mean_acq": 0.0,
+        "violations": 0
+      }
+    },
+    "spambase": {
+      "mono_loop_frac": 0.8,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.5,
+        "loop_risk": 0.012581344902386115,
+        "loop_cov": 1.0,
+        "mean_acq": 0.0,
+        "violations": 0
+      },
+      "loop": {
+        "tau_hat": 0.5,
+        "loop_risk": 0.012581344902386115,
+        "loop_cov": 1.0,
+        "mean_acq": 0.0,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.5,
+        "loop_risk": 0.012581344902386115,
+        "loop_cov": 1.0,
+        "mean_acq": 0.0,
+        "violations": 0
+      }
+    },
+    "heart_disease": {
+      "mono_loop_frac": 0.6,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 0
+      },
+      "step0": {
+        "tau_hat": 0.35,
+        "loop_risk": 0.03225806451612903,
+        "loop_cov": 1.0,
+        "mean_acq": 0.6258064516129032,
+        "violations": 0
+      },
+      "loop": {
+        "tau_hat": 0.32,
+        "loop_risk": 0.03225806451612903,
+        "loop_cov": 1.0,
+        "mean_acq": 0.6709677419354839,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": null,
+        "loop_risk": null,
+        "loop_cov": null,
+        "mean_acq": null,
+        "violations": null
+      }
+    },
+    "credit": {
+      "mono_loop_frac": 0.8,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.41,
+        "loop_risk": 0.068,
+        "loop_cov": 1.0,
+        "mean_acq": 0.336,
+        "violations": 1
+      },
+      "loop": {
+        "tau_hat": 0.22000000000000003,
+        "loop_risk": 0.038,
+        "loop_cov": 1.0,
+        "mean_acq": 0.652,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.10400000000000001,
+        "loop_risk": 0.016,
+        "loop_cov": 1.0,
+        "mean_acq": 0.944,
+        "violations": 0
+      }
+    },
+    "breast_cancer": {
+      "mono_loop_frac": 1.0,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.48599999999999993,
+        "loop_risk": 0.021052631578947368,
+        "loop_cov": 1.0,
+        "mean_acq": 0.007017543859649122,
+        "violations": 0
+      },
+      "loop": {
+        "tau_hat": 0.48599999999999993,
+        "loop_risk": 0.021052631578947368,
+        "loop_cov": 1.0,
+        "mean_acq": 0.007017543859649122,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.42000000000000004,
+        "loop_risk": 0.010526315789473684,
+        "loop_cov": 1.0,
+        "mean_acq": 0.017543859649122806,
+        "violations": 0
+      }
+    },
+    "diabetes": {
+      "mono_loop_frac": 0.6,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.24,
+        "loop_risk": 0.04415584415584416,
+        "loop_cov": 1.0,
+        "mean_acq": 0.9142857142857143,
+        "violations": 1
+      },
+      "loop": {
+        "tau_hat": 0.2,
+        "loop_risk": 0.02857142857142857,
+        "loop_cov": 1.0,
+        "mean_acq": 1.0779220779220777,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.15999999999999998,
+        "loop_risk": 0.015584415584415586,
+        "loop_cov": 1.0,
+        "mean_acq": 1.2597402597402598,
+        "violations": 0
+      }
+    },
+    "phoneme": {
+      "mono_loop_frac": 0.6,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.4,
+        "loop_risk": 0.17412199630314235,
+        "loop_cov": 1.0,
+        "mean_acq": 1.187800369685767,
+        "violations": 5
+      },
+      "loop": {
+        "tau_hat": 0.35,
+        "loop_risk": 0.06173752310536044,
+        "loop_cov": 1.0,
+        "mean_acq": 1.9393715341959337,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.32,
+        "loop_risk": 0.05914972273567467,
+        "loop_cov": 1.0,
+        "mean_acq": 1.9966728280961181,
+        "violations": 0
+      }
+    },
+    "ilpd": {
+      "mono_loop_frac": 1.0,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.32,
+        "loop_risk": 0.06101694915254237,
+        "loop_cov": 1.0,
+        "mean_acq": 0.8033898305084746,
+        "violations": 1
+      },
+      "loop": {
+        "tau_hat": 0.18,
+        "loop_risk": 0.0,
+        "loop_cov": 1.0,
+        "mean_acq": 1.4847457627118643,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.15,
+        "loop_risk": 0.0,
+        "loop_cov": 1.0,
+        "mean_acq": 1.5593220338983051,
+        "violations": 0
+      }
+    },
+    "cylinder_bands": {
+      "mono_loop_frac": 0.6,
+      "n_feasible": {
+        "step0": 5,
+        "loop": 5,
+        "loop_bf": 5
+      },
+      "step0": {
+        "tau_hat": 0.27,
+        "loop_risk": 0.029629629629629627,
+        "loop_cov": 1.0,
+        "mean_acq": 0.22592592592592595,
+        "violations": 0
+      },
+      "loop": {
+        "tau_hat": 0.15,
+        "loop_risk": 0.0037037037037037034,
+        "loop_cov": 1.0,
+        "mean_acq": 0.5333333333333333,
+        "violations": 0
+      },
+      "loop_bf": {
+        "tau_hat": 0.07999999999999999,
+        "loop_risk": 0.0,
+        "loop_cov": 1.0,
+        "mean_acq": 0.6814814814814816,
+        "violations": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "adult": {
+  "intervals": 1414,
+  "max_abs_diff": 2.220446049250313e-15
+ },
+ "spambase": {
+  "intervals": 5757,
+  "max_abs_diff": 8.881784197001252e-16
+ },
+ "heart_disease": {
+  "intervals": 1313,
+  "max_abs_diff": 4.440892098500626e-16
+ },
+ "credit": {
+  "intervals": 2020,
+  "max_abs_diff": 3.3306690738754696e-16
+ },
+ "breast_cancer": {
+  "intervals": 3030,
+  "max_abs_diff": 2.706168622523819e-16
+ },
+ "diabetes": {
+  "intervals": 808,
+  "max_abs_diff": 8.881784197001252e-16
+ },
+ "phoneme": {
+  "intervals": 505,
+  "max_abs_diff": 4.440892098500626e-16
+ },
+ "ilpd": {
+  "intervals": 1010,
+  "max_abs_diff": 4.440892098500626e-16
+ },
+ "cylinder_bands": {
+  "intervals": 3737,
+  "max_abs_diff": 8.881784197001252e-16
+ }
+}

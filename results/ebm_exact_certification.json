@@ -1,0 +1,94 @@
+{
+  "_missing_rate": 0.1,
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "_ebm": "interactions=0 (pure additive), default params, random_state=0",
+  "datasets": {
+    "breast_cancer": {
+      "n_features": 30,
+      "n_test": 114,
+      "accuracy": 0.956140350877193,
+      "cert_mean": 0.8649122807017543,
+      "cert_std": 0.02119832626946419,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 9.350579500198364
+    },
+    "credit": {
+      "n_features": 20,
+      "n_test": 200,
+      "accuracy": 0.745,
+      "cert_mean": 0.782,
+      "cert_std": 0.022494443758404006,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 4.989523649215698
+    },
+    "adult": {
+      "n_features": 14,
+      "n_test": 9769,
+      "accuracy": 0.8763435356740711,
+      "cert_mean": 0.9223461971542635,
+      "cert_std": 0.0017713516958806912,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 184.7055687904358
+    },
+    "heart_disease": {
+      "n_features": 13,
+      "n_test": 61,
+      "accuracy": 0.819672131147541,
+      "cert_mean": 0.8885245901639344,
+      "cert_std": 0.03004967668823501,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 1.273529291152954
+    },
+    "diabetes": {
+      "n_features": 8,
+      "n_test": 154,
+      "accuracy": 0.7337662337662337,
+      "cert_mean": 0.8012987012987013,
+      "cert_std": 0.027426898807718012,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 1.3928542137145996
+    },
+    "spambase": {
+      "n_features": 57,
+      "n_test": 921,
+      "accuracy": 0.9413680781758957,
+      "cert_mean": 0.8938110749185668,
+      "cert_std": 0.007503649312995007,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 11.855002641677856
+    },
+    "phoneme": {
+      "n_features": 5,
+      "n_test": 1081,
+      "accuracy": 0.8149861239592969,
+      "cert_mean": 0.591859389454209,
+      "cert_std": 0.011455930124264735,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 11.756252527236938
+    },
+    "ilpd": {
+      "n_features": 10,
+      "n_test": 117,
+      "accuracy": 0.7094017094017094,
+      "cert_mean": 0.9111111111111112,
+      "cert_std": 0.014902218610395495,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 0.9692709445953369
+    },
+    "cylinder_bands": {
+      "n_features": 37,
+      "n_test": 108,
+      "accuracy": 0.7962962962962963,
+      "cert_mean": 0.8185185185185185,
+      "cert_std": 0.018144368465060588,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 3.054750442504883
+    }
+  }
+}

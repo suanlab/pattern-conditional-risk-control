@@ -1,0 +1,39 @@
+{
+ "_comment": "Pre-registered BEFORE running scripts/run_u1_mar.py on real data and BEFORE running scripts/run_u1_pattern.py on covertype and diabetes130. The only prior execution of run_u1_mar.py is a --smoke run (3 redraws, one cell) that prints nothing but 'ok', used to check the code runs.",
+ "frozen_on": "2026-09-28",
+ "part_A_mar": {
+  "question": "When values are missing at random, the complete calibration records are a selected subpopulation and each pattern's population differs from them. Does rejection sampling of complete records by the density ratio w_m(x_O) = p(x_O | M=m) / p(x_O | complete) restore per-pattern risk control, with the true ratio and with a ratio estimated on the training split, and does the MCAR procedure (apply m to every complete record) fail?",
+  "guarantee": "under the available-case missing-values restriction p(x_mis | x_obs, M=m) = p(x_mis | x_obs, complete) and a known ratio bounded by B_m, records kept with probability w_m/B_m are i.i.d. from the pattern-m population, so Theorem 1 gives Pr(R_m(tau_hat_m) <= alpha) >= 1 - delta",
+  "mechanism": "scripts/run_u1_mar.py docstring: two always-observed drivers (largest training spread of f_j), three panels of the remaining features, seven patterns, softmax(log base_m + gamma (s_m z1 + t_m z2)), z = tanh of the driver standardised by training median and IQR/1.349; base rates 0.40 complete, 0.12 per single panel, 0.08 per pair",
+  "datasets": ["adult", "spambase", "phoneme"],
+  "datasets_contingent": {"covertype": "models/extra", "diabetes130": "models/extra"},
+  "contingent_rule": "covertype and diabetes130 are included only if their newly trained NAM is non-degenerate: the fraction of held-out records with full-information decision 1 lies in [0.05, 0.95]",
+  "excluded_a_priori": "heart_disease, credit, breast_cancer, diabetes, ilpd, cylinder_bands: held-out pools of 61 to 200 records leave roughly 12 to 40 complete records per calibration half, below the 29-record floor once rejection sampling thins them",
+  "delta": 0.05,
+  "gammas": [1.5, 0.5],
+  "alphas": [0.10, 0.05],
+  "primary_gamma": 1.5,
+  "primary_alpha": 0.10,
+  "draws": 1000,
+  "seed": 20260928,
+  "arms": ["naive (MCAR procedure on complete records)", "oracle (rejection sampling, true ratio)", "estimated (rejection sampling, logistic-regression ratio fitted on the training split, B = largest training ratio)", "marginal (one walk on complete records, patterns drawn from calibration frequencies)"],
+  "truth": "held-out pool as population; pattern-m population = pool weighted by pi_m(x); each redraw resamples the calibration half, its masks and the acceptance coins",
+  "feasible": "a dataset enters the decision rules if, at the primary cell, every arm abstains in at most half of the redraws on average over patterns",
+  "decision_rules": {
+   "P1_oracle_max": 0.0707,
+   "P1": "oracle arm: largest per-pattern violation rate <= 0.0707 (delta plus three Monte-Carlo standard errors at 1000 redraws) on every feasible dataset -- a check of the proposition",
+   "P2_naive_fail": 0.10,
+   "P2": "naive arm: some pattern has violation rate > 0.10 on at least half of the feasible datasets -- weighting is needed; if this fails the paper reports that the MCAR procedure was robust to this shift",
+   "P3_est_max": 0.10,
+   "P3_est_mean": 0.05,
+   "P3": "estimated arm: largest per-pattern violation rate <= 0.10 on every feasible dataset AND mean over datasets of the mean per-pattern violation rate <= 0.05"
+  },
+  "secondary": ["coverage of oracle and estimated arms against naive (cost of weighting)", "records kept after rejection", "marginal arm: fraction of patterns truly over budget and marginal-risk violation rate", "the gamma = 0.5 and alpha = 0.05 cells"]
+ },
+ "part_B_fresh_datasets": {
+  "question": "Does the pre-registered pattern-conditional result replicate on datasets never analysed before?",
+  "procedure": "results/protocol_pattern.json applied unchanged to covertype and diabetes130 (models/extra, subject to the same non-degeneracy rule), canonical seeds 0-4, same cells, grids, pattern sampling and metrics",
+  "prediction": "on each new dataset, box_pc has a lower demonstrably-over-budget fraction than box_marg averaged over its cells, and the pooled box_pc fraction is <= 0.05",
+  "note": "two datasets cannot give a significant sign test; the prediction is stated per dataset and reported as such"
+ }
+}

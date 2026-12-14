@@ -1,0 +1,903 @@
+{
+ "_note": "Agreement target vs correctness target for per-pattern calibration.",
+ "delta": 0.05,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "datasets": {
+  "spambase": {
+   "k5_a0.10": {
+    "rate": 0.1,
+    "k": 5,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9995661605206074,
+     "risk_agree": 0.01475054229934924,
+     "risk_true": 0.0650759219088937,
+     "acc_cert": 0.9349004998585306,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.9960954446854664,
+     "risk_agree": 0.013449023861171366,
+     "risk_true": 0.06377440347071583,
+     "acc_cert": 0.9360144373375408,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k5_a0.05": {
+    "rate": 0.1,
+    "k": 5,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.9973969631236443,
+     "risk_agree": 0.013882863340563992,
+     "risk_true": 0.06377440347071583,
+     "acc_cert": 0.9360754499332927,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.6663774403470716,
+     "risk_agree": 0.001735357917570499,
+     "risk_true": 0.02516268980477223,
+     "acc_cert": 0.9639315364245636,
+     "abstain_patterns": 0.2260303687635575
+    }
+   },
+   "k17_a0.10": {
+    "rate": 0.3,
+    "k": 17,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9960954446854664,
+     "risk_agree": 0.043817787418655094,
+     "risk_true": 0.0806941431670282,
+     "acc_cert": 0.9190301082539625,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.9726681127982646,
+     "risk_agree": 0.0334056399132321,
+     "risk_true": 0.06854663774403472,
+     "acc_cert": 0.9296370833056697,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k17_a0.05": {
+    "rate": 0.3,
+    "k": 17,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.9696312364425163,
+     "risk_agree": 0.0316702819956616,
+     "risk_true": 0.06984815618221259,
+     "acc_cert": 0.9280130873045092,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.8273318872017354,
+     "risk_agree": 0.006941431670281996,
+     "risk_true": 0.03210412147505423,
+     "acc_cert": 0.9616655586896409,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k28_a0.10": {
+    "rate": 0.5,
+    "k": 28,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9544468546637743,
+     "risk_agree": 0.06377440347071583,
+     "risk_true": 0.09240780911062907,
+     "acc_cert": 0.9032399718637343,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.8984815618221258,
+     "risk_agree": 0.040780911062906725,
+     "risk_true": 0.06637744034707159,
+     "acc_cert": 0.9263470731017144,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k28_a0.05": {
+    "rate": 0.5,
+    "k": 28,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.8672451193058569,
+     "risk_agree": 0.0334056399132321,
+     "risk_true": 0.05900216919739696,
+     "acc_cert": 0.9320390820637015,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.735357917570499,
+     "risk_agree": 0.011713665943600867,
+     "risk_true": 0.03036876355748373,
+     "acc_cert": 0.9592246382447153,
+     "abstain_patterns": 0.0
+    }
+   }
+  },
+  "heart_disease": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.903225806451613,
+     "risk_agree": 0.025806451612903226,
+     "risk_true": 0.14838709677419354,
+     "acc_cert": 0.837073798364121,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k1_a0.05": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k3_a0.10": {
+    "rate": 0.3,
+    "k": 3,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.7161290322580645,
+     "risk_agree": 0.025806451612903226,
+     "risk_true": 0.1032258064516129,
+     "acc_cert": 0.8557792207792208,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.2580645161290323,
+     "risk_agree": 0.0064516129032258064,
+     "risk_true": 0.01935483870967742,
+     "acc_cert": 0.9442307692307693,
+     "abstain_patterns": 0.6140028603209917
+    }
+   },
+   "k3_a0.05": {
+    "rate": 0.3,
+    "k": 3,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k6_a0.10": {
+    "rate": 0.5,
+    "k": 6,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.4387096774193548,
+     "risk_agree": 0.025806451612903226,
+     "risk_true": 0.08387096774193548,
+     "acc_cert": 0.8082887700534759,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.2967741935483871,
+     "risk_agree": 0.01935483870967742,
+     "risk_true": 0.03225806451612903,
+     "acc_cert": 0.8986363636363637,
+     "abstain_patterns": 0.012903225806451613
+    }
+   },
+   "k6_a0.05": {
+    "rate": 0.5,
+    "k": 6,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   }
+  },
+  "credit": {
+   "k2_a0.10": {
+    "rate": 0.1,
+    "k": 2,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.8640000000000001,
+     "risk_agree": 0.026000000000000002,
+     "risk_true": 0.23200000000000004,
+     "acc_cert": 0.7323238550889049,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.042,
+     "risk_agree": 0.0,
+     "risk_true": 0.014000000000000002,
+     "acc_cert": 0.5333333333333334,
+     "abstain_patterns": 0.8992619857969757
+    }
+   },
+   "k2_a0.05": {
+    "rate": 0.1,
+    "k": 2,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.7779999999999999,
+     "risk_agree": 0.01,
+     "risk_true": 0.192,
+     "acc_cert": 0.7532579181446604,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.006,
+     "risk_agree": 0.0,
+     "risk_true": 0.002,
+     "acc_cert": 0.6666666666666666,
+     "abstain_patterns": 0.984673348982577
+    }
+   },
+   "k6_a0.10": {
+    "rate": 0.3,
+    "k": 6,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.622,
+     "risk_agree": 0.026000000000000002,
+     "risk_true": 0.158,
+     "acc_cert": 0.7433618923449432,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.28600000000000003,
+     "risk_agree": 0.002,
+     "risk_true": 0.05800000000000001,
+     "acc_cert": 0.8007075873827793,
+     "abstain_patterns": 0.06626262626262626
+    }
+   },
+   "k6_a0.05": {
+    "rate": 0.3,
+    "k": 6,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.484,
+     "risk_agree": 0.006,
+     "risk_true": 0.10800000000000001,
+     "acc_cert": 0.7723086557495651,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.074,
+     "risk_agree": 0.0,
+     "risk_true": 0.01,
+     "acc_cert": 0.8551515151515151,
+     "abstain_patterns": 0.30886868686868685
+    }
+   },
+   "k10_a0.10": {
+    "rate": 0.5,
+    "k": 10,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.454,
+     "risk_agree": 0.022,
+     "risk_true": 0.11000000000000001,
+     "acc_cert": 0.7571616019045092,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.246,
+     "risk_agree": 0.006,
+     "risk_true": 0.048,
+     "acc_cert": 0.8067792207792209,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k10_a0.05": {
+    "rate": 0.5,
+    "k": 10,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.29600000000000004,
+     "risk_agree": 0.004,
+     "risk_true": 0.05800000000000001,
+     "acc_cert": 0.8068632543926662,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.11000000000000001,
+     "risk_agree": 0.002,
+     "risk_true": 0.016,
+     "acc_cert": 0.856969696969697,
+     "abstain_patterns": 0.004
+    }
+   }
+  },
+  "breast_cancer": {
+   "k3_a0.10": {
+    "rate": 0.1,
+    "k": 3,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9929824561403509,
+     "risk_agree": 0.014035087719298244,
+     "risk_true": 0.05964912280701754,
+     "acc_cert": 0.9401002506265664,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.3684210526315789,
+     "risk_agree": 0.003508771929824561,
+     "risk_true": 0.031578947368421054,
+     "acc_cert": 0.9288351495248047,
+     "abstain_patterns": 0.5994360902255639
+    }
+   },
+   "k3_a0.05": {
+    "rate": 0.1,
+    "k": 3,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k9_a0.10": {
+    "rate": 0.3,
+    "k": 9,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9543859649122807,
+     "risk_agree": 0.021052631578947368,
+     "risk_true": 0.042105263157894736,
+     "acc_cert": 0.9560122337480828,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.8456140350877194,
+     "risk_agree": 0.003508771929824561,
+     "risk_true": 0.017543859649122806,
+     "acc_cert": 0.9791079098305989,
+     "abstain_patterns": 0.014035087719298244
+    }
+   },
+   "k9_a0.05": {
+    "rate": 0.3,
+    "k": 9,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k15_a0.10": {
+    "rate": 0.5,
+    "k": 15,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.7824561403508772,
+     "risk_agree": 0.021052631578947368,
+     "risk_true": 0.017543859649122806,
+     "acc_cert": 0.978409090909091,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.7894736842105262,
+     "risk_agree": 0.021052631578947368,
+     "risk_true": 0.021052631578947368,
+     "acc_cert": 0.9759197324414716,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k15_a0.05": {
+    "rate": 0.5,
+    "k": 15,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   }
+  },
+  "diabetes": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.8935064935064936,
+     "risk_agree": 0.03116883116883117,
+     "risk_true": 0.21818181818181817,
+     "acc_cert": 0.7564283310378848,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.04415584415584416,
+     "risk_agree": 0.0,
+     "risk_true": 0.007792207792207792,
+     "acc_cert": 0.8666666666666666,
+     "abstain_patterns": 0.85
+    }
+   },
+   "k1_a0.05": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.7896103896103897,
+     "risk_agree": 0.005194805194805195,
+     "risk_true": 0.17142857142857143,
+     "acc_cert": 0.7844234186211798,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.005194805194805195,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": 1.0,
+     "abstain_patterns": 0.925
+    }
+   },
+   "k2_a0.10": {
+    "rate": 0.3,
+    "k": 2,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.7974025974025974,
+     "risk_agree": 0.04155844155844156,
+     "risk_true": 0.18441558441558442,
+     "acc_cert": 0.7689075533217022,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.09870129870129869,
+     "risk_agree": 0.0025974025974025974,
+     "risk_true": 0.01818181818181818,
+     "acc_cert": 0.8172871572871573,
+     "abstain_patterns": 0.6556923076923077
+    }
+   },
+   "k2_a0.05": {
+    "rate": 0.3,
+    "k": 2,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.6311688311688312,
+     "risk_agree": 0.012987012987012986,
+     "risk_true": 0.11948051948051949,
+     "acc_cert": 0.8117356553064232,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.023376623376623377,
+     "risk_agree": 0.0025974025974025974,
+     "risk_true": 0.005194805194805195,
+     "acc_cert": 0.7916666666666666,
+     "abstain_patterns": 0.7815384615384615
+    }
+   },
+   "k4_a0.10": {
+    "rate": 0.5,
+    "k": 4,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.574025974025974,
+     "risk_agree": 0.046753246753246755,
+     "risk_true": 0.11168831168831168,
+     "acc_cert": 0.8067767295597484,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.21558441558441555,
+     "risk_agree": 0.015584415584415584,
+     "risk_true": 0.03116883116883117,
+     "acc_cert": 0.8548039215686275,
+     "abstain_patterns": 0.22588701032252367
+    }
+   },
+   "k4_a0.05": {
+    "rate": 0.5,
+    "k": 4,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.39220779220779217,
+     "risk_agree": 0.01818181818181818,
+     "risk_true": 0.05454545454545454,
+     "acc_cert": 0.8610785272075594,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.07012987012987013,
+     "risk_agree": 0.0,
+     "risk_true": 0.005194805194805195,
+     "acc_cert": 0.9333333333333332,
+     "abstain_patterns": 0.5061021733107959
+    }
+   }
+  },
+  "phoneme": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9175600739371534,
+     "risk_agree": 0.06691312384473198,
+     "risk_true": 0.17707948243992605,
+     "acc_cert": 0.8070747193397994,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.42181146025878,
+     "risk_agree": 0.0022181146025878,
+     "risk_true": 0.049907578558225515,
+     "acc_cert": 0.8843207191023374,
+     "abstain_patterns": 0.36
+    }
+   },
+   "k1_a0.05": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.8306839186691313,
+     "risk_agree": 0.02809611829944547,
+     "risk_true": 0.13123844731977818,
+     "acc_cert": 0.8420648093117402,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k2_a0.10": {
+    "rate": 0.5,
+    "k": 2,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.7863216266173751,
+     "risk_agree": 0.07282809611829943,
+     "risk_true": 0.1456561922365989,
+     "acc_cert": 0.8147300495733116,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.5951940850277265,
+     "risk_agree": 0.02255083179297597,
+     "risk_true": 0.07689463955637707,
+     "acc_cert": 0.8707535614525218,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k2_a0.05": {
+    "rate": 0.5,
+    "k": 2,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.6399260628465804,
+     "risk_agree": 0.032162661737523114,
+     "risk_true": 0.0909426987060998,
+     "acc_cert": 0.857812465065827,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.41589648798521256,
+     "risk_agree": 0.002587800369685767,
+     "risk_true": 0.031792975970425144,
+     "acc_cert": 0.9240731875274193,
+     "abstain_patterns": 0.0
+    }
+   }
+  },
+  "ilpd": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9084745762711866,
+     "risk_agree": 0.02033898305084746,
+     "risk_true": 0.25423728813559326,
+     "acc_cert": 0.7205925925925926,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k1_a0.05": {
+    "rate": 0.1,
+    "k": 1,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k3_a0.10": {
+    "rate": 0.3,
+    "k": 3,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.6745762711864407,
+     "risk_agree": 0.03389830508474576,
+     "risk_true": 0.14576271186440679,
+     "acc_cert": 0.7862652310821647,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.21694915254237288,
+     "risk_agree": 0.0,
+     "risk_true": 0.020338983050847456,
+     "acc_cert": 0.9032142857142856,
+     "abstain_patterns": 0.3357438627624963
+    }
+   },
+   "k3_a0.05": {
+    "rate": 0.3,
+    "k": 3,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k5_a0.10": {
+    "rate": 0.5,
+    "k": 5,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.43050847457627117,
+     "risk_agree": 0.01694915254237288,
+     "risk_true": 0.06779661016949153,
+     "acc_cert": 0.8459886218506908,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.288135593220339,
+     "risk_agree": 0.006779661016949152,
+     "risk_true": 0.03728813559322034,
+     "acc_cert": 0.8707983193277311,
+     "abstain_patterns": 0.007482517482517483
+    }
+   },
+   "k5_a0.05": {
+    "rate": 0.5,
+    "k": 5,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   }
+  },
+  "cylinder_bands": {
+   "k3_a0.10": {
+    "rate": 0.1,
+    "k": 3,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.9037037037037038,
+     "risk_agree": 0.029629629629629627,
+     "risk_true": 0.17407407407407408,
+     "acc_cert": 0.8080606155505681,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.08518518518518518,
+     "risk_agree": 0.0,
+     "risk_true": 0.014814814814814814,
+     "acc_cert": 0.8722222222222222,
+     "abstain_patterns": 0.8
+    }
+   },
+   "k3_a0.05": {
+    "rate": 0.1,
+    "k": 3,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k11_a0.10": {
+    "rate": 0.3,
+    "k": 11,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.6518518518518519,
+     "risk_agree": 0.02222222222222222,
+     "risk_true": 0.10370370370370367,
+     "acc_cert": 0.8418836649742722,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.22222222222222224,
+     "risk_agree": 0.0,
+     "risk_true": 0.02222222222222222,
+     "acc_cert": 0.9131372549019607,
+     "abstain_patterns": 0.04814814814814815
+    }
+   },
+   "k11_a0.05": {
+    "rate": 0.3,
+    "k": 11,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   },
+   "k18_a0.10": {
+    "rate": 0.5,
+    "k": 18,
+    "alpha": 0.1,
+    "agree": {
+     "cov": 0.4296296296296296,
+     "risk_agree": 0.018518518518518517,
+     "risk_true": 0.059259259259259255,
+     "acc_cert": 0.864344193817878,
+     "abstain_patterns": 0.0
+    },
+    "true": {
+     "cov": 0.2185185185185185,
+     "risk_agree": 0.0,
+     "risk_true": 0.018518518518518517,
+     "acc_cert": 0.9184848484848486,
+     "abstain_patterns": 0.0
+    }
+   },
+   "k18_a0.05": {
+    "rate": 0.5,
+    "k": 18,
+    "alpha": 0.05,
+    "agree": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    },
+    "true": {
+     "cov": 0.0,
+     "risk_agree": 0.0,
+     "risk_true": 0.0,
+     "acc_cert": null,
+     "abstain_patterns": 1.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+# Requires Python >= 3.10 (for X | None union type syntax)
+torch>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+scipy>=1.10.0
+interpret>=0.4.0  # EBM baseline (optional but recommended)
+# fastsparsegams  # Uncomment if running scripts/run_mgam_baseline.py; requires a working C++ toolchain.
+
+# needed by scripts/run_strong_baselines.py (pipeline step 13)
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2

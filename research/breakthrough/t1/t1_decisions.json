@@ -1,0 +1,264 @@
+{
+ "primary": {
+  "per_dataset": {
+   "covertype": {
+    "cells": 4,
+    "vs_setfree": 7.484588374999998,
+    "vs_condrule": -1.0748422499999992,
+    "vs_box": 6.5843135,
+    "cmean_vs_setfree": 7.378017375000001,
+    "R2": 0.2996190045087116,
+    "cond_viol_max": 0.037,
+    "all_arms_viol_max": {
+     "box": 0.053,
+     "margin_global": 0.046,
+     "margin_sd": 0.046,
+     "margin_asym": 0.046,
+     "cmean": 0.037,
+     "cavg": 0.045,
+     "cond": 0.037
+    }
+   },
+   "support2": {
+    "cells": 4,
+    "vs_setfree": 4.446458611481977,
+    "vs_condrule": -0.39558244325768044,
+    "vs_box": 6.605659212283047,
+    "cmean_vs_setfree": 4.326471962616815,
+    "R2": 0.15935796384858278,
+    "cond_viol_max": 0.038,
+    "all_arms_viol_max": {
+     "box": 0.049,
+     "margin_global": 0.052,
+     "margin_sd": 0.032,
+     "margin_asym": 0.034,
+     "cmean": 0.042,
+     "cavg": 0.042,
+     "cond": 0.038
+    }
+   },
+   "hmeq": {
+    "cells": 4,
+    "vs_setfree": 16.092277985074627,
+    "vs_condrule": -0.06800746268656177,
+    "vs_box": 8.167656716417918,
+    "cmean_vs_setfree": 16.032231343283577,
+    "R2": 0.04546815230953831,
+    "cond_viol_max": 0.0,
+    "all_arms_viol_max": {
+     "box": 0.04,
+     "margin_global": 0.037,
+     "margin_sd": 0.033,
+     "margin_asym": 0.032,
+     "cmean": 0.0,
+     "cavg": 0.0,
+     "cond": 0.0
+    }
+   },
+   "bank_nat": {
+    "cells": 4,
+    "vs_setfree": 1.9851685735150975,
+    "vs_condrule": -0.7456118143459867,
+    "vs_box": 11.259978902953591,
+    "cmean_vs_setfree": 1.1761952288218054,
+    "R2": 0.13812433922394513,
+    "cond_viol_max": 0.056,
+    "all_arms_viol_max": {
+     "box": 0.041,
+     "margin_global": 0.042,
+     "margin_sd": 0.041,
+     "margin_asym": 0.041,
+     "cmean": 0.029,
+     "cavg": 0.047,
+     "cond": 0.056
+    }
+   }
+  },
+  "mean_vs_setfree": 7.502123386267924,
+  "pos_vs_setfree": 4,
+  "mean_vs_condrule": -0.571010992572557,
+  "pos_vs_condrule": 0,
+  "mean_vs_box": 8.15440208291364,
+  "mean_cmean_vs_setfree": 7.2282289774305495,
+  "n": 4,
+  "cond_viol_max": 0.056
+ },
+ "canonical": {
+  "per_dataset": {
+   "adult": {
+    "cells": 4,
+    "vs_setfree": 2.34141250383868,
+    "vs_condrule": -0.310956085576819,
+    "vs_box": 3.8771272648172816,
+    "cmean_vs_setfree": 2.186509110451429,
+    "R2": 0.41698292951215526,
+    "cond_viol_max": 0.046,
+    "all_arms_viol_max": {
+     "box": 0.03,
+     "margin_global": 0.033,
+     "margin_sd": 0.013,
+     "margin_asym": 0.042,
+     "cmean": 0.032,
+     "cavg": 0.045,
+     "cond": 0.046
+    }
+   },
+   "spambase": {
+    "cells": 4,
+    "vs_setfree": 4.369066232356131,
+    "vs_condrule": -0.2024538545059823,
+    "vs_box": 2.4908414766558087,
+    "cmean_vs_setfree": 4.275192725298588,
+    "R2": 0.6055816986110604,
+    "cond_viol_max": 0.057,
+    "all_arms_viol_max": {
+     "box": 0.056,
+     "margin_global": 0.045,
+     "margin_sd": 0.036,
+     "margin_asym": 0.031,
+     "cmean": 0.057,
+     "cavg": 0.057,
+     "cond": 0.057
+    }
+   },
+   "heart_disease": {
+    "cells": 2,
+    "vs_setfree": -1.8528278688524635,
+    "vs_condrule": -0.5464344262295029,
+    "vs_box": 3.6400409836065597,
+    "cmean_vs_setfree": -1.976024590163944,
+    "R2": 0.33403355650866795,
+    "cond_viol_max": 0.033,
+    "all_arms_viol_max": {
+     "box": 0.034,
+     "margin_global": 0.042,
+     "margin_sd": 0.036,
+     "margin_asym": 0.031,
+     "cmean": 0.033,
+     "cavg": 0.033,
+     "cond": 0.033
+    }
+   },
+   "credit": {
+    "cells": 4,
+    "vs_setfree": 9.634606249999996,
+    "vs_condrule": -0.5937187500000065,
+    "vs_box": 9.231856249999996,
+    "cmean_vs_setfree": 9.377274999999996,
+    "R2": 0.11750340443744661,
+    "cond_viol_max": 0.026,
+    "all_arms_viol_max": {
+     "box": 0.028,
+     "margin_global": 0.029,
+     "margin_sd": 0.024,
+     "margin_asym": 0.024,
+     "cmean": 0.03,
+     "cavg": 0.039,
+     "cond": 0.026
+    }
+   },
+   "breast_cancer": {
+    "cells": 2,
+    "vs_setfree": 12.328859649122798,
+    "vs_condrule": 0.09774122807017505,
+    "vs_box": 10.175745614035092,
+    "cmean_vs_setfree": 12.20184210526315,
+    "R2": 0.9392619956115341,
+    "cond_viol_max": 0.016,
+    "all_arms_viol_max": {
+     "box": 0.017,
+     "margin_global": 0.017,
+     "margin_sd": 0.017,
+     "margin_asym": 0.017,
+     "cmean": 0.016,
+     "cavg": 0.016,
+     "cond": 0.016
+    }
+   },
+   "diabetes": {
+    "cells": 4,
+    "vs_setfree": 4.705884740259735,
+    "vs_condrule": -0.6648620129870151,
+    "vs_box": 3.098392857142851,
+    "cmean_vs_setfree": 4.56488636363636,
+    "R2": 0.14442813145210215,
+    "cond_viol_max": 0.047,
+    "all_arms_viol_max": {
+     "box": 0.041,
+     "margin_global": 0.045,
+     "margin_sd": 0.041,
+     "margin_asym": 0.038,
+     "cmean": 0.047,
+     "cavg": 0.047,
+     "cond": 0.047
+    }
+   },
+   "phoneme": {
+    "cells": 4,
+    "vs_setfree": 11.994488899167441,
+    "vs_condrule": -0.46740055504161937,
+    "vs_box": 8.509650786308978,
+    "cmean_vs_setfree": 11.57087419056429,
+    "R2": 0.3063893171139387,
+    "cond_viol_max": 0.041,
+    "all_arms_viol_max": {
+     "box": 0.037,
+     "margin_global": 0.037,
+     "margin_sd": 0.036,
+     "margin_asym": 0.024,
+     "cmean": 0.04,
+     "cavg": 0.041,
+     "cond": 0.041
+    }
+   },
+   "ilpd": {
+    "cells": 2,
+    "vs_setfree": 14.192606837606842,
+    "vs_condrule": -0.3254700854700865,
+    "vs_box": 12.242072649572657,
+    "cmean_vs_setfree": 13.655384615384625,
+    "R2": 0.4206090230489049,
+    "cond_viol_max": 0.024,
+    "all_arms_viol_max": {
+     "box": 0.023,
+     "margin_global": 0.018,
+     "margin_sd": 0.02,
+     "margin_asym": 0.018,
+     "cmean": 0.024,
+     "cavg": 0.024,
+     "cond": 0.024
+    }
+   },
+   "cylinder_bands": {
+    "cells": 2,
+    "vs_setfree": 6.035578703703703,
+    "vs_condrule": -0.7690740740740776,
+    "vs_box": 7.538217592592591,
+    "cmean_vs_setfree": 5.333634259259257,
+    "R2": 0.42663431416373476,
+    "cond_viol_max": 0.025,
+    "all_arms_viol_max": {
+     "box": 0.032,
+     "margin_global": 0.032,
+     "margin_sd": 0.032,
+     "margin_asym": 0.032,
+     "cmean": 0.025,
+     "cavg": 0.028,
+     "cond": 0.025
+    }
+   }
+  },
+  "mean_vs_setfree": 7.083297327466984,
+  "pos_vs_setfree": 8,
+  "mean_vs_condrule": -0.42029206842388156,
+  "pos_vs_condrule": 1,
+  "mean_vs_box": 6.755993941636869,
+  "mean_cmean_vs_setfree": 6.798841531077083,
+  "n": 9,
+  "cond_viol_max": 0.057
+ },
+ "H1": true,
+ "H2": false,
+ "V": true,
+ "kill": true
+}

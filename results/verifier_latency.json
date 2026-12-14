@@ -1,0 +1,74 @@
+{
+  "_note": "single CPU thread; times in ms",
+  "datasets": {
+    "breast_cancer": {
+      "n_features": 30,
+      "ibp_ms_per_feature": 0.1571007383366426,
+      "exact_ms_per_feature": 3.448957670480013,
+      "precomputed_ms_per_sample": 0.009193542625820427,
+      "cold_exact_ms_per_sample": 12.2150949947536
+    },
+    "credit": {
+      "n_features": 20,
+      "ibp_ms_per_feature": 0.15997234731912613,
+      "exact_ms_per_feature": 2.895647333934903,
+      "precomputed_ms_per_sample": 0.0085403211414814,
+      "cold_exact_ms_per_sample": 7.975360546261072
+    },
+    "adult": {
+      "n_features": 14,
+      "ibp_ms_per_feature": 0.1769376519535269,
+      "exact_ms_per_feature": 3.2763840364558354,
+      "precomputed_ms_per_sample": 0.00822778744623065,
+      "cold_exact_ms_per_sample": 3.9053392224013805
+    },
+    "heart_disease": {
+      "n_features": 13,
+      "ibp_ms_per_feature": 0.16189774928184658,
+      "exact_ms_per_feature": 2.96649938592544,
+      "precomputed_ms_per_sample": 0.011140785989214162,
+      "cold_exact_ms_per_sample": 4.502085708081722
+    },
+    "diabetes": {
+      "n_features": 8,
+      "ibp_ms_per_feature": 0.15217752661556005,
+      "exact_ms_per_feature": 3.262628451921046,
+      "precomputed_ms_per_sample": 0.00850469261020809,
+      "cold_exact_ms_per_sample": 4.3739658035337925
+    },
+    "spambase": {
+      "n_features": 57,
+      "ibp_ms_per_feature": 0.14972632848902753,
+      "exact_ms_per_feature": 1.0681752311555963,
+      "precomputed_ms_per_sample": 0.008331610741302063,
+      "cold_exact_ms_per_sample": 12.433450631797314
+    },
+    "phoneme": {
+      "n_features": 5,
+      "ibp_ms_per_feature": 0.1697855070233345,
+      "exact_ms_per_feature": 3.742091730237007,
+      "precomputed_ms_per_sample": 0.008062173497831237,
+      "cold_exact_ms_per_sample": 4.851431269198656
+    },
+    "ilpd": {
+      "n_features": 10,
+      "ibp_ms_per_feature": 0.17161527648568153,
+      "exact_ms_per_feature": 2.8214367106556892,
+      "precomputed_ms_per_sample": 0.009581613808106152,
+      "cold_exact_ms_per_sample": 4.246429819613695
+    },
+    "cylinder_bands": {
+      "n_features": 37,
+      "ibp_ms_per_feature": 0.17516521384587158,
+      "exact_ms_per_feature": 2.772551860559631,
+      "precomputed_ms_per_sample": 0.01012431285171597,
+      "cold_exact_ms_per_sample": 11.83298772200942
+    }
+  },
+  "_summary": {
+    "median_cold_exact_ms_per_sample": 4.851431269198656,
+    "max_cold_exact_ms_per_sample": 12.433450631797314,
+    "c2_threshold_ms": 50.0,
+    "c2_pass": true
+  }
+}

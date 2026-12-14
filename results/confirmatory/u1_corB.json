@@ -1,0 +1,222 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_n_groups": 3,
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "settings": {
+    "Q1 matched MCAR (does grouping fix per-group risk?)": {
+      "cal_mask": "mcar",
+      "eval_mask": "mcar",
+      "datasets": {
+        "adult": {
+          "marginal": {
+            "cov": 1.0,
+            "risk": 0.022395087001023543,
+            "max_group_risk": 0.043681892910008374
+          },
+          "grouped": {
+            "cov": 1.0,
+            "risk": 0.022395087001023543,
+            "max_group_risk": 0.043681892910008374
+          }
+        },
+        "spambase": {
+          "marginal": {
+            "cov": 1.0,
+            "risk": 0.015184381778741865,
+            "max_group_risk": 0.020518310574257792
+          },
+          "grouped": {
+            "cov": 1.0,
+            "risk": 0.015184381778741865,
+            "max_group_risk": 0.020518310574257792
+          }
+        },
+        "credit": {
+          "marginal": {
+            "cov": 0.914,
+            "risk": 0.048,
+            "max_group_risk": 0.12701772037486322
+          },
+          "grouped": {
+            "cov": 0.81499692066207,
+            "risk": 0.0193101187674214,
+            "max_group_risk": 0.0307246963562753
+          }
+        },
+        "diabetes": {
+          "marginal": {
+            "cov": 0.9662337662337661,
+            "risk": 0.04155844155844156,
+            "max_group_risk": 0.11026386152547145
+          },
+          "grouped": {
+            "cov": 0.9529471953175502,
+            "risk": 0.024768740031897926,
+            "max_group_risk": 0.024768740031897926
+          }
+        },
+        "phoneme": {
+          "marginal": {
+            "cov": 0.8913123844731977,
+            "risk": 0.06950092421441775,
+            "max_group_risk": 0.0742846205540244
+          },
+          "grouped": {
+            "cov": 0.8536044362292051,
+            "risk": 0.05064695009242144,
+            "max_group_risk": 0.05869842968892899
+          }
+        },
+        "ilpd": {
+          "marginal": {
+            "cov": 0.9449152542372881,
+            "risk": 0.02542372881355932,
+            "max_group_risk": 0.05883817188374312
+          },
+          "grouped": {
+            "cov": 0.9024988451476608,
+            "risk": 0.011416709911779968,
+            "max_group_risk": 0.011416709911779968
+          }
+        }
+      },
+      "marginal_group_violations": 2,
+      "grouped_group_violations": 0,
+      "n": 6,
+      "infeasible": [
+        {
+          "dataset": "heart_disease",
+          "n_cal": 30,
+          "per_group_points_required": 39,
+          "total_points_required": 117
+        },
+        {
+          "dataset": "breast_cancer",
+          "n_cal": 57,
+          "per_group_points_required": 39,
+          "total_points_required": 117
+        },
+        {
+          "dataset": "cylinder_bands",
+          "n_cal": 54,
+          "per_group_points_required": 39,
+          "total_points_required": 117
+        }
+      ],
+      "n_infeasible": 3,
+      "marginal_mean_cov": 0.9527435674907087,
+      "grouped_mean_cov": 0.920674566226081
+    },
+    "Q2 MCAR->MNAR shift (grouping should NOT fix it)": {
+      "cal_mask": "mcar",
+      "eval_mask": "extreme",
+      "datasets": {
+        "adult": {
+          "marginal": {
+            "cov": 1.0,
+            "risk": 0.0643193449334698,
+            "max_group_risk": 0.10386189143330833
+          },
+          "grouped": {
+            "cov": 1.0,
+            "risk": 0.0643193449334698,
+            "max_group_risk": 0.10386189143330833
+          }
+        },
+        "spambase": {
+          "marginal": {
+            "cov": 1.0,
+            "risk": 0.13622559652928418,
+            "max_group_risk": 0.17665660408890696
+          },
+          "grouped": {
+            "cov": 1.0,
+            "risk": 0.13622559652928418,
+            "max_group_risk": 0.17665660408890696
+          }
+        },
+        "credit": {
+          "marginal": {
+            "cov": 0.916,
+            "risk": 0.12,
+            "max_group_risk": 0.47519480519480517
+          },
+          "grouped": {
+            "cov": 0.8211866974136373,
+            "risk": 0.06267860372580937,
+            "max_group_risk": 0.14479624542124542
+          }
+        },
+        "diabetes": {
+          "marginal": {
+            "cov": 0.9584415584415584,
+            "risk": 0.1090909090909091,
+            "max_group_risk": 0.15653250773993807
+          },
+          "grouped": {
+            "cov": 0.9115690168818272,
+            "risk": 0.07710691823899371,
+            "max_group_risk": 0.07710691823899371
+          }
+        },
+        "phoneme": {
+          "marginal": {
+            "cov": 0.8709796672828096,
+            "risk": 0.15194085027726434,
+            "max_group_risk": 0.18239418375704206
+          },
+          "grouped": {
+            "cov": 0.8155268022181146,
+            "risk": 0.11940850277264323,
+            "max_group_risk": 0.14499850753783644
+          }
+        },
+        "ilpd": {
+          "marginal": {
+            "cov": 0.9110169491525424,
+            "risk": 0.07627118644067797,
+            "max_group_risk": 0.12595745215882517
+          },
+          "grouped": {
+            "cov": 0.9536145617667356,
+            "risk": 0.03271652864044168,
+            "max_group_risk": 0.03271652864044168
+          }
+        }
+      },
+      "marginal_group_violations": 6,
+      "grouped_group_violations": 4,
+      "n": 6,
+      "infeasible": [
+        {
+          "dataset": "heart_disease",
+          "n_cal": 30,
+          "per_group_points_required": 39,
+          "total_points_required": 117
+        },
+        {
+          "dataset": "breast_cancer",
+          "n_cal": 57,
+          "per_group_points_required": 39,
+          "total_points_required": 117
+        },
+        {
+          "dataset": "cylinder_bands",
+          "n_cal": 54,
+          "per_group_points_required": 39,
+          "total_points_required": 117
+        }
+      ],
+      "n_infeasible": 3,
+      "marginal_mean_cov": 0.9427396958128184,
+      "grouped_mean_cov": 0.9169828463800523
+    }
+  }
+}

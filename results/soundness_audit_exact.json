@@ -1,0 +1,32 @@
+{
+  "n_cases": 10008,
+  "oracle": "independent numpy float64 interval-arithmetic branch-and-bound",
+  "oracle_tol": 1e-08,
+  "unconverged_enclosures": 0,
+  "max_soundness_deviation": 9.094947017729282e-12,
+  "max_completeness_deviation": 0.0012309760015762339,
+  "max_oracle_enclosure_width": 9.999628793402882e-09,
+  "soundness_violations": {
+    "tol_0.0001": 0,
+    "tol_1e-06": 0,
+    "tol_1e-08": 0
+  },
+  "worst_soundness_case": {
+    "tag": "rand377",
+    "interval": [
+      -3.4248707696570166,
+      -0.3968480729333752
+    ],
+    "exact": [
+      2287.555966325939,
+      10937.006200435131
+    ],
+    "oracle": {
+      "Lmin": 2287.555966319457,
+      "Umin": 2287.5559663259423,
+      "Lmax": 10937.00620043514,
+      "Umax": 10937.006200445128
+    }
+  },
+  "runtime_sec": 6544.85339474678
+}

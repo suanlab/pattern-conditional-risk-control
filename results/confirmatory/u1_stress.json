@@ -1,0 +1,470 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "_missing_rate": 0.1,
+  "settings": {
+    "A0 baseline (matched MCAR)": {
+      "cal_mask": "mcar",
+      "eval_mask": "mcar",
+      "allocation": "uniform",
+      "rho_min": 0.0,
+      "datasets": {
+        "adult": {
+          "rho": 0.0,
+          "eval_cov": 1.0,
+          "eval_risk": 0.022395087001023543,
+          "violation": false,
+          "degenerate": true
+        },
+        "spambase": {
+          "rho": 0.0,
+          "eval_cov": 1.0,
+          "eval_risk": 0.015184381778741865,
+          "violation": false,
+          "degenerate": true
+        },
+        "heart_disease": {
+          "rho": 0.68,
+          "eval_cov": 0.8774193548387098,
+          "eval_risk": 0.012903225806451613,
+          "violation": false,
+          "degenerate": false
+        },
+        "credit": {
+          "rho": 0.128,
+          "eval_cov": 0.914,
+          "eval_risk": 0.048,
+          "violation": false,
+          "degenerate": false
+        },
+        "breast_cancer": {
+          "rho": 0.02,
+          "eval_cov": 1.0,
+          "eval_risk": 0.017543859649122806,
+          "violation": false,
+          "degenerate": false
+        },
+        "diabetes": {
+          "rho": 0.128,
+          "eval_cov": 0.9662337662337661,
+          "eval_risk": 0.04155844155844156,
+          "violation": false,
+          "degenerate": false
+        },
+        "phoneme": {
+          "rho": 0.17999999999999997,
+          "eval_cov": 0.8913123844731977,
+          "eval_risk": 0.06950092421441775,
+          "violation": false,
+          "degenerate": false
+        },
+        "ilpd": {
+          "rho": 0.16799999999999998,
+          "eval_cov": 0.9423728813559322,
+          "eval_risk": 0.023728813559322035,
+          "violation": false,
+          "degenerate": false
+        },
+        "cylinder_bands": {
+          "rho": 0.4200000000000001,
+          "eval_cov": 0.8777777777777777,
+          "eval_risk": 0.018518518518518517,
+          "violation": false,
+          "degenerate": false
+        }
+      },
+      "n_violations": 0,
+      "n_evaluated": 9,
+      "mean_cov": 0.9410129071865982,
+      "mean_risk": 0.02992591689844885,
+      "max_risk": 0.06950092421441775
+    },
+    "(a) P3 shift: calibrate MCAR -> test MNAR": {
+      "cal_mask": "mcar",
+      "eval_mask": "extreme",
+      "allocation": "uniform",
+      "rho_min": 0.0,
+      "datasets": {
+        "adult": {
+          "rho": 0.0,
+          "eval_cov": 1.0,
+          "eval_risk": 0.0643193449334698,
+          "violation": false,
+          "degenerate": true
+        },
+        "spambase": {
+          "rho": 0.0,
+          "eval_cov": 1.0,
+          "eval_risk": 0.13622559652928418,
+          "violation": true,
+          "degenerate": true
+        },
+        "heart_disease": {
+          "rho": 0.68,
+          "eval_cov": 0.8838709677419356,
+          "eval_risk": 0.01935483870967742,
+          "violation": false,
+          "degenerate": false
+        },
+        "credit": {
+          "rho": 0.128,
+          "eval_cov": 0.916,
+          "eval_risk": 0.12,
+          "violation": true,
+          "degenerate": false
+        },
+        "breast_cancer": {
+          "rho": 0.02,
+          "eval_cov": 1.0,
+          "eval_risk": 0.017543859649122806,
+          "violation": false,
+          "degenerate": false
+        },
+        "diabetes": {
+          "rho": 0.128,
+          "eval_cov": 0.9584415584415584,
+          "eval_risk": 0.1090909090909091,
+          "violation": true,
+          "degenerate": false
+        },
+        "phoneme": {
+          "rho": 0.17999999999999997,
+          "eval_cov": 0.8709796672828096,
+          "eval_risk": 0.15194085027726434,
+          "violation": true,
+          "degenerate": false
+        },
+        "ilpd": {
+          "rho": 0.16799999999999998,
+          "eval_cov": 0.9220338983050848,
+          "eval_risk": 0.09152542372881355,
+          "violation": false,
+          "degenerate": false
+        },
+        "cylinder_bands": {
+          "rho": 0.4200000000000001,
+          "eval_cov": 0.774074074074074,
+          "eval_risk": 0.025925925925925925,
+          "violation": false,
+          "degenerate": false
+        }
+      },
+      "n_violations": 4,
+      "n_evaluated": 9,
+      "mean_cov": 0.925044462871718,
+      "mean_risk": 0.08176963876049634,
+      "max_risk": 0.15194085027726434
+    },
+    "(a) matched MNAR (theorem should hold)": {
+      "cal_mask": "extreme",
+      "eval_mask": "extreme",
+      "allocation": "uniform",
+      "rho_min": 0.0,
+      "datasets": {
+        "adult": {
+          "rho": 0.0,
+          "eval_cov": 1.0,
+          "eval_risk": 0.0643193449334698,
+          "violation": false,
+          "degenerate": true
+        },
+        "spambase": {
+          "rho": 0.45999999999999996,
+          "eval_cov": 0.9149674620390454,
+          "eval_risk": 0.07245119305856831,
+          "violation": false,
+          "degenerate": false
+        },
+        "heart_disease": {
+          "rho": 0.7000000000000001,
+          "eval_cov": 0.8903225806451613,
+          "eval_risk": 0.025806451612903226,
+          "violation": false,
+          "degenerate": false
+        },
+        "credit": {
+          "rho": 0.8,
+          "eval_cov": 0.732,
+          "eval_risk": 0.038,
+          "violation": false,
+          "degenerate": false
+        },
+        "breast_cancer": {
+          "rho": 0.04,
+          "eval_cov": 0.9964912280701753,
+          "eval_risk": 0.017543859649122806,
+          "violation": false,
+          "degenerate": false
+        },
+        "diabetes": {
+          "rho": 0.62,
+          "eval_cov": 0.8103896103896104,
+          "eval_risk": 0.033766233766233764,
+          "violation": false,
+          "degenerate": false
+        },
+        "phoneme": {
+          "rho": 0.34,
+          "eval_cov": 0.7460258780036968,
+          "eval_risk": 0.07874306839186693,
+          "violation": false,
+          "degenerate": false
+        },
+        "ilpd": {
+          "rho": 0.82,
+          "eval_cov": 0.7796610169491526,
+          "eval_risk": 0.006779661016949152,
+          "violation": false,
+          "degenerate": false
+        },
+        "cylinder_bands": {
+          "rho": 0.5399999999999999,
+          "eval_cov": 0.7407407407407407,
+          "eval_risk": 0.018518518518518517,
+          "violation": false,
+          "degenerate": false
+        }
+      },
+      "n_violations": 0,
+      "n_evaluated": 9,
+      "mean_cov": 0.845622057426398,
+      "mean_risk": 0.03954759232751473,
+      "max_risk": 0.07874306839186693
+    },
+    "(c) width-allocated vector chain": {
+      "cal_mask": "mcar",
+      "eval_mask": "mcar",
+      "allocation": "width",
+      "rho_min": 0.0,
+      "datasets": {
+        "adult": {
+          "rho": 0.5823217590281097,
+          "eval_cov": 0.9114431934493347,
+          "eval_risk": 0.00843398157625384,
+          "violation": false,
+          "degenerate": false
+        },
+        "spambase": {
+          "rho": 0.8086063215669663,
+          "eval_cov": 0.8741865509761387,
+          "eval_risk": 0.006507592190889371,
+          "violation": false,
+          "degenerate": false
+        },
+        "heart_disease": {
+          "rho": 0.7781691311727974,
+          "eval_cov": 0.8774193548387096,
+          "eval_risk": 0.0064516129032258064,
+          "violation": false,
+          "degenerate": false
+        },
+        "credit": {
+          "rho": 0.6863155649588203,
+          "eval_cov": 0.806,
+          "eval_risk": 0.039999999999999994,
+          "violation": false,
+          "degenerate": false
+        },
+        "breast_cancer": {
+          "rho": 0.7676050475823512,
+          "eval_cov": 0.9543859649122807,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        },
+        "diabetes": {
+          "rho": 0.7167763904706157,
+          "eval_cov": 0.8519480519480519,
+          "eval_risk": 0.025974025974025976,
+          "violation": false,
+          "degenerate": false
+        },
+        "phoneme": {
+          "rho": 0.28525101889640236,
+          "eval_cov": 0.889463955637708,
+          "eval_risk": 0.06950092421441774,
+          "violation": false,
+          "degenerate": false
+        },
+        "ilpd": {
+          "rho": 0.49832746708577247,
+          "eval_cov": 0.864406779661017,
+          "eval_risk": 0.006779661016949152,
+          "violation": false,
+          "degenerate": false
+        },
+        "cylinder_bands": {
+          "rho": 0.679399983415543,
+          "eval_cov": 0.7888888888888889,
+          "eval_risk": 0.014814814814814814,
+          "violation": false,
+          "degenerate": false
+        }
+      },
+      "n_violations": 0,
+      "n_evaluated": 9,
+      "mean_cov": 0.8686825267013476,
+      "mean_risk": 0.019829179187841856,
+      "max_risk": 0.06950092421441774
+    },
+    "(b) radius floor rho>=0.5": {
+      "cal_mask": "mcar",
+      "eval_mask": "mcar",
+      "allocation": "uniform",
+      "rho_min": 0.5,
+      "datasets": {
+        "adult": {
+          "rho": 0.5,
+          "eval_cov": 0.958157625383828,
+          "eval_risk": 0.006919140225179118,
+          "violation": false,
+          "degenerate": false
+        },
+        "spambase": {
+          "rho": 0.5,
+          "eval_cov": 0.9783080260303688,
+          "eval_risk": 0.009544468546637744,
+          "violation": false,
+          "degenerate": false
+        },
+        "heart_disease": {
+          "rho": 0.78,
+          "eval_cov": 0.8451612903225806,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        },
+        "credit": {
+          "rho": 0.5,
+          "eval_cov": 0.8320000000000001,
+          "eval_risk": 0.018,
+          "violation": false,
+          "degenerate": false
+        },
+        "breast_cancer": {
+          "rho": 0.5,
+          "eval_cov": 0.9578947368421054,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        },
+        "diabetes": {
+          "rho": 0.5,
+          "eval_cov": 0.883116883116883,
+          "eval_risk": 0.023376623376623377,
+          "violation": false,
+          "degenerate": false
+        },
+        "phoneme": {
+          "rho": 0.5,
+          "eval_cov": 0.7615526802218116,
+          "eval_risk": 0.01367837338262477,
+          "violation": false,
+          "degenerate": false
+        },
+        "ilpd": {
+          "rho": 0.5,
+          "eval_cov": 0.8508474576271187,
+          "eval_risk": 0.003389830508474576,
+          "violation": false,
+          "degenerate": false
+        },
+        "cylinder_bands": {
+          "rho": 0.5399999999999999,
+          "eval_cov": 0.8407407407407407,
+          "eval_risk": 0.01111111111111111,
+          "violation": false,
+          "degenerate": false
+        }
+      },
+      "n_violations": 0,
+      "n_evaluated": 9,
+      "mean_cov": 0.8786421600317152,
+      "mean_risk": 0.009557727461183411,
+      "max_risk": 0.023376623376623377
+    },
+    "(b) radius floor rho>=0.8": {
+      "cal_mask": "mcar",
+      "eval_mask": "mcar",
+      "allocation": "uniform",
+      "rho_min": 0.8,
+      "datasets": {
+        "adult": {
+          "rho": 0.8000000000000002,
+          "eval_cov": 0.9363766632548618,
+          "eval_risk": 0.003316274309109519,
+          "violation": false,
+          "degenerate": false
+        },
+        "spambase": {
+          "rho": 0.9,
+          "eval_cov": 0.8481561822125814,
+          "eval_risk": 0.00043383947939262476,
+          "violation": false,
+          "degenerate": false
+        },
+        "heart_disease": {
+          "rho": 0.8600000000000001,
+          "eval_cov": 0.8451612903225806,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        },
+        "credit": {
+          "rho": 0.8000000000000002,
+          "eval_cov": 0.7139999999999999,
+          "eval_risk": 0.004,
+          "violation": false,
+          "degenerate": false
+        },
+        "breast_cancer": {
+          "rho": 0.8000000000000004,
+          "eval_cov": 0.9368421052631579,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        },
+        "diabetes": {
+          "rho": 0.8,
+          "eval_cov": 0.7714285714285715,
+          "eval_risk": 0.005194805194805195,
+          "violation": false,
+          "degenerate": false
+        },
+        "phoneme": {
+          "rho": 0.8,
+          "eval_cov": 0.6839186691312384,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        },
+        "ilpd": {
+          "rho": 0.8,
+          "eval_cov": 0.7694915254237289,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        },
+        "cylinder_bands": {
+          "rho": 0.8000000000000002,
+          "eval_cov": 0.7222222222222221,
+          "eval_risk": 0.0,
+          "violation": false,
+          "degenerate": false
+        }
+      },
+      "n_violations": 0,
+      "n_evaluated": 9,
+      "mean_cov": 0.8030663588065492,
+      "mean_risk": 0.0014383243314785932,
+      "max_risk": 0.005194805194805195
+    }
+  }
+}

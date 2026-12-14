@@ -1,0 +1,23 @@
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{certified (\%)} & \multicolumn{2}{c}{contains all (\%)} & \multicolumn{2}{c}{selective walk (\%)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+dataset & box & mean box & cond.\ box & best cond. & viol. & box & cond.\ box & interval & viol. \\
+\midrule
+\texttt{covertype}$^\dagger$ & 66.0 & 62.7 & 71.6 & 73.7 & 4.6 & 3.2 & 4.0 & 65.3 & 3.7 \\
+\texttt{support2}$^\dagger$ & 76.9 & 78.5 & 80.7 & 83.9 & 4.1 & 2.1 & 2.8 & 73.0 & 4.5 \\
+\texttt{hmeq}$^\dagger$ & 89.8 & 95.2 & 96.8 & 98.0 & 3.1 & 1.4 & 0.7 & 86.5 & 0.0 \\
+\texttt{bank\_nat}$^\dagger$ & 74.4 & 46.1 & 73.3 & 86.4 & 3.9 & 9.9 & 6.2 & 73.4 & 4.1 \\
+\addlinespace[2pt]
+\texttt{adult} & 91.7 & 89.2 & 92.5 & 95.9 & 5.1 & 6.2 & 1.2 & 94.8 & 4.1 \\
+\texttt{spambase} & 94.9 & 70.3 & 82.1 & 97.6 & 3.1 & 2.7 & 0.1 & 96.7 & 5.2 \\
+\texttt{heart\_disease} & 60.4 & 61.7 & 60.5 & 64.6 & 3.0 & 16.7 & 35.7 & 0.0 & 0.0 \\
+\texttt{credit} & 48.8 & 49.2 & 51.5 & 58.6 & 2.7 & 7.4 & 6.2 & 17.5 & 3.2 \\
+\texttt{breast\_cancer} & 88.6 & 94.2 & 99.4 & 98.8 & 0.0 & 0.0 & 0.1 & 0.0 & 0.0 \\
+\texttt{diabetes} & 55.2 & 54.1 & 58.1 & 59.0 & 4.0 & 22.0 & 30.2 & 16.9 & 3.3 \\
+\texttt{phoneme} & 79.0 & 76.1 & 76.9 & 88.0 & 2.9 & 15.2 & 22.3 & 84.2 & 3.9 \\
+\texttt{ilpd} & 51.6 & 40.2 & 55.2 & 64.2 & 1.2 & 6.7 & 15.2 & 4.2 & 2.0 \\
+\texttt{cylinder\_bands} & 59.3 & 55.3 & 66.3 & 67.6 & 3.6 & 0.5 & 0.7 & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}

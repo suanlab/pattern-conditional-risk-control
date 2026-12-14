@@ -1,0 +1,144 @@
+{
+ "support2": {
+  "k6_a0.10": {
+   "n_pool": 749,
+   "n_cal": 374,
+   "k": 6,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.12553459957834132,
+    "holdout_acc": 0.951418324095207,
+    "rows": 15455
+   },
+   "cmean": {
+    "cert": 0.9524674232309746,
+    "viol_max": 0.033,
+    "viol_mean": 0.00595,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.9557662883845127,
+    "viol_max": 0.041,
+    "viol_mean": 0.0073,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.953256875834446,
+    "viol_max": 0.031,
+    "viol_mean": 0.0044,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.9597837783711617,
+    "viol_max": 0.047,
+    "viol_mean": 0.00985,
+    "abstain": 0.0
+   }
+  },
+  "k6_a0.05": {
+   "n_pool": 749,
+   "n_cal": 374,
+   "k": 6,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.12553459957834132,
+    "holdout_acc": 0.951418324095207,
+    "rows": 15455
+   },
+   "cmean": {
+    "cert": 0.8453575433911883,
+    "viol_max": 0.03,
+    "viol_mean": 0.0153,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.8513392523364486,
+    "viol_max": 0.035,
+    "viol_mean": 0.01755,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.8488658878504671,
+    "viol_max": 0.03,
+    "viol_mean": 0.01405,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.8480761682242992,
+    "viol_max": 0.04,
+    "viol_mean": 0.02775,
+    "abstain": 0.0
+   }
+  },
+  "k10_a0.10": {
+   "n_pool": 749,
+   "n_cal": 374,
+   "k": 10,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.22761619637084027,
+    "holdout_acc": 0.9038148027388327,
+    "rows": 15455
+   },
+   "cmean": {
+    "cert": 0.8544008678237649,
+    "viol_max": 0.042,
+    "viol_mean": 0.01195,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.8597455941255008,
+    "viol_max": 0.042,
+    "viol_mean": 0.01485,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.8543007343124165,
+    "viol_max": 0.038,
+    "viol_mean": 0.01125,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.8805836448598131,
+    "viol_max": 0.047,
+    "viol_mean": 0.0177,
+    "abstain": 0.0
+   }
+  },
+  "k10_a0.05": {
+   "n_pool": 749,
+   "n_cal": 374,
+   "k": 10,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.22761619637084027,
+    "holdout_acc": 0.9038148027388327,
+    "rows": 15455
+   },
+   "cmean": {
+    "cert": 0.6828445927903872,
+    "viol_max": 0.038,
+    "viol_mean": 0.01905,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.6888420560747663,
+    "viol_max": 0.038,
+    "viol_mean": 0.02675,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.6834463951935914,
+    "viol_max": 0.037,
+    "viol_mean": 0.0197,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.7270018024032042,
+    "viol_max": 0.039,
+    "viol_mean": 0.0243,
+    "abstain": 0.0
+   }
+  }
+ }
+}

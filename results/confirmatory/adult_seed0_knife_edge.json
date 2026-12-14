@@ -1,0 +1,195 @@
+{
+ "_note": "adult, retrained model s0, MAR mechanism gamma=1: per incomplete pattern, the complete-case risk the MCAR procedure estimates and the true pattern risk, at the last grid point whose complete-case risk is <= alpha=0.10 (script: scratchpad adult_s0.py, reproduced in scripts/diag_adult_knife_edge.py)",
+ "patterns": [
+  {
+   "pattern": 1,
+   "complete_case_risk": 0.0415,
+   "true_pattern_risk": 0.0535,
+   "grid_index": 100,
+   "missing_features": [
+    "age",
+    "fnlwgt",
+    "capital-loss",
+    "hours-per-week"
+   ],
+   "share": 0.1349
+  },
+  {
+   "pattern": 2,
+   "complete_case_risk": 0.0593,
+   "true_pattern_risk": 0.101,
+   "grid_index": 100,
+   "missing_features": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation"
+   ],
+   "share": 0.1184
+  },
+  {
+   "pattern": 3,
+   "complete_case_risk": 0.0586,
+   "true_pattern_risk": 0.0339,
+   "grid_index": 100,
+   "missing_features": [
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+   ],
+   "share": 0.1399
+  },
+  {
+   "pattern": 4,
+   "complete_case_risk": 0.0952,
+   "true_pattern_risk": 0.0465,
+   "grid_index": 100,
+   "missing_features": [
+    "age",
+    "fnlwgt",
+    "capital-loss",
+    "hours-per-week",
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation"
+   ],
+   "share": 0.087
+  },
+  {
+   "pattern": 5,
+   "complete_case_risk": 0.0916,
+   "true_pattern_risk": 0.0904,
+   "grid_index": 100,
+   "missing_features": [
+    "age",
+    "fnlwgt",
+    "capital-loss",
+    "hours-per-week",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+   ],
+   "share": 0.0768
+  },
+  {
+   "pattern": 6,
+   "complete_case_risk": 0.0969,
+   "true_pattern_risk": 0.1743,
+   "grid_index": 100,
+   "missing_features": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+   ],
+   "share": 0.0824
+  }
+ ],
+ "drivers": [
+  "capital-gain",
+  "education-num"
+ ],
+ "patterns_canonical": [
+  {
+   "pattern": 1,
+   "complete_case_risk": 0.094,
+   "true_pattern_risk": 0.0665,
+   "grid_index": 100,
+   "missing_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-loss"
+   ],
+   "share": 0.1554
+  },
+  {
+   "pattern": 2,
+   "complete_case_risk": 0.0208,
+   "true_pattern_risk": 0.015,
+   "grid_index": 78,
+   "missing_features": [
+    "hours-per-week",
+    "workclass",
+    "education",
+    "occupation"
+   ],
+   "share": 0.1424
+  },
+  {
+   "pattern": 3,
+   "complete_case_risk": 0.0734,
+   "true_pattern_risk": 0.0728,
+   "grid_index": 100,
+   "missing_features": [
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+   ],
+   "share": 0.1127
+  },
+  {
+   "pattern": 4,
+   "complete_case_risk": 0.0102,
+   "true_pattern_risk": 0.0108,
+   "grid_index": 64,
+   "missing_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-loss",
+    "hours-per-week",
+    "workclass",
+    "education",
+    "occupation"
+   ],
+   "share": 0.0672
+  },
+  {
+   "pattern": 5,
+   "complete_case_risk": 0.0708,
+   "true_pattern_risk": 0.0674,
+   "grid_index": 80,
+   "missing_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-loss",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+   ],
+   "share": 0.075
+  },
+  {
+   "pattern": 6,
+   "complete_case_risk": 0.0232,
+   "true_pattern_risk": 0.0166,
+   "grid_index": 78,
+   "missing_features": [
+    "hours-per-week",
+    "workclass",
+    "education",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+   ],
+   "share": 0.0977
+  }
+ ],
+ "drivers_canonical": [
+  "capital-gain",
+  "marital-status"
+ ]
+}

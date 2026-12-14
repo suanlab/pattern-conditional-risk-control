@@ -1,0 +1,74 @@
+{
+ "breast_cancer": {
+  "k9_a0.10": {
+   "n_pool": 114,
+   "n_cal": 57,
+   "k": 9,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.00858495773657104,
+    "holdout_acc": 0.9955056179775281,
+    "rows": 2275
+   },
+   "cmean": {
+    "cert": 0.997236403508772,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.9970061403508771,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.9976201754385964,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.9924486842105263,
+    "viol_max": 0.0,
+    "viol_mean": 0.0,
+    "abstain": 0.0
+   }
+  },
+  "k15_a0.10": {
+   "n_pool": 114,
+   "n_cal": 57,
+   "k": 15,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.0617924167626177,
+    "holdout_acc": 0.9707865168539326,
+    "rows": 2275
+   },
+   "cmean": {
+    "cert": 0.9762583333333333,
+    "viol_max": 0.016,
+    "viol_mean": 0.0008,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.9768438596491227,
+    "viol_max": 0.016,
+    "viol_mean": 0.0008,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.9784149122807018,
+    "viol_max": 0.016,
+    "viol_mean": 0.0008,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.9560978070175439,
+    "viol_max": 0.016,
+    "viol_mean": 0.0008,
+    "abstain": 0.0
+   }
+  }
+ }
+}

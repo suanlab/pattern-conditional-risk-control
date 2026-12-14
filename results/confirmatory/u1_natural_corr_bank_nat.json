@@ -1,0 +1,190 @@
+{
+ "_note": "Correctness target calibrated on records that show the pattern (protocol_natural_y.json, exp. 2).",
+ "n_complete": 6162,
+ "min_pool": 60,
+ "patterns_all": {
+  "contact": 2476,
+  "job": 23,
+  "job,contact": 7,
+  "job,education": 12,
+  "job,education,contact": 12,
+  "education": 212,
+  "education,contact": 139
+ },
+ "cells": {
+  "a0.10": {
+   "contact": {
+    "n_pool": 2476,
+    "pattern": [
+     "contact"
+    ],
+    "label_rate_pool": 0.04038772213247173,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 0.9902548789978027,
+     "risk_mean": 0.07525969296693802,
+     "abstain_rate": 0.001,
+     "n_cal": 1238
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 3081
+    },
+    "agree_complete": {
+     "violation_rate": 0.0,
+     "certified": 1.0,
+     "risk_mean": 0.08319871872663498,
+     "abstain_rate": 0.0,
+     "n_cal": 3081
+    }
+   },
+   "education": {
+    "n_pool": 212,
+    "pattern": [
+     "education"
+    ],
+    "label_rate_pool": 0.2358490566037736,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 106
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 3081
+    },
+    "agree_complete": {
+     "violation_rate": 1.0,
+     "certified": 1.0,
+     "risk_mean": 0.18396228551864624,
+     "abstain_rate": 0.0,
+     "n_cal": 3081
+    }
+   },
+   "education,contact": {
+    "n_pool": 139,
+    "pattern": [
+     "education",
+     "contact"
+    ],
+    "label_rate_pool": 0.02158273381294964,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 0.17599999904632568,
+     "risk_mean": 0.011395683512091637,
+     "abstain_rate": 0.824,
+     "n_cal": 69
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 3081
+    },
+    "agree_complete": {
+     "violation_rate": 0.0,
+     "certified": 1.0,
+     "risk_mean": 0.06474818289279938,
+     "abstain_rate": 0.0,
+     "n_cal": 3081
+    }
+   }
+  },
+  "a0.05": {
+   "contact": {
+    "n_pool": 2476,
+    "pattern": [
+     "contact"
+    ],
+    "label_rate_pool": 0.04038772213247173,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 1238
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 3081
+    },
+    "agree_complete": {
+     "violation_rate": 1.0,
+     "certified": 1.0,
+     "risk_mean": 0.08319871872663498,
+     "abstain_rate": 0.0,
+     "n_cal": 3081
+    }
+   },
+   "education": {
+    "n_pool": 212,
+    "pattern": [
+     "education"
+    ],
+    "label_rate_pool": 0.2358490566037736,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 106
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 3081
+    },
+    "agree_complete": {
+     "violation_rate": 1.0,
+     "certified": 1.0,
+     "risk_mean": 0.18396228551864624,
+     "abstain_rate": 0.0,
+     "n_cal": 3081
+    }
+   },
+   "education,contact": {
+    "n_pool": 139,
+    "pattern": [
+     "education",
+     "contact"
+    ],
+    "label_rate_pool": 0.02158273381294964,
+    "corr_pattern": {
+     "violation_rate": 0.01,
+     "certified": 0.009999999776482582,
+     "risk_mean": 0.0006474819965660572,
+     "abstain_rate": 0.99,
+     "n_cal": 69
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 3081
+    },
+    "agree_complete": {
+     "violation_rate": 1.0,
+     "certified": 1.0,
+     "risk_mean": 0.06474818289279938,
+     "abstain_rate": 0.0,
+     "n_cal": 3081
+    }
+   }
+  }
+ }
+}

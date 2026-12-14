@@ -1,0 +1,458 @@
+{
+ "risk box - containment (symmetric, as in paper) | binding, k-cells": {
+  "canonical": {
+   "mean": 53.57039913625438,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s0": {
+   "mean": 53.16853906814741,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s1": {
+   "mean": 52.64576566587222,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s2": {
+   "mean": 52.862568248468776,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s3": {
+   "mean": 52.87781253321423,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s4": {
+   "mean": 52.968812387059614,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  }
+ },
+ "risk box - containment (symmetric, as in paper) | common cells": {
+  "canonical": {
+   "mean": 60.0425391317055,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s0": {
+   "mean": 59.84383479016789,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s1": {
+   "mean": 58.864167491687894,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s2": {
+   "mean": 59.258482805307125,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s3": {
+   "mean": 59.294088757782305,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s4": {
+   "mean": 59.4824216754952,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  }
+ },
+ "risk box - containment (same quantile family) | binding, k-cells": {
+  "canonical": {
+   "mean": 49.00246482702782,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s0": {
+   "mean": 49.19789635464355,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s1": {
+   "mean": 48.28751246666411,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s2": {
+   "mean": 49.286671478476585,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s3": {
+   "mean": 49.22649448147203,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s4": {
+   "mean": 49.06494220737031,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  }
+ },
+ "risk box - containment (same quantile family) | common cells": {
+  "canonical": {
+   "mean": 57.09402453611938,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s0": {
+   "mean": 57.57892269452834,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s1": {
+   "mean": 56.0548543143812,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s2": {
+   "mean": 57.056733683153965,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s3": {
+   "mean": 57.20969059890199,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s4": {
+   "mean": 57.313362370758455,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  }
+ },
+ "risk box - best of old set-free (global, adaptive) | binding, k-cells": {
+  "canonical": {
+   "mean": 3.286971025860362,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  },
+  "s0": {
+   "mean": 2.648897017120378,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s1": {
+   "mean": 1.7254368609286894,
+   "wins": 6,
+   "losses": 3,
+   "sign_p": 0.5078125
+  },
+  "s2": {
+   "mean": 2.9557319053276663,
+   "wins": 8,
+   "losses": 1,
+   "sign_p": 0.0390625
+  },
+  "s3": {
+   "mean": 2.6639105531834666,
+   "wins": 8,
+   "losses": 1,
+   "sign_p": 0.0390625
+  },
+  "s4": {
+   "mean": 3.3672638893336,
+   "wins": 9,
+   "losses": 0,
+   "sign_p": 0.00390625
+  }
+ },
+ "risk box - best of old set-free (global, adaptive) | common cells": {
+  "canonical": {
+   "mean": 1.9262651669381532,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s0": {
+   "mean": 1.7540624389092723,
+   "wins": 6,
+   "losses": 3,
+   "sign_p": 0.5078125
+  },
+  "s1": {
+   "mean": 0.22892801325942458,
+   "wins": 4,
+   "losses": 5,
+   "sign_p": 1.0
+  },
+  "s2": {
+   "mean": 1.4694843815689376,
+   "wins": 6,
+   "losses": 3,
+   "sign_p": 0.5078125
+  },
+  "s3": {
+   "mean": 1.3311854688382316,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s4": {
+   "mean": 2.2651983219581795,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  }
+ },
+ "risk box - best of all set-free (+ asymmetric) | binding, k-cells": {
+  "canonical": {
+   "mean": 0.36149181021975313,
+   "wins": 6,
+   "losses": 3,
+   "sign_p": 0.5078125
+  },
+  "s0": {
+   "mean": 0.08103790719726857,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s1": {
+   "mean": -0.9922151535544237,
+   "wins": 3,
+   "losses": 6,
+   "sign_p": 0.5078125
+  },
+  "s2": {
+   "mean": -0.009163719848425789,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s3": {
+   "mean": 0.1274310081700484,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s4": {
+   "mean": 0.8016177115369666,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  }
+ },
+ "risk box - best of all set-free (+ asymmetric) | common cells": {
+  "canonical": {
+   "mean": 0.3057059843800297,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s0": {
+   "mean": 0.0343863351653626,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s1": {
+   "mean": -1.3723236393524052,
+   "wins": 3,
+   "losses": 6,
+   "sign_p": 0.5078125
+  },
+  "s2": {
+   "mean": -0.8240445443327062,
+   "wins": 4,
+   "losses": 5,
+   "sign_p": 1.0
+  },
+  "s3": {
+   "mean": -0.3142950322644139,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s4": {
+   "mean": 0.5805970836050074,
+   "wins": 6,
+   "losses": 3,
+   "sign_p": 0.5078125
+  }
+ },
+ "risk box - asymmetric margin alone | binding, k-cells": {
+  "canonical": {
+   "mean": 2.0466221317608775,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s0": {
+   "mean": 1.3289692684548728,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s1": {
+   "mean": 0.5423619896501788,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s2": {
+   "mean": 1.1743380415991715,
+   "wins": 6,
+   "losses": 3,
+   "sign_p": 0.5078125
+  },
+  "s3": {
+   "mean": 2.1368546768246537,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s4": {
+   "mean": 2.584008282370957,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  }
+ },
+ "risk box - asymmetric margin alone | common cells": {
+  "canonical": {
+   "mean": 2.284219746467741,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s0": {
+   "mean": 1.6324508126228645,
+   "wins": 8,
+   "losses": 1,
+   "sign_p": 0.0390625
+  },
+  "s1": {
+   "mean": 0.37800210103095444,
+   "wins": 4,
+   "losses": 5,
+   "sign_p": 1.0
+  },
+  "s2": {
+   "mean": 0.7625890700617739,
+   "wins": 5,
+   "losses": 4,
+   "sign_p": 1.0
+  },
+  "s3": {
+   "mean": 1.9955026537702283,
+   "wins": 7,
+   "losses": 2,
+   "sign_p": 0.1796875
+  },
+  "s4": {
+   "mean": 2.549214904632038,
+   "wins": 8,
+   "losses": 1,
+   "sign_p": 0.0390625
+  }
+ },
+ "floored box - best of all set-free | binding, k-cells": {
+  "canonical": {
+   "mean": -15.51678537658925,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s0": {
+   "mean": -16.676798532006583,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s1": {
+   "mean": -17.76570288294022,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s2": {
+   "mean": -17.341100965269916,
+   "wins": 1,
+   "losses": 8,
+   "sign_p": 0.0390625
+  },
+  "s3": {
+   "mean": -16.512184306862647,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s4": {
+   "mean": -17.009443442381748,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  }
+ },
+ "floored box - best of all set-free | common cells": {
+  "canonical": {
+   "mean": -20.716176445664967,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s0": {
+   "mean": -22.087905192408048,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s1": {
+   "mean": -23.22958431840145,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s2": {
+   "mean": -23.384662746964754,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s3": {
+   "mean": -22.189855559516534,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  },
+  "s4": {
+   "mean": -22.667572856806167,
+   "wins": 0,
+   "losses": 9,
+   "sign_p": 0.00390625
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "_comment": "Pre-registered BEFORE running scripts/run_u1_pattern.py.",
+ "frozen_on": "2026-09-26",
+ "question": "Marginal risk calibration controls risk averaged over missingness patterns. Does calibrating per test pattern -- applying the test instance's pattern to every complete calibration record (missing-data augmentation) -- control the risk of each pattern, and at what coverage cost?",
+ "guarantee": "for a fixed pattern m under MCAR (M independent of X) and complete i.i.d. calibration records, the losses l_tau(X_i, m) are i.i.d. Bernoulli(R_m(tau)), so Theorem 1 gives Pr(R_m(tau_hat_m) <= alpha) >= 1 - delta for that pattern",
+ "datasets": [
+  "adult",
+  "spambase",
+  "heart_disease",
+  "credit",
+  "breast_cancer",
+  "diabetes",
+  "phoneme",
+  "ilpd",
+  "cylinder_bands"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "delta": 0.05,
+ "missing_rates": [
+  0.1,
+  0.3,
+  0.5
+ ],
+ "alphas": [
+  0.1,
+  0.05,
+  0.02
+ ],
+ "cells": "defined by the actual number of missing features k (duplicate k per dataset counted once)",
+ "arms": {
+  "box_marg": "risk box, one tau for all patterns (the paper's method)",
+  "box_pc": "risk box, tau walked separately for each test pattern on all calibration records",
+  "asym_marg": "asymmetric per-feature margin rule, one c for all patterns",
+  "asym_pc": "asymmetric margin rule, c walked separately per test pattern"
+ },
+ "grids": "tau: 101 values in [0,0.5]; c: 201 values in [0,20]; identical to the decisive experiment",
+ "pattern_evaluation": "per (dataset, cell, seed), 50 patterns drawn uniformly among k-subsets with a fixed seed; each pattern is applied to every evaluation record; realised pattern risk R_m is measured; a pattern is DEMONSTRABLY over budget if the one-sided 95% Clopper-Pearson LOWER bound of R_m exceeds alpha",
+ "coverage": "each evaluation record under its own simulated pattern",
+ "primary": "fraction of sampled patterns demonstrably over budget, box_marg vs box_pc, per dataset averaged over its feasible cells and seeds; exact two-sided sign test over datasets",
+ "decision_rule": {
+  "pattern_calibration_earns_its_place": "box_pc has a lower demonstrably-over-budget fraction than box_marg on a majority of datasets with sign p < 0.05 over datasets with non-zero difference, AND the pooled box_pc fraction is <= 0.05",
+  "otherwise": "the paper does not claim a practical pattern-conditional advantage"
+ },
+ "secondary": [
+  "the same comparison for asym_marg vs asym_pc",
+  "coverage cost box_pc - box_marg per dataset",
+  "box_pc vs asym_pc coverage (does the box matter under pattern conditioning?)",
+  "worst sampled-pattern realised risk per method"
+ ],
+ "replication": "rerun on models/seeds/s0..s4; reported regardless; the primary is re-evaluated per model",
+ "reported_regardless": "every arm, every cell, feasibility counts"
+}

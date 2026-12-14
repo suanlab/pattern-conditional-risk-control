@@ -1,0 +1,84 @@
+{
+ "_note": "Correctness target calibrated on records that show the pattern (protocol_natural_y.json, exp. 2).",
+ "n_complete": 540,
+ "min_pool": 60,
+ "patterns_all": {
+  "TSH": 9,
+  "TSH,T3": 20,
+  "TSH,T3,TT4,T4U,FTI": 34,
+  "TSH,T3,TT4,T4U,FTI,sex": 1,
+  "TSH,T3,sex": 2,
+  "TSH,TT4,T4U,FTI": 6,
+  "TSH,TT4,T4U,FTI,sex": 1,
+  "TSH,sex": 1,
+  "T3": 102,
+  "T3,TT4,T4U,FTI": 3,
+  "T3,sex": 4,
+  "TT4": 1,
+  "TT4,T4U,FTI,sex": 1,
+  "T4U,FTI": 15,
+  "sex": 15
+ },
+ "cells": {
+  "a0.10": {
+   "T3": {
+    "n_pool": 102,
+    "pattern": [
+     "T3"
+    ],
+    "label_rate_pool": 0.0,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 1.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 0.0,
+     "n_cal": 51
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.23823530972003937,
+     "risk_mean": 0.0,
+     "abstain_rate": 0.0,
+     "n_cal": 270
+    },
+    "agree_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.15392157435417175,
+     "risk_mean": 0.0,
+     "abstain_rate": 0.0,
+     "n_cal": 270
+    }
+   }
+  },
+  "a0.05": {
+   "T3": {
+    "n_pool": 102,
+    "pattern": [
+     "T3"
+    ],
+    "label_rate_pool": 0.0,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 0.0,
+     "risk_mean": 0.0,
+     "abstain_rate": 1.0,
+     "n_cal": 51
+    },
+    "corr_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.019607843831181526,
+     "risk_mean": 0.0,
+     "abstain_rate": 0.0,
+     "n_cal": 270
+    },
+    "agree_complete": {
+     "violation_rate": 0.0,
+     "certified": 0.019588235765695572,
+     "risk_mean": 0.0,
+     "abstain_rate": 0.0,
+     "n_cal": 270
+    }
+   }
+  }
+ }
+}

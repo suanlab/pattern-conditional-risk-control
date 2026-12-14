@@ -1,0 +1,87 @@
+{
+ "_note": "exploratory; held-out pool as population; see script docstring",
+ "delta": 0.05,
+ "datasets": {},
+ "lemma_check": {
+  "diabetes_k1": {
+   "records": 154,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "diabetes_k2": {
+   "records": 154,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "diabetes_k3": {
+   "records": 154,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "diabetes_k4": {
+   "records": 154,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "phoneme_k1": {
+   "records": 1081,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "phoneme_k2": {
+   "records": 1081,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "phoneme_k3": {
+   "records": 1081,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "phoneme_k4": {
+   "records": 1081,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "ilpd_k1": {
+   "records": 117,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "ilpd_k2": {
+   "records": 117,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "ilpd_k3": {
+   "records": 117,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "ilpd_k4": {
+   "records": 117,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "heart_disease_k1": {
+   "records": 61,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "heart_disease_k2": {
+   "records": 61,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "heart_disease_k3": {
+   "records": 61,
+   "grid": 101,
+   "mismatches": 0
+  },
+  "heart_disease_k4": {
+   "records": 61,
+   "grid": 101,
+   "mismatches": 0
+  }
+ }
+}

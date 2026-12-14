@@ -1,0 +1,43 @@
+{
+ "_comment": "Pre-registered BEFORE implementing or running either experiment. Prior contact: per-dataset label rates among complete vs incomplete TRAINING records (adult .248/.135, sick .080/.018, support2 .285/.241, hmeq .089/.350, bank_nat .146/.054); no certificate, box, risk or mechanism coefficient was computed. Requested by review round 10 (R2: a real-data mechanism that also depends on Y, with the Gamma procedure and tipping points; R1: the correctness target calibrated on labelled records that show the pattern).",
+ "frozen_on": "2026-11-09",
+ "datasets": {"adult": "models/", "sick": "models/extra", "support2": "models/extra", "hmeq": "models/extra", "bank_nat": "models/extra"},
+ "delta": 0.05,
+ "alphas": [0.10, 0.05],
+ "draws": 1000,
+ "experiment_1_outcome_dependent_mechanism": {
+  "question": "When the real missingness mechanism also depends on the outcome Y, CCMV fails. Does a procedure that reweights by the mechanism's dependence on observed features alone fail, and do the Gamma correction and the full-record ratio keep the guarantee?",
+  "mechanism": "as scripts/run_u1_natural.py (same patterns, those in >= 0.1% of training records), but the multinomial logistic regression of the natural pattern is fitted on [standardised always-observed features, Y] of the training records; transplanted onto the naturally complete held-out records using their labels; slopes (feature and Y coefficients) scaled by 1.0 (learned) and 2.0, intercepts kept",
+  "truth": "R_m = sum_i pi_m(x_i, y_i) l_i(m) / sum_i pi_m(x_i, y_i) over the pool",
+  "arms": {
+   "naive": "MCAR procedure: pattern applied to every complete calibration record",
+   "xo": "rejection with c_m(x_A) = pi_m / pi_0 evaluated at Y = 0 (the mechanism's dependence on always-observed features, Y ignored), walk at alpha",
+   "gamma": "the same rejection, walk at alpha / Gamma_m with Gamma_m = exp(|Delta_m|), Delta_m the (scaled) Y coefficient of pattern m against the complete pattern. Valid: the full ratio is c_m(x_A) g(x) with g in [exp(min(0, Delta_m)), exp(max(0, Delta_m))], so the pattern-m law over the kept law has density ratio at most exp(|Delta_m|) and R_m <= Gamma_m R_kept",
+   "full": "rejection with the full-record ratio pi_m(x, y) / pi_0(x, y) (known mechanism, labelled calibration records), walk at alpha; exact without CCMV",
+   "est_q95": "estimated observed-part ratio fitted on the real training records, clipped at its 95th percentile, as in run_u1_natural.py",
+   "marginal": "one walk, patterns drawn from calibration frequencies"
+  },
+  "tipping": "the xo rejection walked at alpha / Gamma for Gamma in {1, 1.25, 1.5, 2, 3}; report the smallest Gamma at which the worst violation rate is <= 0.0707",
+  "primary_cell": {"slope": 1.0, "alpha": 0.10},
+  "decision_rules": {
+   "Y1": "gamma and full arms: largest per-pattern violation rate <= 0.0707 on every dataset at the primary cell (check of the propositions)",
+   "Y2": "xo arm: some pattern above 0.10 on at least one dataset at the primary cell (outcome dependence matters); reported either way"
+  }
+ },
+ "experiment_2_correctness_on_pattern_records": {
+  "question": "With labels, the correctness loss 1{C != abstain, C != Y} can be calibrated per pattern on records that show the pattern, under any mechanism. How does it compare with the paper's agreement procedure on complete records?",
+  "populations": "pattern m: the held-out records that naturally show m (real x_O, real labels); patterns with >= 60 such records; complete: the naturally complete held-out records",
+  "design": "1000 redraws; calibration sets of half of each pool drawn i.i.d. with replacement; the walk on the 101-point tau grid; truth computed on the pattern-m pool",
+  "arms": {
+   "corr_pattern": "correctness loss on pattern-m draws (certificate computed from x_O with the box over m); valid under any mechanism",
+   "corr_complete": "correctness loss on complete draws with m applied (needs MCAR or CCMV)",
+   "agree_complete": "agreement loss on complete draws with m applied (the paper's MCAR procedure)"
+  },
+  "metrics": "on the pattern-m pool: true correctness risk at the selection, its violation rate Pr(risk > alpha), certified fraction; agreement risk cannot be computed on these records (y-hat needs the hidden values)",
+  "decision_rules": {
+   "C1": "corr_pattern: largest per-pattern violation rate <= 0.0707 on every dataset at alpha = 0.10 (check of Thm. 1 on real patterns)",
+   "C2": "descriptive: certified fraction of corr_pattern against agree_complete, and agree_complete's correctness risk on the pattern pools"
+  }
+ },
+ "reporting": "exploratory-to-confirmatory: both experiments enter the paper with these rules and their outcomes, whatever they are"
+}

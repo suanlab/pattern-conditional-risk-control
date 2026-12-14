@@ -1,0 +1,193 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "settings": {
+    "uniform cost": {
+      "datasets": {
+        "heart_disease": {
+          "uncertified_frac": 0.3870967741935484,
+          "greedy": 1.5694243338360985,
+          "variance": 1.754073655103067,
+          "expcert": 1.5883220211161386,
+          "random": 2.376750879839115,
+          "oracle": 1.3918916540975363,
+          "gap": 0.17753267973856213,
+          "greedy_optimal_frac": 0.8467320261437908,
+          "tau_hat": 0.35,
+          "k": 4
+        },
+        "credit": {
+          "uncertified_frac": 0.27,
+          "greedy": 1.2299765492201533,
+          "variance": 1.3169957961949064,
+          "expcert": 1.1618354207898147,
+          "random": 2.2044185699358114,
+          "oracle": 1.0888307836027524,
+          "gap": 0.1411457656174009,
+          "greedy_optimal_frac": 0.8911662308770207,
+          "tau_hat": 0.4,
+          "k": 4
+        },
+        "breast_cancer": {
+          "uncertified_frac": 0.03508771929824561,
+          "greedy": 1.0,
+          "variance": 1.0,
+          "expcert": 2.0,
+          "random": 2.0,
+          "oracle": 1.0,
+          "gap": 0.0,
+          "greedy_optimal_frac": 1.0,
+          "tau_hat": 0.45,
+          "k": 4
+        },
+        "diabetes": {
+          "uncertified_frac": 0.5662337662337662,
+          "greedy": 1.6105124633182917,
+          "variance": 1.6278734113272595,
+          "expcert": 1.6731516541812155,
+          "random": 2.423322527364272,
+          "oracle": 1.3764208547391334,
+          "gap": 0.23409160857915823,
+          "greedy_optimal_frac": 0.8019896696671674,
+          "tau_hat": 0.2,
+          "k": 4
+        },
+        "phoneme": {
+          "uncertified_frac": 0.688724584103512,
+          "greedy": 1.7249671029087117,
+          "variance": 1.6248537945783432,
+          "expcert": 1.6146722290969848,
+          "random": 2.075236216054389,
+          "oracle": 1.198293515904279,
+          "gap": 0.5266735870044328,
+          "greedy_optimal_frac": 0.5602342140070865,
+          "tau_hat": 0.4,
+          "k": 4
+        },
+        "ilpd": {
+          "uncertified_frac": 0.4847457627118644,
+          "greedy": 1.5604991268177963,
+          "variance": 1.520571748939522,
+          "expcert": 1.5416274363498785,
+          "random": 2.3313584013850415,
+          "oracle": 1.343877234567709,
+          "gap": 0.21662189225008732,
+          "greedy_optimal_frac": 0.8059629937374915,
+          "tau_hat": 0.35,
+          "k": 4
+        },
+        "cylinder_bands": {
+          "uncertified_frac": 0.17407407407407408,
+          "greedy": 1.2523076923076923,
+          "variance": 1.5863736263736263,
+          "expcert": 1.2684981684981684,
+          "random": 2.4913553113553113,
+          "oracle": 1.0861538461538462,
+          "gap": 0.1661538461538461,
+          "greedy_optimal_frac": 0.8471794871794872,
+          "tau_hat": 0.2,
+          "k": 4
+        }
+      },
+      "mean_gap": 0.20888848276335534,
+      "mean_greedy_optimal_frac": 0.8218949459445778
+    },
+    "heterogeneous cost": {
+      "datasets": {
+        "heart_disease": {
+          "uncertified_frac": 0.3870967741935484,
+          "greedy": 2.7928641206075127,
+          "variance": 3.041591487021742,
+          "expcert": 2.9336674312085567,
+          "random": 4.279809183158845,
+          "oracle": 2.289670651522351,
+          "gap": 0.5031934690851618,
+          "greedy_optimal_frac": 0.7956510809451987,
+          "tau_hat": 0.35,
+          "k": 4
+        },
+        "credit": {
+          "uncertified_frac": 0.27,
+          "greedy": 2.396473953380341,
+          "variance": 2.391530147574998,
+          "expcert": 2.239057554057754,
+          "random": 4.191755393435438,
+          "oracle": 1.9410267010009155,
+          "gap": 0.45544725237942574,
+          "greedy_optimal_frac": 0.8234161092893018,
+          "tau_hat": 0.4,
+          "k": 4
+        },
+        "breast_cancer": {
+          "uncertified_frac": 0.03508771929824561,
+          "greedy": 1.7706533075697544,
+          "variance": 1.7706533075697544,
+          "expcert": 1.34170512468403,
+          "random": 4.4566821017549145,
+          "oracle": 0.9997721565875323,
+          "gap": 0.7708811509822221,
+          "greedy_optimal_frac": 1.0,
+          "tau_hat": 0.45,
+          "k": 4
+        },
+        "diabetes": {
+          "uncertified_frac": 0.5662337662337662,
+          "greedy": 2.8897881357049937,
+          "variance": 3.0943258392713267,
+          "expcert": 3.028318051423042,
+          "random": 4.521524288746669,
+          "oracle": 2.39563721798077,
+          "gap": 0.4941509177242236,
+          "greedy_optimal_frac": 0.6952760295831848,
+          "tau_hat": 0.2,
+          "k": 4
+        },
+        "phoneme": {
+          "uncertified_frac": 0.688724584103512,
+          "greedy": 2.6644340971071054,
+          "variance": 2.7244332302413765,
+          "expcert": 2.5174262565415635,
+          "random": 3.513900721342316,
+          "oracle": 1.7681141418588322,
+          "gap": 0.8963199552482732,
+          "greedy_optimal_frac": 0.504313028521761,
+          "tau_hat": 0.4,
+          "k": 4
+        },
+        "ilpd": {
+          "uncertified_frac": 0.4847457627118644,
+          "greedy": 2.3846648259778314,
+          "variance": 2.423259274195664,
+          "expcert": 2.5110774568316887,
+          "random": 4.009856954998343,
+          "oracle": 2.0127945760202612,
+          "gap": 0.3718702499575701,
+          "greedy_optimal_frac": 0.8027448429061217,
+          "tau_hat": 0.35,
+          "k": 4
+        },
+        "cylinder_bands": {
+          "uncertified_frac": 0.17407407407407408,
+          "greedy": 2.276810796416145,
+          "variance": 2.732770640297453,
+          "expcert": 2.234383291123528,
+          "random": 4.325089959125742,
+          "oracle": 1.9324394007514532,
+          "gap": 0.34437139566469166,
+          "greedy_optimal_frac": 0.7754578754578754,
+          "tau_hat": 0.2,
+          "k": 4
+        }
+      },
+      "mean_gap": 0.5480334844345097,
+      "mean_greedy_optimal_frac": 0.770979852386206
+    }
+  }
+}

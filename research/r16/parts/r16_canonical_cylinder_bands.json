@@ -1,0 +1,74 @@
+{
+ "cylinder_bands": {
+  "k11_a0.10": {
+   "n_pool": 108,
+   "n_cal": 54,
+   "k": 11,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.20731550658390632,
+    "holdout_acc": 0.9219858156028369,
+    "rows": 2160
+   },
+   "cmean": {
+    "cert": 0.7570893518518518,
+    "viol_max": 0.025,
+    "viol_mean": 0.0045,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.7704962962962962,
+    "viol_max": 0.028,
+    "viol_mean": 0.0069,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.764686574074074,
+    "viol_max": 0.025,
+    "viol_mean": 0.00535,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.5777703703703705,
+    "viol_max": 0.032,
+    "viol_mean": 0.0204,
+    "abstain": 0.0
+   }
+  },
+  "k18_a0.10": {
+   "n_pool": 108,
+   "n_cal": 54,
+   "k": 18,
+   "P": 20,
+   "eta_model": {
+    "holdout_logloss": 0.3330968284622542,
+    "holdout_acc": 0.8557919621749409,
+    "rows": 2160
+   },
+   "cmean": {
+    "cert": 0.5658944444444445,
+    "viol_max": 0.025,
+    "viol_mean": 0.01185,
+    "abstain": 0.0
+   },
+   "cavg": {
+    "cert": 0.5819078703703704,
+    "viol_max": 0.026,
+    "viol_mean": 0.01715,
+    "abstain": 0.0
+   },
+   "cond": {
+    "cert": 0.572336111111111,
+    "viol_max": 0.025,
+    "viol_mean": 0.014,
+    "abstain": 0.0
+   },
+   "learned": {
+    "cert": 0.5378481481481481,
+    "viol_max": 0.026,
+    "viol_mean": 0.01945,
+    "abstain": 0.0
+   }
+  }
+ }
+}

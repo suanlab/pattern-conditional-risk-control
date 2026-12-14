@@ -1,0 +1,64 @@
+{
+ "_comment": "Pre-registered BEFORE running scripts/run_u1_decisive.py. Written after an internal audit found that the headline +6.7pp vanishes at the paper's own deployable floor (+0.46pp, 4 wins / 5 losses at rho>=0.5) and that the set-free baseline had a coarse grid.",
+ "frozen_on": "2026-09-25",
+ "question": "Does the completion set add certified coverage over the strongest set-free and containment baselines at the deployable radius floor, in regimes where the risk budget binds?",
+ "datasets": [
+  "adult",
+  "spambase",
+  "heart_disease",
+  "credit",
+  "breast_cancer",
+  "diabetes",
+  "phoneme",
+  "ilpd",
+  "cylinder_bands"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "delta": 0.05,
+ "missing_rates": [
+  0.1,
+  0.3,
+  0.5
+ ],
+ "alphas": [
+  0.1,
+  0.05,
+  0.02
+ ],
+ "mechanism": "MCAR",
+ "arms": {
+  "quantile_floor": "training-quantile box [Q_tau,Q_{1-tau}], tau in linspace(0,0.25,51) (rho>=0.5), exact 1-D bounds",
+  "quantile_free": "same, tau in linspace(0,0.5,101)",
+  "margin_global": "median-impute; certify iff |f(x_hat)| >= t; t in linspace(1.5*max_train|f|, 0, 201)",
+  "margin_adaptive": "median-impute; certify iff |f(x_hat)| >= c*sum_{j in M} sd_train(f_j); c in linspace(20, 0, 201)",
+  "contain_walk": "symmetric box med_j +/- c*scale_j (scale = training IQR/1.349); c chosen by the same walk on the containment loss 1{X_M not in U}, c in linspace(c_max,0,201); then certified with exact bounds"
+ },
+ "walk": "fixed sequence from the safest configuration; Clopper-Pearson upper bound at level delta; stop before first failure",
+ "primary_comparison": "quantile_floor minus margin_adaptive, per dataset (mean over seeds), paired over datasets feasible for both arms, pooled over the BINDING cells = (rate>=0.30) or (alpha<=0.05)",
+ "decision_rule": {
+  "set_earns_its_place": "mean paired gain > 2.9pp (the retraining spread) AND exact two-sided sign test p < 0.05 over (dataset, cell) pairs with the dataset as the unit (gains averaged over cells per dataset first)",
+  "otherwise": "the paper does not claim the completion set adds coverage over a set-free calibrated rule; it is reframed"
+ },
+ "secondary": [
+  "quantile_floor vs max(margin_global, margin_adaptive) per cell (conservative for us)",
+  "quantile_floor vs contain_walk",
+  "quantile_free vs margin_adaptive",
+  "all comparisons also reported per cell, with feasibility counts"
+ ],
+ "reported_regardless": "every arm's coverage, realised risk and feasibility in every cell; infeasible cells are counted, not dropped",
+ "replication_on_retrained_models": {
+  "frozen_on": "2026-09-25, after the canonical-model run (commit 7636eb3) and before any retrained-model result",
+  "why": "the secondary gain (+3.40pp vs the per-cell best set-free rule) only just clears the 2.9pp retraining spread",
+  "models": "models/seeds/s0..s4 (five independent retrainings, never used to choose anything)",
+  "protocol": "identical to the canonical run: same cells, grids, splits, masks, walk",
+  "statistic": "G = quantile_free minus max(margin_global, margin_adaptive), binding cells, averaged per dataset then per model",
+  "replicates_if": "G > 0 on every one of the five retrained models AND the mean of G over the five models exceeds 2.9pp AND a sign test over datasets (G averaged across models) gives p < 0.05",
+  "also_reported": "G per model and per dataset; the containment gap; the primary (rho>=0.5) comparison on each model"
+ }
+}

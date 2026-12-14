@@ -1,0 +1,2695 @@
+{
+ "_note": "MAR experiment, corrected design (review), with added arms. Exploratory.",
+ "_config": {
+  "draws": 1000,
+  "violate": 0.0,
+  "panel_seed": null,
+  "ckpt_dir": "models",
+  "mechanism": "ccmv_mnar",
+  "script_sha256": "4730be9adb6fd106"
+ },
+ "datasets": {
+  "spambase": {
+   "g0.0_a0.10": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.4,
+     0.12,
+     0.12,
+     0.12,
+     0.08,
+     0.08,
+     0.08
+    ],
+    "est_bin_c_hat": [
+     2.5143268331397555,
+     2.526888928762673,
+     2.4893243450582907,
+     2.6593978697127305,
+     2.553912455820982,
+     2.766645725242546
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.037,
+      0.026,
+      0.0
+     ],
+     "violation_rate_max": 0.037,
+     "conditional_violation_rate_max": 0.037,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9559533116178067,
+     "records_used_mean": 183.837
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.037,
+      0.026,
+      0.0
+     ],
+     "violation_rate_max": 0.037,
+     "conditional_violation_rate_max": 0.037,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9559533116178067,
+     "records_used_mean": 183.837,
+     "tv_per_pattern": [
+      1.0384922088935156e-14,
+      1.0384922088935156e-14,
+      1.0384922088935156e-14,
+      2.9956506025774488e-15,
+      2.9956506025774488e-15,
+      2.9956506025774488e-15
+     ],
+     "tv_max": 1.0384922088935156e-14
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.017,
+      1.0,
+      1.0,
+      1.0,
+      0.136
+     ],
+     "abstain_rate_mean": 0.6921666666666666,
+     "coverage": 0.2799934129569309,
+     "records_used_mean": 18.370833333333334,
+     "tv_per_pattern": [
+      0.1337028590742419,
+      0.13786671215742097,
+      0.15832144828968078,
+      0.14323913967894772,
+      0.08104975210857632,
+      0.1139320188592767
+     ],
+     "tv_max": 0.15832144828968078
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.034,
+      0.03,
+      0.0
+     ],
+     "violation_rate_max": 0.034,
+     "conditional_violation_rate_max": 0.034,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9234160694896852,
+     "records_used_mean": 79.4595,
+     "tv_per_pattern": [
+      0.10018470657533925,
+      0.13030551902072143,
+      0.12170922164209994,
+      0.08819842438968654,
+      0.07680473872107159,
+      0.1121109486759888
+     ],
+     "tv_max": 0.13030551902072143
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.034,
+      0.032,
+      0.0
+     ],
+     "violation_rate_max": 0.034,
+     "conditional_violation_rate_max": 0.034,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9422298226565329,
+     "records_used_mean": 117.96983333333333,
+     "tv_per_pattern": [
+      0.08607906424796828,
+      0.12197236649697153,
+      0.10610383661283421,
+      0.07631643569045343,
+      0.07026313986983657,
+      0.1072975622445523
+     ],
+     "tv_max": 0.12197236649697153
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.04,
+      0.026,
+      0.0
+     ],
+     "violation_rate_max": 0.04,
+     "conditional_violation_rate_max": 0.04,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9469391965255158,
+     "records_used_mean": 136.7255,
+     "tv_per_pattern": [
+      0.07697060254084656,
+      0.11507595817679345,
+      0.09936300421456486,
+      0.0689317436889307,
+      0.06081489961095601,
+      0.09857370023137316
+     ],
+     "tv_max": 0.11507595817679345
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.001,
+      0.061
+     ],
+     "abstain_rate_mean": 0.010333333333333333,
+     "coverage": 0.7552961997828448,
+     "records_used_mean": 125.20683333333334,
+     "tv_per_pattern": [
+      0.09559272103952414,
+      0.10248090060937383,
+      0.09221008671933201,
+      0.07682888038432847,
+      0.09676741865151829,
+      0.09893951986730648
+     ],
+     "tv_max": 0.10248090060937383
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.387,
+      0.383,
+      0.0
+     ],
+     "violation_rate_max": 0.387,
+     "conditional_violation_rate_max": 0.387,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9825728555917482,
+     "records_used_mean": 183.837
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8820907709011945,
+     "records_used_mean": 183.837
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.03,
+      0.021,
+      0.0
+     ],
+     "violation_rate_max": 0.03,
+     "conditional_violation_rate_max": 0.03,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9481490408975753,
+     "records_used_mean": 183.837
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.049,
+      0.034,
+      0.0
+     ],
+     "violation_rate_max": 0.049,
+     "conditional_violation_rate_max": 0.049,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.93856076728194,
+     "records_used_mean": 183.837
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.19866666666666669,
+     "coverage": 0.9709162504524069
+    }
+   },
+   "g0.0_a0.05": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.4,
+     0.12,
+     0.12,
+     0.12,
+     0.08,
+     0.08,
+     0.08
+    ],
+    "est_bin_c_hat": [
+     2.5082369056547966,
+     2.457430770504659,
+     2.4958334175776336,
+     2.75125911029648,
+     2.5554035628358127,
+     2.7238507487433563
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.037,
+      0.0,
+      0.031,
+      0.015,
+      0.028,
+      0.022
+     ],
+     "violation_rate_max": 0.037,
+     "conditional_violation_rate_max": 0.037,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8801779949330439,
+     "records_used_mean": 183.536
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.037,
+      0.0,
+      0.031,
+      0.015,
+      0.028,
+      0.022
+     ],
+     "violation_rate_max": 0.037,
+     "conditional_violation_rate_max": 0.037,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8801779949330439,
+     "records_used_mean": 183.536,
+     "tv_per_pattern": [
+      1.0384922088935156e-14,
+      1.0384922088935156e-14,
+      1.0384922088935156e-14,
+      2.9956506025774488e-15,
+      2.9956506025774488e-15,
+      2.9956506025774488e-15
+     ],
+     "tv_max": 1.0384922088935156e-14
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.999,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "abstain_rate_mean": 0.9998333333333335,
+     "coverage": 0.0001717698154180239,
+     "records_used_mean": 20.216833333333334,
+     "tv_per_pattern": [
+      0.08954333642222415,
+      0.14203412467248505,
+      0.11139026517970346,
+      0.08047082848348984,
+      0.07802471902491889,
+      0.11100287046300734
+     ],
+     "tv_max": 0.14203412467248505
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.029,
+      0.0,
+      0.025,
+      0.015,
+      0.014,
+      0.021
+     ],
+     "violation_rate_max": 0.029,
+     "conditional_violation_rate_max": 0.03342245989304813,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.252,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.042,
+     "coverage": 0.7601176257690918,
+     "records_used_mean": 84.36016666666667,
+     "tv_per_pattern": [
+      0.08634778780697941,
+      0.13283192097143687,
+      0.1025159108326934,
+      0.0630216164328553,
+      0.07132231273702187,
+      0.1092319495079992
+     ],
+     "tv_max": 0.13283192097143687
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.033,
+      0.0,
+      0.027,
+      0.015,
+      0.02,
+      0.023
+     ],
+     "violation_rate_max": 0.033,
+     "conditional_violation_rate_max": 0.033,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8539263119797322,
+     "records_used_mean": 125.73233333333333,
+     "tv_per_pattern": [
+      0.07445879969374182,
+      0.12660016501672844,
+      0.09257772279508196,
+      0.05944329039930397,
+      0.05560138838703868,
+      0.10538224619252164
+     ],
+     "tv_max": 0.12660016501672844
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.033,
+      0.0,
+      0.033,
+      0.012,
+      0.021,
+      0.026
+     ],
+     "violation_rate_max": 0.033,
+     "conditional_violation_rate_max": 0.033,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8637972493666306,
+     "records_used_mean": 140.7285,
+     "tv_per_pattern": [
+      0.06938071969654057,
+      0.12263562552688696,
+      0.08634552809916461,
+      0.056584432810732596,
+      0.047842534403284544,
+      0.10094529811759549
+     ],
+     "tv_max": 0.12263562552688696
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "abstain_rate_mean": 1.0,
+     "coverage": 0.0,
+     "records_used_mean": 122.837,
+     "tv_per_pattern": [
+      0.09346239552752952,
+      0.1142619819278322,
+      0.09528850508462818,
+      0.08004415269170265,
+      0.08923621954372551,
+      0.1298435322286169
+     ],
+     "tv_max": 0.1298435322286169
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.378,
+      0.0,
+      0.361,
+      0.294,
+      0.343,
+      0.331
+     ],
+     "violation_rate_max": 0.378,
+     "conditional_violation_rate_max": 0.378,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9312650018096273,
+     "records_used_mean": 183.536
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.167,
+      0.167,
+      0.167,
+      0.167,
+      0.167,
+      0.167
+     ],
+     "abstain_rate_mean": 0.167,
+     "coverage": 0.5974054288816505,
+     "records_used_mean": 183.536
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.007,
+      0.0,
+      0.008,
+      0.008,
+      0.008,
+      0.008
+     ],
+     "violation_rate_max": 0.008,
+     "conditional_violation_rate_max": 0.008,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8469332609482446,
+     "records_used_mean": 183.536
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.037,
+      0.0,
+      0.042,
+      0.038,
+      0.039,
+      0.035
+     ],
+     "violation_rate_max": 0.042,
+     "conditional_violation_rate_max": 0.042,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8515961635903004,
+     "records_used_mean": 183.536
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.10866666666666668,
+     "coverage": 0.8686010133912415
+    }
+   },
+   "g0.5_a0.10": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.4039,
+     0.1265,
+     0.107,
+     0.1303,
+     0.0713,
+     0.0843,
+     0.0768
+    ],
+    "est_bin_c_hat": [
+     2.468818107734585,
+     2.545946427966364,
+     2.463726781999329,
+     2.7972119547619174,
+     2.6627466220915266,
+     2.66455772331229
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.034,
+      0.012,
+      0.0
+     ],
+     "violation_rate_max": 0.034,
+     "conditional_violation_rate_max": 0.034,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.956695413555549,
+     "records_used_mean": 186.141
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.036,
+      0.017,
+      0.0
+     ],
+     "violation_rate_max": 0.036,
+     "conditional_violation_rate_max": 0.036,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9486858790830559,
+     "records_used_mean": 143.894,
+     "tv_per_pattern": [
+      2.2073272029632385e-15,
+      4.113734092953125e-15,
+      8.54459732135826e-16,
+      3.027417726231274e-15,
+      4.445445747625065e-15,
+      2.2955812598035585e-15
+     ],
+     "tv_max": 4.445445747625065e-15
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.99,
+      1.0,
+      0.991,
+      0.998,
+      1.0,
+      0.747
+     ],
+     "abstain_rate_mean": 0.9543333333333334,
+     "coverage": 0.028939620222758988,
+     "records_used_mean": 16.0975,
+     "tv_per_pattern": [
+      0.10684508415765899,
+      0.14569377522053184,
+      0.11122970199714746,
+      0.15811531011423102,
+      0.09006934337003158,
+      0.09412969068779532
+     ],
+     "tv_max": 0.15811531011423102
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.04,
+      0.02,
+      0.0
+     ],
+     "violation_rate_max": 0.04,
+     "conditional_violation_rate_max": 0.04,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9259952139145121,
+     "records_used_mean": 76.51166666666667,
+     "tv_per_pattern": [
+      0.09627547032515411,
+      0.13335715442734472,
+      0.10555843125627974,
+      0.1331698334466827,
+      0.07831157184960283,
+      0.08979211966542901
+     ],
+     "tv_max": 0.13335715442734472
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.038,
+      0.013,
+      0.0
+     ],
+     "violation_rate_max": 0.038,
+     "conditional_violation_rate_max": 0.038,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9454607131809033,
+     "records_used_mean": 118.35766666666666,
+     "tv_per_pattern": [
+      0.09092009459391846,
+      0.12056807571487681,
+      0.09841968186656586,
+      0.1102788794568564,
+      0.07425111840555651,
+      0.08550086839518926
+     ],
+     "tv_max": 0.12056807571487681
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.028,
+      0.021,
+      0.0
+     ],
+     "violation_rate_max": 0.028,
+     "conditional_violation_rate_max": 0.028,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9495169589272275,
+     "records_used_mean": 136.8685,
+     "tv_per_pattern": [
+      0.08750140070236202,
+      0.11560533061987474,
+      0.09312120219366211,
+      0.09865376410020267,
+      0.07374337786751202,
+      0.07980294299551013
+     ],
+     "tv_max": 0.11560533061987474
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.001,
+      0.008,
+      0.005,
+      0.001,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0025000000000000005,
+     "coverage": 0.7581634717781028,
+     "records_used_mean": 125.77816666666666,
+     "tv_per_pattern": [
+      0.08273410542859085,
+      0.12634924316017174,
+      0.09487543528950028,
+      0.12343320955334969,
+      0.09205892957593009,
+      0.08647277343332162
+     ],
+     "tv_max": 0.12634924316017174
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.358,
+      0.285,
+      0.0
+     ],
+     "violation_rate_max": 0.358,
+     "conditional_violation_rate_max": 0.358,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9828141737951644,
+     "records_used_mean": 186.141
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8336430391701096,
+     "records_used_mean": 186.141
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.022,
+      0.004,
+      0.0
+     ],
+     "violation_rate_max": 0.022,
+     "conditional_violation_rate_max": 0.022,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9395763118004327,
+     "records_used_mean": 186.141
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.046,
+      0.03,
+      0.0
+     ],
+     "violation_rate_max": 0.046,
+     "conditional_violation_rate_max": 0.046,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9457518235212342,
+     "records_used_mean": 186.141
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.18,
+     "coverage": 0.9691301092882071
+    }
+   },
+   "g0.5_a0.05": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.4039,
+     0.1265,
+     0.107,
+     0.1303,
+     0.0713,
+     0.0843,
+     0.0768
+    ],
+    "est_bin_c_hat": [
+     2.4683890767921146,
+     2.5754592244207184,
+     2.450442052071977,
+     2.837627394038375,
+     2.677571780459297,
+     2.7335381419212825
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.017,
+      0.0,
+      0.022,
+      0.029,
+      0.022,
+      0.039
+     ],
+     "violation_rate_max": 0.039,
+     "conditional_violation_rate_max": 0.039,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.87934179100261,
+     "records_used_mean": 185.552
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.019,
+      0.0,
+      0.033,
+      0.021,
+      0.028,
+      0.03
+     ],
+     "violation_rate_max": 0.033,
+     "conditional_violation_rate_max": 0.033,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8588565044079135,
+     "records_used_mean": 143.37316666666666,
+     "tv_per_pattern": [
+      2.2073272029632385e-15,
+      4.113734092953125e-15,
+      8.54459732135826e-16,
+      3.027417726231274e-15,
+      4.445445747625065e-15,
+      2.2955812598035585e-15
+     ],
+     "tv_max": 4.445445747625065e-15
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.016
+     ],
+     "violation_rate_max": 0.016,
+     "conditional_violation_rate_max": 0.05517241379310345,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.71
+     ],
+     "abstain_rate_mean": 0.9516666666666667,
+     "coverage": 0.026012659640613448,
+     "records_used_mean": 18.007166666666667,
+     "tv_per_pattern": [
+      0.1406888126319795,
+      0.16419819140797987,
+      0.13882170333231547,
+      0.1325976566380035,
+      0.08250592641928739,
+      0.10056276121055298
+     ],
+     "tv_max": 0.16419819140797987
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.027,
+      0.0,
+      0.015,
+      0.025,
+      0.013,
+      0.03
+     ],
+     "violation_rate_max": 0.03,
+     "conditional_violation_rate_max": 0.03,
+     "abstain_rate_per_pattern": [
+      0.083,
+      0.078,
+      0.138,
+      0.0,
+      0.001,
+      0.0
+     ],
+     "abstain_rate_mean": 0.05000000000000001,
+     "coverage": 0.7479074067539627,
+     "records_used_mean": 78.041,
+     "tv_per_pattern": [
+      0.11299441826000385,
+      0.14464005856966347,
+      0.1340733267000245,
+      0.10304363306819768,
+      0.07650513388674997,
+      0.09862413058972289
+     ],
+     "tv_max": 0.14464005856966347
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.028,
+      0.0,
+      0.007,
+      0.009,
+      0.031,
+      0.044
+     ],
+     "violation_rate_max": 0.044,
+     "conditional_violation_rate_max": 0.044,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8485170166195766,
+     "records_used_mean": 119.11333333333333,
+     "tv_per_pattern": [
+      0.09430949801895458,
+      0.12643683962056082,
+      0.12225287716314513,
+      0.0895192270529266,
+      0.06948488616979838,
+      0.09457338013962305
+     ],
+     "tv_max": 0.12643683962056082
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.025,
+      0.0,
+      0.012,
+      0.013,
+      0.033,
+      0.043
+     ],
+     "violation_rate_max": 0.043,
+     "conditional_violation_rate_max": 0.043,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.859953022661262,
+     "records_used_mean": 137.45933333333332,
+     "tv_per_pattern": [
+      0.07990431627789155,
+      0.11421968408072851,
+      0.11645737679693213,
+      0.08381886750834852,
+      0.06863662886837613,
+      0.09211094710527826
+     ],
+     "tv_max": 0.11645737679693213
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "abstain_rate_mean": 1.0,
+     "coverage": 0.0,
+     "records_used_mean": 113.87233333333333,
+     "tv_per_pattern": [
+      0.09852286697674816,
+      0.12030785183721103,
+      0.11480270437783477,
+      0.0910577099959459,
+      0.08027244693093419,
+      0.1444011366625756
+     ],
+     "tv_max": 0.1444011366625756
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.296,
+      0.0,
+      0.301,
+      0.36,
+      0.297,
+      0.371
+     ],
+     "violation_rate_max": 0.371,
+     "conditional_violation_rate_max": 0.371,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9284061961041066,
+     "records_used_mean": 185.552
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.858,
+      1.0,
+      0.858,
+      1.0,
+      0.391
+     ],
+     "abstain_rate_mean": 0.8511666666666667,
+     "coverage": 0.07633319601610393,
+     "records_used_mean": 185.552
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.002,
+      0.0,
+      0.008
+     ],
+     "violation_rate_max": 0.008,
+     "conditional_violation_rate_max": 0.008,
+     "abstain_rate_per_pattern": [
+      0.491,
+      0.0,
+      0.327,
+      0.0,
+      0.491,
+      0.0
+     ],
+     "abstain_rate_mean": 0.2181666666666667,
+     "coverage": 0.600841060105799,
+     "records_used_mean": 185.552
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.017,
+      0.0,
+      0.017,
+      0.032,
+      0.025,
+      0.055
+     ],
+     "violation_rate_max": 0.055,
+     "conditional_violation_rate_max": 0.055,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8555251728562663,
+     "records_used_mean": 185.552
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.10583333333333332,
+     "coverage": 0.8681481976541607
+    }
+   },
+   "g1.0_a0.10": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.402,
+     0.1321,
+     0.0969,
+     0.1424,
+     0.0646,
+     0.0881,
+     0.074
+    ],
+    "est_bin_c_hat": [
+     2.4073173480231356,
+     2.5936664574433808,
+     2.43685317396391,
+     2.964548472956968,
+     2.6655626900160816,
+     2.730479666525071
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.037,
+      0.016,
+      0.0
+     ],
+     "violation_rate_max": 0.037,
+     "conditional_violation_rate_max": 0.037,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9574233999997146,
+     "records_used_mean": 185.236
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.042,
+      0.023,
+      0.0
+     ],
+     "violation_rate_max": 0.042,
+     "conditional_violation_rate_max": 0.042,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.937331114722381,
+     "records_used_mean": 116.27483333333333,
+     "tv_per_pattern": [
+      4.591108309498493e-15,
+      1.6932798479335487e-15,
+      4.643150013777797e-15,
+      4.648733654966097e-15,
+      2.09652174093522e-15,
+      1.8227064822740058e-15
+     ],
+     "tv_max": 4.648733654966097e-15
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.003,
+      0.0
+     ],
+     "violation_rate_max": 0.003,
+     "conditional_violation_rate_max": 0.05263157894736842,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.943,
+      0.015
+     ],
+     "abstain_rate_mean": 0.8263333333333333,
+     "coverage": 0.09854417247620183,
+     "records_used_mean": 16.785833333333333,
+     "tv_per_pattern": [
+      0.11995419369270087,
+      0.201586224739096,
+      0.15567369314234145,
+      0.1655197305459668,
+      0.09098417577736696,
+      0.09715209803123093
+     ],
+     "tv_max": 0.201586224739096
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.033,
+      0.019,
+      0.0
+     ],
+     "violation_rate_max": 0.033,
+     "conditional_violation_rate_max": 0.033,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9103567342291681,
+     "records_used_mean": 63.075,
+     "tv_per_pattern": [
+      0.10663962296503925,
+      0.17304748766024164,
+      0.15165026406106738,
+      0.14357326204304466,
+      0.08592172273758426,
+      0.09371454851940818
+     ],
+     "tv_max": 0.17304748766024164
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.025,
+      0.019,
+      0.0
+     ],
+     "violation_rate_max": 0.025,
+     "conditional_violation_rate_max": 0.025,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9398575953839727,
+     "records_used_mean": 103.35316666666667,
+     "tv_per_pattern": [
+      0.10170399511769003,
+      0.1577158963283311,
+      0.14006218285439814,
+      0.1228565231963235,
+      0.08659501694612445,
+      0.08890936033689716
+     ],
+     "tv_max": 0.1577158963283311
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.018,
+      0.013,
+      0.0
+     ],
+     "violation_rate_max": 0.018,
+     "conditional_violation_rate_max": 0.018,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9477386295485168,
+     "records_used_mean": 128.21316666666667,
+     "tv_per_pattern": [
+      0.10038306476806891,
+      0.14503821360084246,
+      0.13881421279555048,
+      0.1122567217627875,
+      0.09375067718493987,
+      0.08417257228985879
+     ],
+     "tv_max": 0.14503821360084246
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.006,
+      0.033,
+      0.007,
+      0.238,
+      0.004,
+      0.549
+     ],
+     "abstain_rate_mean": 0.13949999999999999,
+     "coverage": 0.6968702966200917,
+     "records_used_mean": 110.59766666666667,
+     "tv_per_pattern": [
+      0.12614176585083747,
+      0.15483943111071746,
+      0.15451855859068778,
+      0.15524499027914607,
+      0.09688308920446133,
+      0.11772984975167305
+     ],
+     "tv_max": 0.15524499027914607
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.385,
+      0.263,
+      0.0
+     ],
+     "violation_rate_max": 0.385,
+     "conditional_violation_rate_max": 0.385,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9830041569718883,
+     "records_used_mean": 185.236
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.998,
+      0.0,
+      0.922,
+      0.0,
+      0.998,
+      0.0
+     ],
+     "abstain_rate_mean": 0.48633333333333334,
+     "coverage": 0.3527063877188016,
+     "records_used_mean": 185.236
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.027,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.027,
+     "conditional_violation_rate_max": 0.027,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9050476126859751,
+     "records_used_mean": 185.236
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.047,
+      0.008,
+      0.0
+     ],
+     "violation_rate_max": 0.047,
+     "conditional_violation_rate_max": 0.047,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9416431189047835,
+     "records_used_mean": 185.236
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.1725,
+     "coverage": 0.9692143804910288
+    }
+   },
+   "g1.0_a0.05": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.402,
+     0.1321,
+     0.0969,
+     0.1424,
+     0.0646,
+     0.0881,
+     0.074
+    ],
+    "est_bin_c_hat": [
+     2.4386670220961593,
+     2.592544088995714,
+     2.402048526740416,
+     2.916448367587828,
+     2.660586956554796,
+     2.7491331239810286
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.013,
+      0.0,
+      0.013,
+      0.036,
+      0.006,
+      0.038
+     ],
+     "violation_rate_max": 0.038,
+     "conditional_violation_rate_max": 0.038,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8811933331987488,
+     "records_used_mean": 184.748
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.018,
+      0.0,
+      0.022,
+      0.023,
+      0.016,
+      0.021
+     ],
+     "violation_rate_max": 0.023,
+     "conditional_violation_rate_max": 0.023,
+     "abstain_rate_per_pattern": [
+      0.018,
+      0.0,
+      0.003,
+      0.0,
+      0.021,
+      0.0
+     ],
+     "abstain_rate_mean": 0.006999999999999999,
+     "coverage": 0.8254816747581079,
+     "records_used_mean": 115.96333333333334,
+     "tv_per_pattern": [
+      4.591108309498493e-15,
+      1.6932798479335487e-15,
+      4.643150013777797e-15,
+      4.648733654966097e-15,
+      2.09652174093522e-15,
+      1.8227064822740058e-15
+     ],
+     "tv_max": 4.648733654966097e-15
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "abstain_rate_mean": 1.0,
+     "coverage": 0.0,
+     "records_used_mean": 8.4665,
+     "tv_per_pattern": [
+      0.1303751920615872,
+      0.16199869811041148,
+      0.15582436711579653,
+      0.14835217436372877,
+      0.09843959950648443,
+      0.09570779418109274
+     ],
+     "tv_max": 0.16199869811041148
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.005,
+      0.0,
+      0.008,
+      0.029,
+      0.001,
+      0.036
+     ],
+     "violation_rate_max": 0.036,
+     "conditional_violation_rate_max": 0.05263157894736842,
+     "abstain_rate_per_pattern": [
+      0.777,
+      0.048,
+      0.678,
+      0.074,
+      0.981,
+      0.0
+     ],
+     "abstain_rate_mean": 0.4263333333333334,
+     "coverage": 0.4098559664137306,
+     "records_used_mean": 64.7845,
+     "tv_per_pattern": [
+      0.12357485291829413,
+      0.15307209824545104,
+      0.1450496129903928,
+      0.14358351670808636,
+      0.0895192506030686,
+      0.09182203410557119
+     ],
+     "tv_max": 0.15307209824545104
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.016,
+      0.0,
+      0.014,
+      0.026,
+      0.011,
+      0.047
+     ],
+     "violation_rate_max": 0.047,
+     "conditional_violation_rate_max": 0.047,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.001,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.00016666666666666666,
+     "coverage": 0.8355371119294188,
+     "records_used_mean": 108.50133333333333,
+     "tv_per_pattern": [
+      0.11371639330260859,
+      0.14385132400461342,
+      0.13782505177718596,
+      0.1257721800160154,
+      0.08969065695673503,
+      0.08740113105905271
+     ],
+     "tv_max": 0.14385132400461342
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.018,
+      0.0,
+      0.022,
+      0.024,
+      0.011,
+      0.049
+     ],
+     "violation_rate_max": 0.049,
+     "conditional_violation_rate_max": 0.049,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8562252695731836,
+     "records_used_mean": 129.95016666666666,
+     "tv_per_pattern": [
+      0.11489185532299781,
+      0.13618395447633785,
+      0.13826158027286423,
+      0.11337062039455229,
+      0.09324964646975306,
+      0.08388826771929381
+     ],
+     "tv_max": 0.13826158027286423
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "abstain_rate_mean": 1.0,
+     "coverage": 0.0,
+     "records_used_mean": 116.3635,
+     "tv_per_pattern": [
+      0.12610311400230262,
+      0.1523991406558525,
+      0.15574927820818474,
+      0.1269355249323001,
+      0.11622150632783983,
+      0.08595057292406767
+     ],
+     "tv_max": 0.15574927820818474
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.142,
+      0.0,
+      0.243,
+      0.34,
+      0.169,
+      0.373
+     ],
+     "violation_rate_max": 0.373,
+     "conditional_violation_rate_max": 0.373,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9258356982708393,
+     "records_used_mean": 184.748
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.998,
+      1.0,
+      0.998,
+      1.0,
+      0.63
+     ],
+     "abstain_rate_mean": 0.9376666666666668,
+     "coverage": 0.024882907969589772,
+     "records_used_mean": 184.748
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.003,
+      0.0,
+      0.007
+     ],
+     "violation_rate_max": 0.007,
+     "conditional_violation_rate_max": 0.007,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.5,
+     "coverage": 0.31566763344977544,
+     "records_used_mean": 184.748
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.038,
+      0.001,
+      0.037
+     ],
+     "violation_rate_max": 0.038,
+     "conditional_violation_rate_max": 0.038,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8195634089684976,
+     "records_used_mean": 184.748
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.10016666666666665,
+     "coverage": 0.8710748786684166
+    }
+   },
+   "g1.5_a0.10": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.3955,
+     0.137,
+     0.0892,
+     0.156,
+     0.0594,
+     0.0913,
+     0.0716
+    ],
+    "est_bin_c_hat": [
+     2.447770679244817,
+     2.6288522897223174,
+     2.342012844957414,
+     2.9135229268053577,
+     2.5983197859811673,
+     2.826311808305837
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.021,
+      0.008,
+      0.0
+     ],
+     "violation_rate_max": 0.021,
+     "conditional_violation_rate_max": 0.021,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9602223737727554,
+     "records_used_mean": 181.925
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.039,
+      0.017,
+      0.0
+     ],
+     "violation_rate_max": 0.039,
+     "conditional_violation_rate_max": 0.039,
+     "abstain_rate_per_pattern": [
+      0.002,
+      0.0,
+      0.0,
+      0.0,
+      0.002,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0006666666666666666,
+     "coverage": 0.9162728911032275,
+     "records_used_mean": 97.606,
+     "tv_per_pattern": [
+      5.7892059202035995e-15,
+      2.0458081843172105e-15,
+      7.389108856031834e-15,
+      6.8286034379111404e-15,
+      1.2855927260246869e-15,
+      2.519428350840347e-15
+     ],
+     "tv_max": 7.389108856031834e-15
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.999,
+      1.0,
+      1.0,
+      0.999,
+      1.0,
+      0.008
+     ],
+     "abstain_rate_mean": 0.8343333333333334,
+     "coverage": 0.09089635824278686,
+     "records_used_mean": 14.495833333333334,
+     "tv_per_pattern": [
+      0.14195085459729945,
+      0.15738197782331642,
+      0.1579725090018296,
+      0.18434017391945767,
+      0.07748592641490876,
+      0.1009764674145354
+     ],
+     "tv_max": 0.18434017391945767
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.033,
+      0.022,
+      0.0
+     ],
+     "violation_rate_max": 0.033,
+     "conditional_violation_rate_max": 0.033165829145728645,
+     "abstain_rate_per_pattern": [
+      0.004,
+      0.0,
+      0.002,
+      0.005,
+      0.132,
+      0.0
+     ],
+     "abstain_rate_mean": 0.023833333333333335,
+     "coverage": 0.8765838658663752,
+     "records_used_mean": 54.19533333333333,
+     "tv_per_pattern": [
+      0.11210792094232798,
+      0.14941773930985575,
+      0.15377309745737533,
+      0.1718983080231337,
+      0.0732839524154968,
+      0.09511646995247983
+     ],
+     "tv_max": 0.1718983080231337
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.017,
+      0.01,
+      0.0
+     ],
+     "violation_rate_max": 0.017,
+     "conditional_violation_rate_max": 0.017,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9406096544266177,
+     "records_used_mean": 96.80233333333334,
+     "tv_per_pattern": [
+      0.10674235329674277,
+      0.14302870798839115,
+      0.15966589827823088,
+      0.14736459339350524,
+      0.09671216850093309,
+      0.08946843776715271
+     ],
+     "tv_max": 0.15966589827823088
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.014,
+      0.012,
+      0.0
+     ],
+     "violation_rate_max": 0.014,
+     "conditional_violation_rate_max": 0.014,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9494971357966299,
+     "records_used_mean": 121.61183333333334,
+     "tv_per_pattern": [
+      0.11039550053717817,
+      0.13758315121707176,
+      0.1673424595285522,
+      0.13363087544254787,
+      0.11047266072444824,
+      0.08589878330343663
+     ],
+     "tv_max": 0.1673424595285522
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      0.359,
+      0.613,
+      0.528,
+      0.852,
+      0.049,
+      0.791
+     ],
+     "abstain_rate_mean": 0.5319999999999999,
+     "coverage": 0.39203099859641,
+     "records_used_mean": 94.8975,
+     "tv_per_pattern": [
+      0.11585463739447241,
+      0.16961043434106854,
+      0.14950127339522631,
+      0.15290743559587688,
+      0.1408888592709535,
+      0.11500670160536997
+     ],
+     "tv_max": 0.16961043434106854
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.367,
+      0.143,
+      0.0
+     ],
+     "violation_rate_max": 0.367,
+     "conditional_violation_rate_max": 0.367,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9834356643067436,
+     "records_used_mean": 181.925
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.5,
+     "coverage": 0.30361628999002527,
+     "records_used_mean": 181.925
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.017,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.017,
+     "conditional_violation_rate_max": 0.017,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.0,
+      0.962,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.49366666666666664,
+     "coverage": 0.3509778325600264,
+     "records_used_mean": 181.925
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.045,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.045,
+     "conditional_violation_rate_max": 0.045,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9242472980026494,
+     "records_used_mean": 181.925
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.15416666666666665,
+     "coverage": 0.9703468879567901
+    }
+   },
+   "g1.5_a0.05": {
+    "n_pool": 921,
+    "draws": 1000,
+    "pattern_probs": [
+     0.3955,
+     0.137,
+     0.0892,
+     0.156,
+     0.0594,
+     0.0913,
+     0.0716
+    ],
+    "est_bin_c_hat": [
+     2.415742476324726,
+     2.6467515161916793,
+     2.3580302520038914,
+     2.951230526016864,
+     2.462242101063589,
+     2.7945446858980993
+    ],
+    "sampling": "with replacement",
+    "violate": 0.0,
+    "mechanism": "ccmv_mnar",
+    "naive": {
+     "violation_rate_per_pattern": [
+      0.006,
+      0.0,
+      0.012,
+      0.036,
+      0.006,
+      0.031
+     ],
+     "violation_rate_max": 0.036,
+     "conditional_violation_rate_max": 0.036,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8836510721842226,
+     "records_used_mean": 181.595
+    },
+    "true": {
+     "violation_rate_per_pattern": [
+      0.001,
+      0.0,
+      0.009,
+      0.022,
+      0.0,
+      0.024
+     ],
+     "violation_rate_max": 0.024,
+     "conditional_violation_rate_max": 0.039647577092511016,
+     "abstain_rate_per_pattern": [
+      0.948,
+      0.0,
+      0.773,
+      0.0,
+      0.962,
+      0.0
+     ],
+     "abstain_rate_mean": 0.44716666666666666,
+     "coverage": 0.3792074451925294,
+     "records_used_mean": 97.385,
+     "tv_per_pattern": [
+      5.7892059202035995e-15,
+      2.0458081843172105e-15,
+      7.389108856031834e-15,
+      6.8286034379111404e-15,
+      1.2855927260246869e-15,
+      2.519428350840347e-15
+     ],
+     "tv_max": 7.389108856031834e-15
+    },
+    "est_max": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.999
+     ],
+     "abstain_rate_mean": 0.9998333333333332,
+     "coverage": 5.569569072311485e-05,
+     "records_used_mean": 15.454666666666666,
+     "tv_per_pattern": [
+      0.13742424160777372,
+      0.18967174827142405,
+      0.17107767686962105,
+      0.17284889370216938,
+      0.09825707918491032,
+      0.08566275764673663
+     ],
+     "tv_max": 0.18967174827142405
+    },
+    "est_q99": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.011,
+      0.0,
+      0.019
+     ],
+     "violation_rate_max": 0.019,
+     "conditional_violation_rate_max": 0.019,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.437,
+      1.0,
+      0.013,
+      0.991,
+      0.0
+     ],
+     "abstain_rate_mean": 0.5735,
+     "coverage": 0.23025494963652204,
+     "records_used_mean": 57.686166666666665,
+     "tv_per_pattern": [
+      0.1286001748451934,
+      0.17748962841633326,
+      0.1649241438350889,
+      0.146794512358395,
+      0.09559174577392725,
+      0.08253682547919745
+     ],
+     "tv_max": 0.17748962841633326
+    },
+    "est_q95": {
+     "violation_rate_per_pattern": [
+      0.022,
+      0.0,
+      0.008,
+      0.012,
+      0.007,
+      0.021
+     ],
+     "violation_rate_max": 0.022,
+     "conditional_violation_rate_max": 0.022,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.053,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.008833333333333334,
+     "coverage": 0.8221875186095069,
+     "records_used_mean": 103.40583333333333,
+     "tv_per_pattern": [
+      0.12803486741741496,
+      0.16324836386100508,
+      0.16434828946012373,
+      0.13854900806841736,
+      0.12037420780672668,
+      0.07789274499130999
+     ],
+     "tv_max": 0.16434828946012373
+    },
+    "est_q90": {
+     "violation_rate_per_pattern": [
+      0.021,
+      0.0,
+      0.011,
+      0.013,
+      0.007,
+      0.021
+     ],
+     "violation_rate_max": 0.021,
+     "conditional_violation_rate_max": 0.021,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.8523787590071399,
+     "records_used_mean": 123.66066666666667,
+     "tv_per_pattern": [
+      0.12963905703288148,
+      0.1553597223492375,
+      0.17765502286916257,
+      0.13365253943730931,
+      0.12657350817794188,
+      0.07548218743575236
+     ],
+     "tv_max": 0.17765502286916257
+    },
+    "est_bin": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "abstain_rate_mean": 1.0,
+     "coverage": 0.0,
+     "records_used_mean": 97.04416666666667,
+     "tv_per_pattern": [
+      0.1419203775640881,
+      0.15934271407286563,
+      0.17036104387684511,
+      0.14669947076519016,
+      0.13375696661114092,
+      0.08291359653309732
+     ],
+     "tv_max": 0.17036104387684511
+    },
+    "wcrc": {
+     "violation_rate_per_pattern": [
+      0.073,
+      0.0,
+      0.142,
+      0.341,
+      0.036,
+      0.309
+     ],
+     "violation_rate_max": 0.341,
+     "conditional_violation_rate_max": 0.341,
+     "abstain_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.0,
+     "coverage": 0.9205260453925029,
+     "records_used_mean": 181.595
+    },
+    "web": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "violation_rate_max": 0.0,
+     "conditional_violation_rate_max": 0.0,
+     "abstain_rate_per_pattern": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.832
+     ],
+     "abstain_rate_mean": 0.972,
+     "coverage": 0.01035034682743498,
+     "records_used_mean": 181.595
+    },
+    "wbet": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.001,
+      0.0,
+      0.005
+     ],
+     "violation_rate_max": 0.005,
+     "conditional_violation_rate_max": 0.005,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.004,
+      1.0,
+      0.004,
+      1.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.5013333333333333,
+     "coverage": 0.2757165202102384,
+     "records_used_mean": 181.595
+    },
+    "wbet_orig": {
+     "violation_rate_per_pattern": [
+      0.0,
+      0.0,
+      0.0,
+      0.037,
+      0.0,
+      0.038
+     ],
+     "violation_rate_max": 0.038,
+     "conditional_violation_rate_max": 0.038,
+     "abstain_rate_per_pattern": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "abstain_rate_mean": 0.5,
+     "coverage": 0.29995787687030895,
+     "records_used_mean": 181.595
+    },
+    "marginal": {
+     "frac_patterns_truly_over_mean": 0.09183333333333332,
+     "coverage": 0.8734834716301543
+    }
+   }
+  }
+ }
+}

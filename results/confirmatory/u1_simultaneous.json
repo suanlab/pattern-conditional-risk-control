@@ -1,0 +1,133 @@
+{
+ "_note": "exploratory; held-out pool as population; see script docstring",
+ "delta": 0.05,
+ "datasets": {
+  "adult": {
+   "k4_a0.10": {
+    "n_pool": 9769,
+    "n_cal": 4884,
+    "P": 20,
+    "C(d,k)": 1001,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.9680250025591156,
+     "any_viol": 0.029
+    },
+    "bonf": {
+     "cert": 0.9635243730166854,
+     "any_viol": 0.001
+    },
+    "bonfall": {
+     "cert": 0.9605797778687686,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.9635243730166854,
+     "any_viol": 0.001
+    },
+    "gateall": {
+     "cert": 0.9633653751663425,
+     "any_viol": 0.001,
+     "any_viol_all_patterns": 0.001,
+     "union_viol": 0.0
+    }
+   },
+   "k4_a0.05": {
+    "n_pool": 9769,
+    "n_cal": 4884,
+    "P": 20,
+    "C(d,k)": 1001,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.9169477633329921,
+     "any_viol": 0.012
+    },
+    "bonf": {
+     "cert": 0.9079839389906849,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.8975461254990276,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.9079839389906849,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.9069202937864673,
+     "any_viol": 0.0,
+     "any_viol_all_patterns": 0.0,
+     "union_viol": 0.006
+    }
+   },
+   "k7_a0.10": {
+    "n_pool": 9769,
+    "n_cal": 4884,
+    "P": 20,
+    "C(d,k)": 3432,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.9330772801719727,
+     "any_viol": 0.045
+    },
+    "bonf": {
+     "cert": 0.9243848090899784,
+     "any_viol": 0.001
+    },
+    "bonfall": {
+     "cert": 0.9091711331763743,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.9243848090899784,
+     "any_viol": 0.001
+    },
+    "gateall": {
+     "cert": 0.9238588596581021,
+     "any_viol": 0.001,
+     "any_viol_all_patterns": 0.001,
+     "union_viol": 0.003
+    }
+   },
+   "k7_a0.05": {
+    "n_pool": 9769,
+    "n_cal": 4884,
+    "P": 20,
+    "C(d,k)": 3432,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.8516345275872659,
+     "any_viol": 0.052
+    },
+    "bonf": {
+     "cert": 0.8442867540178114,
+     "any_viol": 0.005
+    },
+    "bonfall": {
+     "cert": 0.834792025795885,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.8442867540178114,
+     "any_viol": 0.005
+    },
+    "gateall": {
+     "cert": 0.8433489712355411,
+     "any_viol": 0.001,
+     "any_viol_all_patterns": 0.001,
+     "union_viol": 0.005
+    }
+   }
+  }
+ },
+ "lemma_check": {}
+}

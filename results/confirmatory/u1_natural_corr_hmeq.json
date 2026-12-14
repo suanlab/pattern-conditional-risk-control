@@ -1,0 +1,98 @@
+{
+ "_note": "Correctness target calibrated on records that show the pattern (protocol_natural_y.json, exp. 2).",
+ "n_complete": 670,
+ "min_pool": 60,
+ "patterns_all": {
+  "mortdue": 37,
+  "mortdue,yoj": 8,
+  "mortdue,yoj,derog,delinq,ninq": 8,
+  "mortdue,yoj,derog,delinq,ninq,debtinc": 1,
+  "mortdue,yoj,delinq,ninq": 3,
+  "mortdue,yoj,debtinc": 4,
+  "mortdue,derog,delinq": 3,
+  "mortdue,derog,delinq,ninq": 2,
+  "mortdue,derog,delinq,ninq,debtinc": 1,
+  "mortdue,derog,delinq,debtinc": 1,
+  "mortdue,delinq,ninq": 1,
+  "mortdue,debtinc": 14,
+  "yoj": 32,
+  "yoj,derog,delinq": 1,
+  "yoj,ninq,debtinc": 1,
+  "yoj,debtinc": 4,
+  "derog": 31,
+  "derog,delinq": 20,
+  "derog,delinq,ninq": 18,
+  "derog,delinq,debtinc": 2,
+  "derog,ninq": 1,
+  "derog,debtinc": 6,
+  "delinq": 2,
+  "delinq,ninq": 7,
+  "delinq,ninq,debtinc": 1,
+  "delinq,debtinc": 1,
+  "ninq": 8,
+  "ninq,debtinc": 2,
+  "debtinc": 173
+ },
+ "cells": {
+  "a0.10": {
+   "debtinc": {
+    "n_pool": 173,
+    "pattern": [
+     "debtinc"
+    ],
+    "label_rate_pool": 0.6069364161849711,
+    "corr_pattern": {
+     "violation_rate": 0.018,
+     "certified": 0.14705204963684082,
+     "risk_mean": 0.00216184975579381,
+     "abstain_rate": 0.0,
+     "n_cal": 86
+    },
+    "corr_complete": {
+     "violation_rate": 1.0,
+     "certified": 0.6453005075454712,
+     "risk_mean": 0.1274508535861969,
+     "abstain_rate": 0.0,
+     "n_cal": 335
+    },
+    "agree_complete": {
+     "violation_rate": 1.0,
+     "certified": 0.6365259885787964,
+     "risk_mean": 0.12606357038021088,
+     "abstain_rate": 0.0,
+     "n_cal": 335
+    }
+   }
+  },
+  "a0.05": {
+   "debtinc": {
+    "n_pool": 173,
+    "pattern": [
+     "debtinc"
+    ],
+    "label_rate_pool": 0.6069364161849711,
+    "corr_pattern": {
+     "violation_rate": 0.0,
+     "certified": 0.13872836530208588,
+     "risk_mean": 0.0,
+     "abstain_rate": 0.0,
+     "n_cal": 86
+    },
+    "corr_complete": {
+     "violation_rate": 0.882,
+     "certified": 0.5066416263580322,
+     "risk_mean": 0.0996011346578598,
+     "abstain_rate": 0.0,
+     "n_cal": 335
+    },
+    "agree_complete": {
+     "violation_rate": 1.0,
+     "certified": 0.5626762509346008,
+     "risk_mean": 0.11375142633914948,
+     "abstain_rate": 0.0,
+     "n_cal": 335
+    }
+   }
+  }
+ }
+}

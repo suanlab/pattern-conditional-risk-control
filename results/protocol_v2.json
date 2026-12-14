@@ -1,0 +1,199 @@
+{
+ "_comment": "Pre-registered protocol for this work. Frozen 2026-07-25, BEFORE the confirmatory rerun. Anything not listed here is exploratory and must be reported as such. Changing this file after the confirmatory run invalidates the guarantee semantics we claim, so edits must be recorded in _amendments with a date and reason.",
+ "version": "2.0",
+ "frozen_on": "2026-07-25",
+ "status": "pre-registered",
+ "datasets": {
+  "primary": [
+   "adult",
+   "spambase",
+   "heart_disease",
+   "credit",
+   "breast_cancer",
+   "diabetes",
+   "phoneme",
+   "ilpd",
+   "cylinder_bands"
+  ],
+  "split": {
+   "test_size": 0.2,
+   "random_state": 42
+  },
+  "calibration": "first half of a seeded permutation of the test split; the second half is the evaluation set and is never used for selection"
+ },
+ "model": {
+  "architecture": "IdentifiableNAM, per-feature MLP (64, 64, 32), ReLU",
+  "checkpoints": "models/identifiable_nam_{dataset}.pt",
+  "trained_independently_of_calibration": true
+ },
+ "completion_set_family": {
+  "form": "per-feature interval [Q_tau, Q_{1-tau}] from TRAINING data",
+  "tau_grid": [
+   0.0,
+   0.02,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.45,
+   0.48,
+   0.5
+  ],
+  "vector_allocation": "monotone chain tau_j(s) = clip(s * c_j, 0, 0.5); c_j proportional to the training-data baseline bound width, fixed before calibration",
+  "note": "tau = 0.50 is the degenerate endpoint (box collapses to the median); it is kept in the grid so degeneracy is visible rather than hidden"
+ },
+ "primary_metrics": {
+  "certificate_risk": "R = P(certified AND certified label != model decision on the complete input). UNCONDITIONAL. This is the primary quantity.",
+  "certification_coverage": "cov = P(certificate issued)",
+  "selective_risk": "S = P(flip | certified) = R / cov, reported with the alpha / cov^- upper bound",
+  "robustness_radius": "rho = mean_j (1 - 2 tau_j), the average marginal mass each per-feature box covers"
+ },
+ "risk_control": {
+  "alpha_primary": 0.1,
+  "alpha_secondary": [
+   0.01,
+   0.02,
+   0.05
+  ],
+  "delta": 0.05,
+  "upper_bound": "Clopper-Pearson exact binomial",
+  "selection": "fixed-sequence walk along the chain from the widest box; stop before the first configuration whose UCB exceeds alpha",
+  "multiplicity": "none needed for a chain (monotonicity localises the failure event); delta/B for mask groups, delta/P for mechanism families"
+ },
+ "missingness": {
+  "primary_rate": 0.1,
+  "n_missing": "max(1, floor(rate * d))",
+  "acquisition_experiments_use": "k = 4 fixed, because k = 1 makes every acquisition policy identical",
+  "mechanisms": {
+   "mcar": "uniform random k features",
+   "self_masking_mnar": "the k features whose true value is farthest from the calibration median"
+  },
+  "masks_shared_across_all_methods_and_configurations": true
+ },
+ "seeds": {
+  "confirmatory": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "exploratory_used": [
+   0,
+   1,
+   2
+  ],
+  "note": "the confirmatory rerun uses five seeds; all numbers reported as confirmatory must come from that run"
+ },
+ "decision_rules_fixed_in_advance": {
+  "P1_risk_calibration": "PASS if, at alpha = 0.10, coverage at the selected configuration exceeds the Q10-Q90 default on at least 5 of 9 datasets AND realized evaluation risk <= alpha on all feasible datasets",
+  "P2_monotonicity": "PASS if calibration risk and coverage are non-decreasing in tau on all datasets",
+  "P3_mask_shift": "the MCAR-calibrated selection is EXPECTED to violate the budget under MNAR; this is a reported limitation, not a failure",
+  "U3_robust": "PASS if robust selection has zero budget violations under every mechanism in the family",
+  "acquisition": "greedy is NOT claimed optimal. Report the gap to the exhaustive oracle and the fraction of samples where it matches. The word 'optimal' is not to be used."
+ },
+ "reporting_requirements": {
+  "coverage_gains_must_be_reported_with_the_radius_paid": true,
+  "zero_violation_counts_must_carry_an_exact_binomial_upper_bound": true,
+  "infeasible_datasets_must_be_shown_not_dropped": true,
+  "exploratory_and_confirmatory_results_must_be_separated": true
+ },
+ "known_limits_declared_in_advance": [
+  "the guarantee is conditional on the deployment mask mechanism lying in the calibrated family",
+  "n_cal >= ln(1/delta)/ln(1/(1-alpha)) is required for any non-vacuous selection (Prop. U2)",
+  "grouping raises that requirement to about B * ln(B/delta)/alpha",
+  "the certificate is label invariance, never ground-truth correctness",
+  "calibration needs complete records to compute the reference decision"
+ ],
+ "_amendments": [
+  {
+   "date": "2026-08-12",
+   "item": "missingness.mechanisms.self_masking_mnar",
+   "was": "the k features whose true value is farthest from the calibration median",
+   "now": "... farthest from the TRAINING median",
+   "reason": "A calibration-derived reference makes the mask mechanism a function of the calibration sample, which Theorem U1's independence assumption forbids. The frozen text was wrong, not the intent. Re-running the affected arms changed no conclusion (shift still 4/9, matched MNAR still 0/9); coordinates moved slightly.",
+   "affects": [
+    "u1_stress",
+    "u1_robust_mnar",
+    "u1_corB",
+    "u1_pilot (extreme mode only)",
+    "kg2_conformal_validity"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "item": "completion_set_family.vector_allocation (chain grid)",
+   "was": "implemented as s = 0.5 * step / 12, a uniform 13-step ramp",
+   "now": "s runs over the pre-registered tau_grid",
+   "reason": "The ramp omitted s = 0.10, so a rho >= 0.8 floor could only stop at rho = 0.8333 -- strictly wider than the [Q10,Q90] default it was being compared against. The pre-registered grid was always the intent; the implementation had drifted from it. This is what made the 'at the same radius' comparison false.",
+   "affects": [
+    "u1_stress"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "item": "missingness.masks_shared_across_all_methods_and_configurations",
+   "was": "asserted true, not enforced",
+   "now": "enforced by src/protocol_sampling.py and gated by scripts/check_mask_pairing.py",
+   "reason": "Two RNG consumption orders had grown up across scripts. Splits agreed; masks agreed only at the chance rate (credit 2/200 against 10%). Every cross-script comparison was therefore unpaired. No conclusion in the protocol changed, but the headline effect size did: the matched-radius risk ratio went from 4.03x to 1.00x.",
+   "affects": [
+    "all confirmatory artifacts"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "item": "risk_control.multiplicity (loop arm)",
+   "was": "a delta/|Lambda| union bound was applied to the acquisition-loop calibration",
+   "now": "the plain fixed-sequence walk at level delta",
+   "reason": "Fixed-sequence testing controls the error at delta for any pre-specified order and any loss; monotonicity buys power, not validity. The union bound was unnecessary and pushed heart_disease below the feasibility floor for nothing.",
+   "affects": [
+    "u1_loop_calibration"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "item": "experiments added after freezing",
+   "was": "not pre-registered",
+   "now": "reported and labelled as such: model-seed variance, loop calibration, k sweep, MC-agreement baseline, boosted/NeuMiss/GDFS baselines, EBM/spline family, multiclass, soundness audit",
+   "reason": "These were designed in response to review after the confirmatory run. They are exploratory in the pre-registration sense and the paper says so rather than presenting them alongside the confirmed analyses without distinction.",
+   "affects": [
+    "paper text only"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "item": "_comment (free text only)",
+   "was": "named the project in the header comment",
+   "now": "the name is replaced by a neutral phrase",
+   "reason": "The header named the project's internal working title, which must not appear in the anonymised supplementary archive. No dataset, grid, level, mechanism or decision rule is touched; this is recorded because the file's own header requires every edit to be, not because anything substantive changed.",
+   "affects": [
+    "anonymity of the supplementary archive only"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "item": "model-seed study: reporting granularity (no change to the study)",
+   "was": "violations reported as a count over 225 (model, calibration-split) cells",
+   "now": "the artifact also records which calibration split each violation falls on, and the summary reports the number of distinct (dataset, split) pairs behind them",
+   "reason": "The count alone let four violations read as four independent draws. They are one calibration split of phoneme failing on four of five checkpoints -- one partition of one test pool re-measured. No model, grid, level, mechanism or decision rule changed; the same cells are being described more precisely.",
+   "affects": [
+    "reporting only"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "item": "scripts/run_u1_model_seeds.py --datasets default",
+   "was": "the superseded 6-dataset pilot set",
+   "now": "the 9 confirmatory datasets",
+   "reason": "The default did not match the confirmatory artifact the script writes, so running it with no arguments silently replaced the 225-cell study with a 150-cell one at the same path. Found by doing exactly that.",
+   "affects": [
+    "tooling only; the artifact was restored from git and regenerated at 9 datasets"
+   ]
+  }
+ ],
+ "_amendment_policy_note": "Amendments record deviations discovered after freezing. None of them relaxes a decision rule: the pre-registered P1/P2/P3/U3 rules and their thresholds are unchanged, and P1 outcomes at every alpha are reported in the paper including the three that fail."
+}

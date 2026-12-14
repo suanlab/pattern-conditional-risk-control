@@ -1,0 +1,114 @@
+{
+ "_protocol": "results/protocol_pattern.json",
+ "_ckpt_dir": "models/extra",
+ "datasets": {
+  "covertype": {
+   "k27_a0.10": {
+    "d": 54,
+    "k": 27,
+    "box_marg": {
+     "feasible_seeds": 5,
+     "cov": 0.65264,
+     "frac_patterns_demonstrably_over": 0.292,
+     "frac_patterns_realised_over": 0.32,
+     "worst_pattern_risk": 0.2196
+    },
+    "box_pc": {
+     "feasible_seeds": 5,
+     "cov": 0.6454,
+     "frac_patterns_demonstrably_over": 0.0,
+     "frac_patterns_realised_over": 0.008,
+     "worst_pattern_risk": 0.102
+    },
+    "asym_marg": {
+     "feasible_seeds": 5,
+     "cov": 0.5908800000000001,
+     "frac_patterns_demonstrably_over": 0.148,
+     "frac_patterns_realised_over": 0.16799999999999998,
+     "worst_pattern_risk": 0.2152
+    },
+    "asym_pc": {
+     "feasible_seeds": 5,
+     "cov": 0.61348,
+     "frac_patterns_demonstrably_over": 0.0,
+     "frac_patterns_realised_over": 0.004,
+     "worst_pattern_risk": 0.105
+    }
+   },
+   "k27_a0.05": {
+    "d": 54,
+    "k": 27,
+    "box_marg": {
+     "feasible_seeds": 5,
+     "cov": 0.5424800000000001,
+     "frac_patterns_demonstrably_over": 0.352,
+     "frac_patterns_realised_over": 0.45999999999999996,
+     "worst_pattern_risk": 0.111
+    },
+    "box_pc": {
+     "feasible_seeds": 5,
+     "cov": 0.53896,
+     "frac_patterns_demonstrably_over": 0.008,
+     "frac_patterns_realised_over": 0.044,
+     "worst_pattern_risk": 0.0562
+    },
+    "asym_marg": {
+     "feasible_seeds": 5,
+     "cov": 0.51004,
+     "frac_patterns_demonstrably_over": 0.132,
+     "frac_patterns_realised_over": 0.184,
+     "worst_pattern_risk": 0.1072
+    },
+    "asym_pc": {
+     "feasible_seeds": 5,
+     "cov": 0.5196400000000001,
+     "frac_patterns_demonstrably_over": 0.004,
+     "frac_patterns_realised_over": 0.02,
+     "worst_pattern_risk": 0.056
+    }
+   },
+   "k27_a0.02": {
+    "d": 54,
+    "k": 27,
+    "box_marg": {
+     "feasible_seeds": 5,
+     "cov": 0.43864000000000003,
+     "frac_patterns_demonstrably_over": 0.41200000000000003,
+     "frac_patterns_realised_over": 0.44000000000000006,
+     "worst_pattern_risk": 0.079
+    },
+    "box_pc": {
+     "feasible_seeds": 5,
+     "cov": 0.39032000000000006,
+     "frac_patterns_demonstrably_over": 0.008,
+     "frac_patterns_realised_over": 0.048,
+     "worst_pattern_risk": 0.0246
+    },
+    "asym_marg": {
+     "feasible_seeds": 5,
+     "cov": 0.43335999999999997,
+     "frac_patterns_demonstrably_over": 0.3,
+     "frac_patterns_realised_over": 0.372,
+     "worst_pattern_risk": 0.064
+    },
+    "asym_pc": {
+     "feasible_seeds": 5,
+     "cov": 0.39180000000000004,
+     "frac_patterns_demonstrably_over": 0.004,
+     "frac_patterns_realised_over": 0.039999999999999994,
+     "worst_pattern_risk": 0.0238
+    }
+   }
+  }
+ },
+ "_primary": {
+  "per_dataset_marg_minus_pc": {
+   "covertype": 0.3466666666666667
+  },
+  "wins_pc": 1,
+  "losses_pc": 0,
+  "sign_p": 1.0,
+  "pooled_pc_fraction": 0.005333333333333333,
+  "pattern_calibration_earns_its_place": false
+ }
+}

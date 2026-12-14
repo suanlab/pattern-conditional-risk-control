@@ -1,0 +1,283 @@
+{
+  "_alpha": 0.1,
+  "_delta": 0.05,
+  "_ks": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "by_k": {
+    "1": {
+      "n_datasets": 9,
+      "datasets": {
+        "adult": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.9183623336745137,
+          "ours_risk": 0.022395087001023543,
+          "conformal_risk": 0.0017604912998976457
+        },
+        "spambase": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.9809110629067245,
+          "ours_risk": 0.004338394793926247,
+          "conformal_risk": 0.0
+        },
+        "heart_disease": {
+          "ours_cov": 0.8774193548387098,
+          "conformal_cov": 0.8387096774193548,
+          "ours_risk": 0.012903225806451613,
+          "conformal_risk": 0.0
+        },
+        "credit": {
+          "ours_cov": 0.9960000000000001,
+          "conformal_cov": 0.8160000000000001,
+          "ours_risk": 0.05,
+          "conformal_risk": 0.002
+        },
+        "breast_cancer": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.9719298245614034,
+          "ours_risk": 0.003508771929824561,
+          "conformal_risk": 0.0
+        },
+        "diabetes": {
+          "ours_cov": 0.9662337662337661,
+          "conformal_cov": 0.7246753246753247,
+          "ours_risk": 0.04155844155844156,
+          "conformal_risk": 0.0025974025974025974
+        },
+        "phoneme": {
+          "ours_cov": 0.8913123844731977,
+          "conformal_cov": 0.6813308687615527,
+          "ours_risk": 0.06950092421441775,
+          "conformal_risk": 0.0
+        },
+        "ilpd": {
+          "ours_cov": 0.9423728813559322,
+          "conformal_cov": 0.7016949152542373,
+          "ours_risk": 0.023728813559322035,
+          "conformal_risk": 0.0
+        },
+        "cylinder_bands": {
+          "ours_cov": 0.9888888888888889,
+          "conformal_cov": 0.8814814814814815,
+          "ours_risk": 0.018518518518518517,
+          "conformal_risk": 0.0
+        }
+      },
+      "skipped": [],
+      "mean_ours_cov": 0.9624696973100549,
+      "mean_conformal_cov": 0.8350106098593992,
+      "gap_pp": 12.74590874506557,
+      "max_ours_risk": 0.06950092421441775,
+      "max_conformal_risk": 0.0025974025974025974,
+      "alpha_over_k": 0.1
+    },
+    "2": {
+      "n_datasets": 9,
+      "datasets": {
+        "adult": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.716847492323439,
+          "ours_risk": 0.04298874104401228,
+          "conformal_risk": 8.188331627430911e-05
+        },
+        "spambase": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.9444685466377442,
+          "ours_risk": 0.006941431670281996,
+          "conformal_risk": 0.00043383947939262476
+        },
+        "heart_disease": {
+          "ours_cov": 0.761290322580645,
+          "conformal_cov": 0.6387096774193548,
+          "ours_risk": 0.025806451612903226,
+          "conformal_risk": 0.0
+        },
+        "credit": {
+          "ours_cov": 0.914,
+          "conformal_cov": 0.6080000000000001,
+          "ours_risk": 0.048,
+          "conformal_risk": 0.0
+        },
+        "breast_cancer": {
+          "ours_cov": 0.9964912280701753,
+          "conformal_cov": 0.9228070175438596,
+          "ours_risk": 0.010526315789473684,
+          "conformal_risk": 0.0
+        },
+        "diabetes": {
+          "ours_cov": 0.7454545454545454,
+          "conformal_cov": 0.4545454545454546,
+          "ours_risk": 0.023376623376623377,
+          "conformal_risk": 0.0
+        },
+        "phoneme": {
+          "ours_cov": 0.6772643253234751,
+          "conformal_cov": 0.3057301293900185,
+          "ours_risk": 0.05434380776340111,
+          "conformal_risk": 0.0
+        },
+        "ilpd": {
+          "ours_cov": 0.8440677966101695,
+          "conformal_cov": 0.4610169491525424,
+          "ours_risk": 0.06101694915254237,
+          "conformal_risk": 0.0
+        },
+        "cylinder_bands": {
+          "ours_cov": 0.9333333333333332,
+          "conformal_cov": 0.6518518518518519,
+          "ours_risk": 0.014814814814814814,
+          "conformal_risk": 0.0
+        }
+      },
+      "skipped": [],
+      "mean_ours_cov": 0.8746557279302605,
+      "mean_conformal_cov": 0.6337752354293628,
+      "gap_pp": 24.08804925008977,
+      "max_ours_risk": 0.06101694915254237,
+      "max_conformal_risk": 0.00043383947939262476,
+      "alpha_over_k": 0.05
+    },
+    "4": {
+      "n_datasets": 9,
+      "datasets": {
+        "adult": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.4143295803480041,
+          "ours_risk": 0.07975435005117708,
+          "conformal_risk": 0.0
+        },
+        "spambase": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.8642082429501086,
+          "ours_risk": 0.012581344902386115,
+          "conformal_risk": 0.0
+        },
+        "heart_disease": {
+          "ours_cov": 0.6129032258064516,
+          "conformal_cov": 0.3032258064516129,
+          "ours_risk": 0.03225806451612903,
+          "conformal_risk": 0.0
+        },
+        "credit": {
+          "ours_cov": 0.73,
+          "conformal_cov": 0.274,
+          "ours_risk": 0.038,
+          "conformal_risk": 0.0
+        },
+        "breast_cancer": {
+          "ours_cov": 0.9929824561403509,
+          "conformal_cov": 0.7578947368421053,
+          "ours_risk": 0.021052631578947368,
+          "conformal_risk": 0.0
+        },
+        "diabetes": {
+          "ours_cov": 0.4337662337662337,
+          "conformal_cov": 0.0987012987012987,
+          "ours_risk": 0.02077922077922078,
+          "conformal_risk": 0.0
+        },
+        "phoneme": {
+          "ours_cov": 0.31127541589648794,
+          "conformal_cov": 0.0,
+          "ours_risk": 0.041035120147874304,
+          "conformal_risk": 0.0
+        },
+        "ilpd": {
+          "ours_cov": 0.5152542372881356,
+          "conformal_cov": 0.12203389830508475,
+          "ours_risk": 0.023728813559322035,
+          "conformal_risk": 0.0
+        },
+        "cylinder_bands": {
+          "ours_cov": 0.825925925925926,
+          "conformal_cov": 0.362962962962963,
+          "ours_risk": 0.025925925925925925,
+          "conformal_risk": 0.0
+        }
+      },
+      "skipped": [],
+      "mean_ours_cov": 0.7135674994248428,
+      "mean_conformal_cov": 0.35526183628457525,
+      "gap_pp": 35.830566314026754,
+      "max_ours_risk": 0.07975435005117708,
+      "max_conformal_risk": 0.0,
+      "alpha_over_k": 0.025
+    },
+    "8": {
+      "n_datasets": 7,
+      "datasets": {
+        "adult": {
+          "ours_cov": 0.8412691914022519,
+          "conformal_cov": 0.03619242579324462,
+          "ours_risk": 0.06313203684749233,
+          "conformal_risk": 0.0
+        },
+        "spambase": {
+          "ours_cov": 1.0,
+          "conformal_cov": 0.6425162689804772,
+          "ours_risk": 0.024728850325379605,
+          "conformal_risk": 0.0
+        },
+        "heart_disease": {
+          "ours_cov": 0.2129032258064516,
+          "conformal_cov": 0.0064516129032258064,
+          "ours_risk": 0.03225806451612903,
+          "conformal_risk": 0.0
+        },
+        "credit": {
+          "ours_cov": 0.42799999999999994,
+          "conformal_cov": 0.02,
+          "ours_risk": 0.004,
+          "conformal_risk": 0.0
+        },
+        "breast_cancer": {
+          "ours_cov": 0.9649122807017543,
+          "conformal_cov": 0.4,
+          "ours_risk": 0.017543859649122806,
+          "conformal_risk": 0.0
+        },
+        "ilpd": {
+          "ours_cov": 0.12203389830508475,
+          "conformal_cov": 0.0,
+          "ours_risk": 0.003389830508474576,
+          "conformal_risk": 0.0
+        },
+        "cylinder_bands": {
+          "ours_cov": 0.6814814814814815,
+          "conformal_cov": 0.13333333333333333,
+          "ours_risk": 0.029629629629629627,
+          "conformal_risk": 0.0
+        }
+      },
+      "skipped": [
+        "diabetes",
+        "phoneme"
+      ],
+      "mean_ours_cov": 0.6072285825281462,
+      "mean_conformal_cov": 0.1769276630014687,
+      "gap_pp": 43.030091952667746,
+      "max_ours_risk": 0.06313203684749233,
+      "max_conformal_risk": 0.0,
+      "alpha_over_k": 0.0125
+    }
+  },
+  "_summary": {
+    "gap_pp_by_k": {
+      "1": 12.74590874506557,
+      "2": 24.08804925008977,
+      "4": 35.830566314026754,
+      "8": 43.030091952667746
+    },
+    "gap_grows_with_k": true
+  }
+}

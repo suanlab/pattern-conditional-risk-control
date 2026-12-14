@@ -1,0 +1,52 @@
+{
+  "n_cases": 10008,
+  "oracle": "independent numpy float64 interval-arithmetic branch-and-bound",
+  "oracle_tol": 1e-08,
+  "unconverged_enclosures": 0,
+  "max_soundness_deviation": 1.0459189070388675e-11,
+  "max_completeness_deviation": 0.0,
+  "max_oracle_enclosure_width": 9.999628793402882e-09,
+  "soundness_violations": {
+    "tol_0.0001": 0,
+    "tol_1e-06": 0,
+    "tol_1e-08": 0
+  },
+  "worst_soundness_case": {
+    "tag": "rand80",
+    "interval": [
+      2.26149992502482,
+      2.3372146284660174
+    ],
+    "exact": [
+      6960.700453092183,
+      7200.126000854693
+    ],
+    "oracle": {
+      "Lmin": 6960.700453082364,
+      "Umin": 6960.700453092183,
+      "Lmax": 7200.126000854701,
+      "Umax": 7200.126000864518
+    }
+  },
+  "n_fallback": 0,
+  "worst_completeness_case": {
+    "tag": "adult:f1",
+    "interval": [
+      -2.9637906792276802,
+      0.6631160555432993
+    ],
+    "exact": [
+      -0.0948554832818534,
+      0.021825371814936406
+    ],
+    "oracle": {
+      "Lmin": -0.0948554915996552,
+      "Umin": -0.09485548324933833,
+      "Lmax": 0.021825371814936406,
+      "Umax": 0.021825371814936406
+    },
+    "fallback": false
+  },
+  "completeness_cases_over_1e-6": [],
+  "runtime_sec": 5493.966899633408
+}

@@ -1,0 +1,209 @@
+{
+  "_missing_rate": 0.1,
+  "_seeds": [
+    0,
+    1,
+    2
+  ],
+  "_n_mc": 64,
+  "datasets": {
+    "breast_cancer": {
+      "XGBoost": {
+        "acc_missing": 0.9385964912280702,
+        "flip_rate": 0.07017543859649122
+      },
+      "LightGBM": {
+        "acc_missing": 0.9502923976608187,
+        "flip_rate": 0.06725146198830409
+      },
+      "CatBoost": {
+        "acc_missing": 0.9415204678362573,
+        "flip_rate": 0.05555555555555555
+      },
+      "Ours": {
+        "acc_missing": 0.9298245614035087,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.9385964912280702,
+        "abst_acc": 0.9378306878306878
+      }
+    },
+    "credit": {
+      "XGBoost": {
+        "acc_missing": 0.6783333333333333,
+        "flip_rate": 0.33166666666666667
+      },
+      "LightGBM": {
+        "acc_missing": 0.7183333333333333,
+        "flip_rate": 0.34333333333333327
+      },
+      "CatBoost": {
+        "acc_missing": 0.7033333333333333,
+        "flip_rate": 0.3166666666666667
+      },
+      "Ours": {
+        "acc_missing": 0.7266666666666667,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.7166666666666667,
+        "abst_acc": 0.7998826291079811
+      }
+    },
+    "adult": {
+      "XGBoost": {
+        "acc_missing": 0.8182686730132732,
+        "flip_rate": 0.16579656737298257
+      },
+      "LightGBM": {
+        "acc_missing": 0.8627290408434845,
+        "flip_rate": 0.09925956256184527
+      },
+      "CatBoost": {
+        "acc_missing": 0.8583273620636708,
+        "flip_rate": 0.09376599447231038
+      },
+      "Ours": {
+        "acc_missing": 0.8526631862694919,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.935203193776231,
+        "abst_acc": 0.8732145901737866
+      }
+    },
+    "heart_disease": {
+      "XGBoost": {
+        "acc_missing": 0.7650273224043715,
+        "flip_rate": 0.13114754098360656
+      },
+      "LightGBM": {
+        "acc_missing": 0.7486338797814208,
+        "flip_rate": 0.1912568306010929
+      },
+      "CatBoost": {
+        "acc_missing": 0.7868852459016393,
+        "flip_rate": 0.1475409836065574
+      },
+      "Ours": {
+        "acc_missing": 0.8251366120218578,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.8524590163934427,
+        "abst_acc": 0.8657454890788224
+      }
+    },
+    "diabetes": {
+      "XGBoost": {
+        "acc_missing": 0.6277056277056277,
+        "flip_rate": 0.37878787878787873
+      },
+      "LightGBM": {
+        "acc_missing": 0.7294372294372294,
+        "flip_rate": 0.2727272727272727
+      },
+      "CatBoost": {
+        "acc_missing": 0.7445887445887446,
+        "flip_rate": 0.3354978354978355
+      },
+      "Ours": {
+        "acc_missing": 0.7510822510822511,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.7337662337662337,
+        "abst_acc": 0.7847740006262516
+      }
+    },
+    "spambase": {
+      "XGBoost": {
+        "acc_missing": 0.8574013753166848,
+        "flip_rate": 0.16612377850162866
+      },
+      "LightGBM": {
+        "acc_missing": 0.9218241042345277,
+        "flip_rate": 0.10061527325370974
+      },
+      "CatBoost": {
+        "acc_missing": 0.9399203764024611,
+        "flip_rate": 0.0988056460369164
+      },
+      "Ours": {
+        "acc_missing": 0.9370249728555917,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.8896127397756062,
+        "abst_acc": 0.9532044235983171
+      }
+    },
+    "phoneme": {
+      "XGBoost": {
+        "acc_missing": 0.7295713845205057,
+        "flip_rate": 0.4748689485044712
+      },
+      "LightGBM": {
+        "acc_missing": 0.7949429540548875,
+        "flip_rate": 0.46407647240209676
+      },
+      "CatBoost": {
+        "acc_missing": 0.7881591119333949,
+        "flip_rate": 0.49799568300955904
+      },
+      "Ours": {
+        "acc_missing": 0.7659574468085107,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.6753006475485662,
+        "abst_acc": 0.8812915848096217
+      }
+    },
+    "ilpd": {
+      "XGBoost": {
+        "acc_missing": 0.7236467236467236,
+        "flip_rate": 0.19373219373219372
+      },
+      "LightGBM": {
+        "acc_missing": 0.7407407407407408,
+        "flip_rate": 0.2022792022792023
+      },
+      "CatBoost": {
+        "acc_missing": 0.6581196581196581,
+        "flip_rate": 0.2934472934472934
+      },
+      "Ours": {
+        "acc_missing": 0.6980056980056979,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.7549857549857549,
+        "abst_acc": 0.7592727343287636
+      }
+    },
+    "cylinder_bands": {
+      "XGBoost": {
+        "acc_missing": 0.8055555555555557,
+        "flip_rate": 0.17592592592592593
+      },
+      "LightGBM": {
+        "acc_missing": 0.8456790123456791,
+        "flip_rate": 0.1604938271604938
+      },
+      "CatBoost": {
+        "acc_missing": 0.8240740740740741,
+        "flip_rate": 0.18209876543209877
+      },
+      "Ours": {
+        "acc_missing": 0.7870370370370371,
+        "flip_rate": 0.0,
+        "cert_coverage": 0.7314814814814815,
+        "abst_acc": 0.8691080914220045
+      }
+    }
+  },
+  "_summary": {
+    "XGBoost": {
+      "mean_acc": 0.7715673874137939,
+      "mean_flip": 0.23202499323020506
+    },
+    "LightGBM": {
+      "mean_acc": 0.8125125213813469,
+      "mean_flip": 0.2112548040341501
+    },
+    "CatBoost": {
+      "mean_acc": 0.8049920415836926,
+      "mean_flip": 0.2245971581916437
+    },
+    "Ours": {
+      "mean_acc": 0.8081553813500681,
+      "mean_flip": 0.0
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+ "primary": {
+  "gain_per_dataset": {
+   "bank_nat": 1.3864475819539117,
+   "covertype": 3.4934245000000033,
+   "hmeq": -0.18884514925373574,
+   "support2": 1.4938050734312451
+  },
+  "gain_mean": 1.546208001532856,
+  "rows": {
+   "bank_nat": {
+    "learned": 87.77322784810127,
+    "cmean": 84.83219510710809,
+    "cavg": 86.38678026614735,
+    "cond": 85.64116845180136,
+    "learned_viol_max": 4.6
+   },
+   "covertype": {
+    "learned": 77.166596125,
+    "cmean": 72.49175837499999,
+    "cavg": 73.673171625,
+    "cond": 72.598329375,
+    "learned_viol_max": 5.4
+   },
+   "hmeq": {
+    "learned": 97.82164365671642,
+    "cmean": 97.88243470149254,
+    "cavg": 98.01048880597014,
+    "cond": 97.94248134328357,
+    "learned_viol_max": 0.0
+   },
+   "support2": {
+    "learned": 85.38613484646196,
+    "cmean": 83.37676068090788,
+    "cavg": 83.89232977303071,
+    "cond": 83.49674732977303,
+    "learned_viol_max": 4.7
+   }
+  },
+  "reproduction": true,
+  "learned_valid_all": true,
+  "L1": true,
+  "L2": true,
+  "V": true
+ },
+ "canonical": {
+  "gain_per_dataset": {
+   "adult": 1.7466694390418565,
+   "breast_cancer": -1.3744298245613962,
+   "credit": -6.113381250000008,
+   "cylinder_bands": -11.839282407407403,
+   "diabetes": -6.039099025974028,
+   "heart_disease": -24.6058606557377,
+   "ilpd": -22.139636752136756,
+   "phoneme": 4.7175578168362655,
+   "spambase": 0.1558699782844647
+  },
+  "gain_mean": -7.276843631294966,
+  "rows": {
+   "adult": {
+    "learned": 97.67725880335756,
+    "cmean": 95.46472988535162,
+    "cavg": 95.9305893643157,
+    "cond": 95.61963327873887,
+    "learned_viol_max": 4.3999999999999995
+   },
+   "breast_cancer": {
+    "learned": 97.42732456140351,
+    "cmean": 98.67473684210526,
+    "cavg": 98.69249999999998,
+    "cond": 98.8017543859649,
+    "learned_viol_max": 1.6
+   },
+   "credit": {
+    "learned": 52.4678125,
+    "cmean": 57.730143749999996,
+    "cavg": 58.581193750000004,
+    "cond": 57.987474999999996,
+    "learned_viol_max": 3.4000000000000004
+   },
+   "cylinder_bands": {
+    "learned": 55.78092592592593,
+    "cmean": 66.14918981481482,
+    "cavg": 67.62020833333334,
+    "cond": 66.85113425925925,
+    "learned_viol_max": 3.2
+   },
+   "diabetes": {
+    "learned": 52.944862012987016,
+    "cmean": 58.178100649350654,
+    "cavg": 58.98396103896104,
+    "cond": 58.31909902597403,
+    "learned_viol_max": 5.0
+   },
+   "heart_disease": {
+    "learned": 40.01127049180327,
+    "cmean": 63.947500000000005,
+    "cavg": 64.61713114754097,
+    "cond": 64.07069672131146,
+    "learned_viol_max": 3.1
+   },
+   "ilpd": {
+    "learned": 42.03074786324786,
+    "cmean": 63.30769230769231,
+    "cavg": 64.17038461538462,
+    "cond": 63.84491452991454,
+    "learned_viol_max": 2.7
+   },
+   "phoneme": {
+    "learned": 92.68086725254395,
+    "cmean": 87.0722941720629,
+    "cavg": 87.96330943570769,
+    "cond": 87.49590888066605,
+    "learned_viol_max": 4.1000000000000005
+   },
+   "spambase": {
+    "learned": 97.72078990228013,
+    "cmean": 97.26859256243215,
+    "cavg": 97.56491992399566,
+    "cond": 97.36246606948967,
+    "learned_viol_max": 5.0
+   }
+  },
+  "reproduction": true,
+  "learned_valid_all": true
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "_comment": "Round-15 protocol for the five experiments requested by the round-14 simulated audits. Frozen BEFORE any script for these arms was written or run. Prior contact: every dataset below has been analysed before (pattern study, natural-missingness transplants, T1). Known before freezing: the T1 results (conditional rules beat the median box on 13/13 datasets; cond, cmean and cavg are one threshold family under per-pattern calibration), the post-hoc shared-grid decomposition (umean = an x_O-independent mean-centred rule), the natural_y results (on hmeq the Y-ignoring rejection violates in 20.5% of redraws, the estimated x_O ratio in 38.2%), and the natural results (hmeq: MCAR procedure fails; support2 and bank_nat: no method violates). No arm defined here (cbox, mbox, est_y, est_ay, self-masking arms, selective-risk walk, reg, aipw) has been computed on any dataset. Algebra checked before freezing: any box whose per-feature intervals do not depend on x_O is, per pattern, a pair of thresholds on the observed sum, so mbox and the paper's box belong to one family that differs only in the path of the threshold pair; only cbox uses x_O.",
+ "frozen_on": "2026-11-29",
+ "common": {
+  "delta": 0.05,
+  "draws": 1000,
+  "validity_threshold": 0.0707,
+  "validity_threshold_note": "delta plus three Monte-Carlo standard errors at 1000 draws, as in every earlier protocol",
+  "code": "new scripts under research/r15/; earlier scripts are imported read-only and not edited; existing arms must reproduce the stored JSONs bit for bit under the same seeds before new arms are reported"
+ },
+ "E1_conditional_box": {
+  "question": "Does a feature-space box centred on the conditional mean of each hidden feature given the observed ones (which keeps a statement about every completion in it) certify as much as the conditional set-free rules under per-pattern calibration, and more than the paper's median-quantile box?",
+  "design": "the T1 resampling design unchanged (research/breakthrough/t1/run_t1.py: pools, 20 MCAR patterns per cell, missing rates 0.30 and 0.50, alpha 0.10 and 0.05, calibration halves drawn with replacement, seeds 12345 + 100 k + 1000 alpha, fixed-sequence Clopper-Pearson walk per pattern); the T1 arms box, cmean, cavg, cond are recomputed in the same run and must match t1_primary.json / t1_canonical.json",
+  "datasets_primary": [
+   "covertype",
+   "support2",
+   "hmeq",
+   "bank_nat"
+  ],
+  "datasets_secondary": "the nine canonical datasets",
+  "nuisances": "Gaussian mean and covariance of the FEATURE vector on the same training records T1 uses (naturally complete training records for the natural datasets; a 20,000-record subsample, seed 0, for covertype); per pattern, conditional mean m_j(x_O) and conditional standard deviation s_j of each hidden feature",
+  "arms": {
+   "cbox": "box I_j(q) = [m_j(x_O) - q s_j, m_j(x_O) + q s_j] intersected with the training range of feature j, for each hidden j; certify when the model's output over every completion in the box is on one side of 0; q on 101 points from 8 to 0. Contribution bounds: for features with at most 32 distinct training values, the exact min/max of f_j over the distinct training values inside I_j(q) (if none, f_j at the distinct value nearest m_j); otherwise min/max of f_j over a 4,097-point uniform grid on the training range, with f_j at the interval end points by linear interpolation on that grid. Grid error is reported against the exact verifier on 2,000 random (instance, feature, q) triples.",
+   "mbox": "the unconditional analogue, I_j(q) = [mean_j - q sd_j, mean_j + q sd_j] intersected with the training range, bounds by the exact verifier; q on 101 points from 8 to 0"
+  },
+  "metrics": "as T1 (certified fraction, per-pattern violation rate, abstention), plus containment: the share of (instance, pattern) pairs, under the pattern at the selected grid point, in which every hidden true value lies in its interval (for box, mbox and cbox)",
+  "decision_rules": {
+   "C1": "cbox minus box: mean over the four primary datasets of each dataset's mean gain over its feasible cells >= 2.9 points AND positive on at least 3 of 4",
+   "C2": "cbox minus the per-cell best of {cmean, cavg, cond}: mean over the four primary datasets >= -1.0 point",
+   "V": "cbox: largest per-pattern violation rate <= 0.0707 in every primary cell"
+  },
+  "paper_consequence": "if C2 holds, the conditional box is the running example: per-pattern calibration of a rule that keeps a statement about every completion at no more than one point of coverage; if C2 fails, the running example is the conditional set-free rule and the box is an optional add-on whose cost is the C2 gap. C1 is reported either way."
+ },
+ "E2_y_inclusive_ratio": {
+  "question": "In the outcome-dependent design, does an ESTIMATED ratio that includes the label Y keep every pattern within budget?",
+  "design": "scripts/run_u1_natural_y.py unchanged (datasets, slopes 1.0 and 2.0, alpha 0.10 and 0.05, seeds 9000 + 10 slope + 1000 alpha); the stored arms must reproduce u1_natural_y_*.json bit for bit; the new arms consume no random numbers",
+  "datasets": [
+   "adult",
+   "sick",
+   "support2",
+   "hmeq",
+   "bank_nat"
+  ],
+  "arms": {
+   "est_y": "practitioner's ratio: for each pattern, logistic regression of 'pattern m vs complete' on the standardised features m observes and Y, fitted on the real training records with their natural patterns; rejection with probability min(1, odds / training 95th percentile of the odds), labelled calibration records",
+   "est_ay": "the same on the standardised always-observed features and Y only (the specification of the transplanted mechanism)"
+  },
+  "decision_rules": {
+   "EY1": "est_y: largest per-pattern violation rate <= 0.0707 on every dataset at slope 1.0, alpha 0.10",
+   "EY2": "est_ay: the same"
+  },
+  "paper_consequence": "if EY1 holds, the paper says that with labelled records the outcome dependence is repaired by estimating the ratio with Y; if it fails, that the estimated Y-inclusive ratio is not enough at these sizes; either way coverage and abstention are reported"
+ },
+ "E3_self_masking": {
+  "question": "On mechanisms learned from real missingness, does a value-dependent (self-masking, not identified from the data) departure break reweighting that assumes CCMV, and do the Gamma walk and the known full-record ratio stay valid?",
+  "design": "the run_u1_natural.py transplant (mechanism on always-observed features, learned slopes, 1.0) with an added self-masking term: the log-odds of each incomplete pattern m against the complete pattern gain eta * sum_{j in m} tanh(z_j), z_j the hidden value standardised by training mean and sd; eta in {0.25, 0.5, 1.0}; alpha 0.10 and 0.05; evaluation loop of run_u1_natural_y.evaluate (per-arm acceptance and level divisor), seeds 11000 + 100 eta + 1000 alpha",
+  "datasets_primary": [
+   "support2",
+   "hmeq",
+   "bank_nat"
+  ],
+  "datasets_secondary": [
+   "adult",
+   "sick"
+  ],
+  "arms": {
+   "naive": "the MCAR procedure",
+   "xo": "rejection by the always-observed part c_m(x_A) of the mechanism, walk at alpha (assumes CCMV)",
+   "gamma": "the same rejection, walk at alpha / Gamma_m with Gamma_m = exp(2 eta |m|) (Prop. 2(v): the pattern-m law is within that density ratio of the kept law)",
+   "full": "rejection by the full-record ratio of the known mechanism, walk at alpha",
+   "est_q95": "the practitioner's estimated x_O ratio of run_u1_natural.py, clipped at its training 95th percentile"
+  },
+  "decision_rules": {
+   "S1": "gamma and full: largest per-pattern violation rate <= 0.0707 on every primary dataset, every eta, alpha 0.10",
+   "S2": "xo: some pattern above 0.10 on at least one primary dataset at some eta, alpha 0.10"
+  },
+  "paper_consequence": "S1 is a check of Prop. 2(v) and of the full-record ratio under an unidentified departure; S2 says whether CCMV-based reweighting is fragile to self-masking at these strengths; coverage of the gamma walk is reported as the price"
+ },
+ "E4_selective_risk": {
+  "question": "Can the selective risk S_m = Pr(wrong certificate | certified, pattern m) be controlled per pattern with the same walk, and at what cost against joint-risk control?",
+  "design": "the T1 resampling design and seeds; at each grid point the Clopper-Pearson (1 - delta) upper bound is computed on the wrong certificates among the certified calibration records (conditionally on their number the errors are binomial with mean S_m, so the bound is valid); the fixed sequence starts, for each pattern, at the most conservative grid point at which the certified fraction on the training records (the same records as the nuisances, pattern applied) times the calibration size is at least twice the minimum size of Remark 1 at alpha (58 at 0.10, 118 at 0.05), and moves to less conservative points; no such point means abstention",
+  "datasets_primary": [
+   "covertype",
+   "support2",
+   "hmeq",
+   "bank_nat"
+  ],
+  "datasets_secondary": "the nine canonical datasets",
+  "arms": "box, cond, cavg, each with the joint-risk walk (as T1) and the selective-risk walk",
+  "metrics": "certified fraction; per-pattern violation rate of the selective risk (true pool S_m at the selection above alpha) for both walks; abstention",
+  "decision_rules": {
+   "SR1": "selective-risk walk: largest per-pattern selective-risk violation rate <= 0.0707 in every primary cell, for each arm",
+   "SR2": "descriptive: the certified fraction of the selective-risk walk minus that of the joint-risk walk, and the joint-risk walk's selective-risk violation rate"
+  },
+  "paper_consequence": "if SR1 holds, the paper offers selective-risk control as a variant of the same procedure with its measured cost; if it fails, it reports why"
+ },
+ "E5_aipw": {
+  "question": "Under CCMV with mechanisms learned from real missingness, do regression and AIPW estimators of the pattern risk, which also use the incomplete calibration records, with a one-sided normal upper bound in the walk, keep every pattern within budget, and do they certify more than rejection?",
+  "design": "the run_u1_natural.py transplant and evaluation loop (slopes 1.0 and 2.0, alpha 0.10 and 0.05, seeds of that script); stored arms must reproduce u1_natural_*.json bit for bit; the new arms consume no random numbers. In each redraw the calibration half's records with pattern m (x_O only) and its complete records are used.",
+  "datasets_primary": [
+   "support2",
+   "hmeq",
+   "bank_nat"
+  ],
+  "datasets_secondary": [
+   "adult",
+   "sick"
+  ],
+  "nuisances": "outcome model: Gaussian law of the hidden contribution sum given the observed contributions, fitted on the naturally complete training records (as T1), giving mu_tau(x_O) = C_tau(x_O) Pr(sign(base + T_M) != certified label | x_O) for the paper's box; propensity odds: the practitioner's estimated ratio of run_u1_natural.py, unclipped; both fitted on the training split, which is independent of the calibration data",
+  "arms": {
+   "reg": "theta = mean over pattern-m records of mu_tau(x_O); upper bound theta + 1.645 sd/sqrt(n_m)",
+   "aipw": "theta = mean over pattern-m records of mu_tau + (1/n_m) sum over complete records of odds (loss - mu_tau); upper bound theta + 1.645 sd(phi)/sqrt(n), phi the estimated influence function; the walk stops at the first grid point whose upper bound exceeds alpha; no pattern-m record means abstention"
+  },
+  "decision_rules": {
+   "A1": "aipw: largest per-pattern violation rate <= 0.0707 on every primary dataset at slope 1.0, alpha 0.10",
+   "A2": "descriptive: aipw and reg coverage against the true-ratio rejection arm on hmeq"
+  },
+  "paper_consequence": "if A1 holds and aipw certifies more than rejection on hmeq, the paper says the abstention cost of rejection is specific to discarding records and offers AIPW as an asymptotic alternative; if A1 fails, it says the finite-sample procedure's cost buys validity the asymptotic one does not deliver at these sizes"
+ },
+ "not_run": "Holm or graphical recycling in the gatekeeper, the by-missing-count coarsening comparison, and the composed true-label bound were also requested; they are not part of this protocol",
+ "reporting": "every arm, cell and dataset, primary and secondary, whatever the outcome; each rule stated as held or failed; results enter the paper as pre-registered (this file) with the prior contact above",
+ "amendments": [
+  {
+   "date": "2026-11-29",
+   "after_results": true,
+   "change": "Reproduction criterion: the frozen text said 'bit for bit'. Re-running the T1 arms with a different thread count changes some certified fractions by 1e-16 (floating-point summation order) while every violation and abstention rate is identical. The criterion applied is: violation and abstention rates exactly equal, certified fractions within 1e-12. The per-cell flag 'reproduction' written by run_e14.py into research/r15/parts/*.json uses exact equality and is false in cells with such 1e-16 differences; eval_r15.py applies the amended criterion (all cells pass). E2 and E5 reproduce exactly."
+  },
+  {
+   "date": "2026-11-29",
+   "after_results": false,
+   "change": "Code checks after the freeze, before the full runs: run_e5_aipw.py on hmeq with 20 redraws, and run_e14.py on heart_disease (secondary) with 20 redraws. No design change followed."
+  },
+  {
+   "date": "2026-11-29",
+   "after_results": true,
+   "change": "Exploratory additions after the results, not part of the decision rules: (a) run_e5b_diag.py, AIPW with the true odds and the outcome model's bias, to separate the causes of E5's A1 failure; (b) run_e6_marginal.py, marginal against per-pattern calibration for the conditional rules (the paper's marginal-calibration headline was measured for the box only)."
+  },
+  {
+   "date": "2026-11-30",
+   "after_results": true,
+   "change": "Soundness fix for the conditional box (E1): its contribution bounds were computed on a 4,097-point grid, which is not a sound enclosure. They are now computed on each shape function's exact ReLU breakpoints (src.verifier_exact.exact_region_endpoints), between which the function is affine, so the bounds are exact up to rounding (run_e14.py --exact-bp; outputs in research/r15/parts_exact/). Every other arm is bit-identical; the conditional box's certified fraction changes by at most 0.02 points per dataset and no decision changes (C1 +3.86, C2 -4.87, V 4.6%). eval_r15.py and make_r15_tables.py read parts_exact/ when present."
+  }
+ ]
+}

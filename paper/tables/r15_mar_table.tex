@@ -1,0 +1,24 @@
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+design & dataset & MCAR & CCMV rej. & $\Gamma$ walk & full ratio & est.\ $x_O$ & new arm \\
+\midrule
+outcome-dep., est.\ with $Y$ & \texttt{support2} & 0.0 / 100 & 0.0 / 60 & 0.0 / 60 & 0.0 / 60 & 0.0 / 73 & 0.0 / 73 \\
+outcome-dep., est.\ with $Y$ & \texttt{hmeq} & 100.0 / 84 & 20.5 / 49 & 0.0 / 1 & 0.3 / 23 & 38.2 / 71 & 6.6 / 47 \\
+outcome-dep., est.\ with $Y$ & \texttt{bank\_nat} & 0.0 / 100 & 0.0 / 95 & 0.0 / 14 & 0.0 / 95 & 0.0 / 100 & 0.0 / 100 \\
+outcome-dep., est.\ with $Y$ & \texttt{adult} & 0.0 / 100 & 0.0 / 100 & 0.0 / 97 & 0.0 / 100 & 0.0 / 100 & 0.0 / 100 \\
+outcome-dep., est.\ with $Y$ & \texttt{sick} & 0.0 / 40 & 0.0 / 14 & 0.0 / 13 & 0.0 / 15 & 0.0 / 42 & 0.0 / 55 \\
+\addlinespace[2pt]
+self-masking, $\eta = 1$ & \texttt{support2} & 0.0 / 100 & 0.0 / 54 & 0.0 / 0 & 0.0 / 17 & 0.0 / 65 & -- \\
+self-masking, $\eta = 1$ & \texttt{hmeq} & 100.0 / 80 & 25.6 / 54 & 0.0 / 0 & 0.1 / 26 & 76.6 / 70 & -- \\
+self-masking, $\eta = 1$ & \texttt{bank\_nat} & 0.0 / 100 & 0.0 / 98 & 0.0 / 18 & 0.0 / 26 & 0.0 / 100 & -- \\
+self-masking, $\eta = 1$ & \texttt{adult} & 0.0 / 100 & 0.0 / 100 & 0.0 / 25 & 0.0 / 98 & 0.0 / 100 & -- \\
+self-masking, $\eta = 1$ & \texttt{sick} & 0.0 / 36 & 0.0 / 13 & 0.0 / 0 & 0.0 / 12 & 0.0 / 38 & -- \\
+\addlinespace[2pt]
+CCMV, AIPW & \texttt{support2} & 0.0 / 100 & 0.0 / 60 & -- & -- & 0.0 / 72 & 0.0 / 98 \\
+CCMV, AIPW & \texttt{hmeq} & 100.0 / 81 & 3.2 / 50 & -- & -- & 3.9 / 66 & 33.1 / 74 \\
+CCMV, AIPW & \texttt{bank\_nat} & 0.0 / 100 & 0.0 / 97 & -- & -- & 0.0 / 100 & 0.0 / 100 \\
+CCMV, AIPW & \texttt{adult} & 0.0 / 100 & 0.0 / 100 & -- & -- & 0.0 / 100 & 0.0 / 100 \\
+CCMV, AIPW & \texttt{sick} & 8.1 / 43 & 1.7 / 14 & -- & -- & 2.2 / 44 & 4.0 / 56 \\
+\bottomrule
+\end{tabular}

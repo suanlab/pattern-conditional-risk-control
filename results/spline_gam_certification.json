@@ -1,0 +1,104 @@
+{
+  "_missing_rate": 0.1,
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "_n_splines": 10,
+  "_model": "pygam LogisticGAM, s() cubic spline per feature",
+  "datasets": {
+    "adult": {
+      "n_features": 14,
+      "n_test": 9769,
+      "accuracy": 0.8562800696079435,
+      "cert_mean": 0.8973487562698331,
+      "cert_std": 0.0029741459387589288,
+      "basis_reconstruction_err": 1.7763568394002505e-15,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 890.4448001384735
+    },
+    "breast_cancer": {
+      "n_features": 30,
+      "n_test": 114,
+      "accuracy": 0.9912280701754386,
+      "cert_mean": 0.5491228070175438,
+      "cert_std": 0.032158425929514664,
+      "basis_reconstruction_err": 1.4210854715202004e-14,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 3174.5298788547516
+    },
+    "credit": {
+      "n_features": 20,
+      "n_test": 200,
+      "accuracy": 0.695,
+      "cert_mean": 0.7190000000000001,
+      "cert_std": 0.020346989949375786,
+      "basis_reconstruction_err": 8.881784197001252e-16,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 322.68027663230896
+    },
+    "cylinder_bands": {
+      "n_features": 37,
+      "n_test": 108,
+      "accuracy": 0.8425925925925926,
+      "cert_mean": 0.6796296296296296,
+      "cert_std": 0.025255892031455292,
+      "basis_reconstruction_err": 7.105427357601002e-15,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 1405.115504026413
+    },
+    "diabetes": {
+      "n_features": 8,
+      "n_test": 154,
+      "accuracy": 0.7207792207792207,
+      "cert_mean": 0.8142857142857143,
+      "cert_std": 0.029213563322602568,
+      "basis_reconstruction_err": 1.3322676295501878e-15,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 61.97349286079407
+    },
+    "heart_disease": {
+      "n_features": 13,
+      "n_test": 61,
+      "accuracy": 0.8524590163934426,
+      "cert_mean": 0.8327868852459016,
+      "cert_std": 0.033436193531755955,
+      "basis_reconstruction_err": 1.3322676295501878e-15,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 168.1932816505432
+    },
+    "ilpd": {
+      "n_features": 10,
+      "n_test": 117,
+      "accuracy": 0.7350427350427351,
+      "cert_mean": 0.7025641025641026,
+      "cert_std": 0.03986975654595079,
+      "basis_reconstruction_err": 3.552713678800501e-15,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 171.6091010570526
+    },
+    "phoneme": {
+      "n_features": 5,
+      "n_test": 1081,
+      "accuracy": 0.8085106382978723,
+      "cert_mean": 0.6362627197039779,
+      "cert_std": 0.008566761815200916,
+      "basis_reconstruction_err": 3.552713678800501e-15,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 130.30566215515137
+    },
+    "spambase": {
+      "n_features": 57,
+      "n_test": 921,
+      "accuracy": 0.9272529858849077,
+      "cert_mean": 0.8790445168295331,
+      "cert_std": 0.007787370717498823,
+      "basis_reconstruction_err": 8.526512829121202e-14,
+      "grid_containment_violation": 0.0,
+      "runtime_sec": 2597.637493610382
+    }
+  }
+}

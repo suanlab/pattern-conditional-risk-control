@@ -1,0 +1,10 @@
+{
+ "covertype": {
+  "frac_decision_1": 0.5049,
+  "non_degenerate": true
+ },
+ "diabetes130": {
+  "frac_decision_1": 0.003144345091873833,
+  "non_degenerate": false
+ }
+}

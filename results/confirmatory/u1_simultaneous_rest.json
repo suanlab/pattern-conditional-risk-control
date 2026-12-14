@@ -1,0 +1,755 @@
+{
+ "_note": "exploratory; held-out pool as population; see script docstring",
+ "delta": 0.05,
+ "datasets": {
+  "spambase": {
+   "k17_a0.10": {
+    "n_pool": 921,
+    "n_cal": 460,
+    "P": 20,
+    "C(d,k)": 139646485582065,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.9907757871878393,
+     "any_viol": 0.059
+    },
+    "bonf": {
+     "cert": 0.985921661237785,
+     "any_viol": 0.002
+    },
+    "bonfall": {
+     "cert": 0.8805274158523343,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.985921661237785,
+     "any_viol": 0.002
+    },
+    "gateall": {
+     "cert": 0.9850318132464712,
+     "any_viol": 0.001,
+     "union_viol": 0.02
+    }
+   },
+   "k17_a0.05": {
+    "n_pool": 921,
+    "n_cal": 460,
+    "P": 20,
+    "C(d,k)": 139646485582065,
+    "draws": 1000,
+    "frac_gate": 0.25,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.9613539630836048,
+     "any_viol": 0.168
+    },
+    "bonf": {
+     "cert": 0.9377994028230184,
+     "any_viol": 0.006
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.9378004885993485,
+     "any_viol": 0.006
+    },
+    "gateall": {
+     "cert": 0.9377994028230184,
+     "any_viol": 0.006,
+     "union_viol": 0.003
+    }
+   },
+   "k28_a0.10": {
+    "n_pool": 921,
+    "n_cal": 460,
+    "P": 20,
+    "C(d,k)": 15033633249770520,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.9614179695982628,
+     "any_viol": 0.15
+    },
+    "bonf": {
+     "cert": 0.9424245385450597,
+     "any_viol": 0.008
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.9424245385450597,
+     "any_viol": 0.008
+    },
+    "gateall": {
+     "cert": 0.9391197611292074,
+     "any_viol": 0.003,
+     "union_viol": 0.021
+    }
+   },
+   "k28_a0.05": {
+    "n_pool": 921,
+    "n_cal": 460,
+    "P": 20,
+    "C(d,k)": 15033633249770520,
+    "draws": 1000,
+    "frac_gate": 0.25,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.8813173181324646,
+     "any_viol": 0.311
+    },
+    "bonf": {
+     "cert": 0.840457437567861,
+     "any_viol": 0.014
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.840457437567861,
+     "any_viol": 0.014
+    },
+    "gateall": {
+     "cert": 0.840457437567861,
+     "any_viol": 0.014,
+     "union_viol": 0.006
+    }
+   }
+  },
+  "heart_disease": {
+   "k3_a0.10": {
+    "n_pool": 61,
+    "n_cal": 30,
+    "P": 20,
+    "C(d,k)": 286,
+    "draws": 1000,
+    "frac_gate": 1.0,
+    "frac_gateall": 1.0,
+    "pc": {
+     "cert": 0.7110622950819673,
+     "any_viol": 0.049
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.48692459016393447,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.48073032786885256,
+     "any_viol": 0.0,
+     "any_viol_all_patterns": 0.0,
+     "union_viol": 0.002
+    }
+   },
+   "k6_a0.10": {
+    "n_pool": 61,
+    "n_cal": 30,
+    "P": 20,
+    "C(d,k)": 1716,
+    "draws": 1000,
+    "frac_gate": 1.0,
+    "frac_gateall": 1.0,
+    "pc": {
+     "cert": 0.49755081967213116,
+     "any_viol": 0.214
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.1937327868852459,
+     "any_viol": 0.002
+    },
+    "gateall": {
+     "cert": 0.08416967213114757,
+     "any_viol": 0.0,
+     "any_viol_all_patterns": 0.0,
+     "union_viol": 0.003
+    }
+   }
+  },
+  "credit": {
+   "k6_a0.10": {
+    "n_pool": 200,
+    "n_cal": 100,
+    "P": 20,
+    "C(d,k)": 38760,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.6562012500000001,
+     "any_viol": 0.069
+    },
+    "bonf": {
+     "cert": 0.5613475000000001,
+     "any_viol": 0.008
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.5613475000000001,
+     "any_viol": 0.008
+    },
+    "gateall": {
+     "cert": 0.49598450000000005,
+     "any_viol": 0.003,
+     "union_viol": 0.007
+    }
+   },
+   "k6_a0.05": {
+    "n_pool": 200,
+    "n_cal": 100,
+    "P": 20,
+    "C(d,k)": 38760,
+    "draws": 1000,
+    "frac_gate": 0.75,
+    "frac_gateall": 0.75,
+    "pc": {
+     "cert": 0.49604875000000004,
+     "any_viol": 0.133
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.28819975,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.14727000000000004,
+     "any_viol": 0.0,
+     "union_viol": 0.011
+    }
+   },
+   "k10_a0.10": {
+    "n_pool": 200,
+    "n_cal": 100,
+    "P": 20,
+    "C(d,k)": 184756,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.46920825,
+     "any_viol": 0.081
+    },
+    "bonf": {
+     "cert": 0.38417625,
+     "any_viol": 0.01
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.38417625,
+     "any_viol": 0.01
+    },
+    "gateall": {
+     "cert": 0.33200975,
+     "any_viol": 0.003,
+     "union_viol": 0.0
+    }
+   },
+   "k10_a0.05": {
+    "n_pool": 200,
+    "n_cal": 100,
+    "P": 20,
+    "C(d,k)": 184756,
+    "draws": 1000,
+    "frac_gate": 0.75,
+    "frac_gateall": 0.75,
+    "pc": {
+     "cert": 0.3287665,
+     "any_viol": 0.165
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.14830175000000004,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.00785475,
+     "any_viol": 0.0,
+     "union_viol": 0.006
+    }
+   }
+  },
+  "breast_cancer": {
+   "k9_a0.10": {
+    "n_pool": 114,
+    "n_cal": 57,
+    "P": 20,
+    "C(d,k)": 14307150,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.9440039473684211,
+     "any_viol": 0.014
+    },
+    "bonf": {
+     "cert": 0.9220385964912282,
+     "any_viol": 0.002
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.9220385964912282,
+     "any_viol": 0.002
+    },
+    "gateall": {
+     "cert": 0.8542293859649124,
+     "any_viol": 0.0,
+     "union_viol": 0.006
+    }
+   },
+   "k15_a0.10": {
+    "n_pool": 114,
+    "n_cal": 57,
+    "P": 20,
+    "C(d,k)": 155117520,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.8285162280701754,
+     "any_viol": 0.035
+    },
+    "bonf": {
+     "cert": 0.8044609649122807,
+     "any_viol": 0.004
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.8044609649122807,
+     "any_viol": 0.004
+    },
+    "gateall": {
+     "cert": 0.6459175438596492,
+     "any_viol": 0.0,
+     "union_viol": 0.011
+    }
+   }
+  },
+  "diabetes": {
+   "k2_a0.10": {
+    "n_pool": 154,
+    "n_cal": 77,
+    "P": 20,
+    "C(d,k)": 28,
+    "draws": 1000,
+    "frac_gate": 0.5,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.7360516233766233,
+     "any_viol": 0.162
+    },
+    "bonf": {
+     "cert": 0.5603311688311688,
+     "any_viol": 0.002
+    },
+    "bonfall": {
+     "cert": 0.5603311688311688,
+     "any_viol": 0.002
+    },
+    "gate": {
+     "cert": 0.5715691558441558,
+     "any_viol": 0.002
+    },
+    "gateall": {
+     "cert": 0.5715516233766235,
+     "any_viol": 0.002,
+     "any_viol_all_patterns": 0.002,
+     "union_viol": 0.011
+    }
+   },
+   "k2_a0.05": {
+    "n_pool": 154,
+    "n_cal": 77,
+    "P": 20,
+    "C(d,k)": 28,
+    "draws": 1000,
+    "frac_gate": 0.5,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.5614347402597403,
+     "any_viol": 0.149
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.38296461038961044,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.3739623376623376,
+     "any_viol": 0.0,
+     "any_viol_all_patterns": 0.0,
+     "union_viol": 0.02
+    }
+   },
+   "k4_a0.10": {
+    "n_pool": 154,
+    "n_cal": 77,
+    "P": 20,
+    "C(d,k)": 70,
+    "draws": 1000,
+    "frac_gate": 0.5,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.5547974025974025,
+     "any_viol": 0.254
+    },
+    "bonf": {
+     "cert": 0.35923993506493507,
+     "any_viol": 0.004
+    },
+    "bonfall": {
+     "cert": 0.35923993506493507,
+     "any_viol": 0.004
+    },
+    "gate": {
+     "cert": 0.3640396103896104,
+     "any_viol": 0.004
+    },
+    "gateall": {
+     "cert": 0.35980487012987017,
+     "any_viol": 0.004,
+     "any_viol_all_patterns": 0.004,
+     "union_viol": 0.001
+    }
+   },
+   "k4_a0.05": {
+    "n_pool": 154,
+    "n_cal": 77,
+    "P": 20,
+    "C(d,k)": 70,
+    "draws": 1000,
+    "frac_gate": 0.5,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.35654448051948057,
+     "any_viol": 0.182
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.19922110389610384,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.14180097402597402,
+     "any_viol": 0.0,
+     "any_viol_all_patterns": 0.0,
+     "union_viol": 0.015
+    }
+   }
+  },
+  "phoneme": {
+   "k1_a0.10": {
+    "n_pool": 1081,
+    "n_cal": 540,
+    "P": 5,
+    "C(d,k)": 5,
+    "draws": 1000,
+    "frac_gate": 0.25,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.9119555966697503,
+     "any_viol": 0.082
+    },
+    "bonf": {
+     "cert": 0.8974503237742831,
+     "any_viol": 0.011
+    },
+    "bonfall": {
+     "cert": 0.8974503237742831,
+     "any_viol": 0.011
+    },
+    "gate": {
+     "cert": 0.8977465309898244,
+     "any_viol": 0.011
+    },
+    "gateall": {
+     "cert": 0.8977465309898244,
+     "any_viol": 0.011,
+     "any_viol_all_patterns": 0.011,
+     "union_viol": 0.007
+    }
+   },
+   "k1_a0.05": {
+    "n_pool": 1081,
+    "n_cal": 540,
+    "P": 5,
+    "C(d,k)": 5,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.8234068455134134,
+     "any_viol": 0.076
+    },
+    "bonf": {
+     "cert": 0.8064653098982424,
+     "any_viol": 0.015
+    },
+    "bonfall": {
+     "cert": 0.8064653098982424,
+     "any_viol": 0.015
+    },
+    "gate": {
+     "cert": 0.8064653098982424,
+     "any_viol": 0.015
+    },
+    "gateall": {
+     "cert": 0.803790749306198,
+     "any_viol": 0.016,
+     "any_viol_all_patterns": 0.016,
+     "union_viol": 0.007
+    }
+   },
+   "k2_a0.10": {
+    "n_pool": 1081,
+    "n_cal": 540,
+    "P": 10,
+    "C(d,k)": 10,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.25,
+    "pc": {
+     "cert": 0.7835382978723404,
+     "any_viol": 0.181
+    },
+    "bonf": {
+     "cert": 0.7540389454209067,
+     "any_viol": 0.018
+    },
+    "bonfall": {
+     "cert": 0.7540389454209067,
+     "any_viol": 0.018
+    },
+    "gate": {
+     "cert": 0.7540389454209067,
+     "any_viol": 0.018
+    },
+    "gateall": {
+     "cert": 0.7483968547641072,
+     "any_viol": 0.01,
+     "any_viol_all_patterns": 0.01,
+     "union_viol": 0.005
+    }
+   },
+   "k2_a0.05": {
+    "n_pool": 1081,
+    "n_cal": 540,
+    "P": 10,
+    "C(d,k)": 10,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.6405495837187789,
+     "any_viol": 0.143
+    },
+    "bonf": {
+     "cert": 0.610067807585569,
+     "any_viol": 0.012
+    },
+    "bonfall": {
+     "cert": 0.610067807585569,
+     "any_viol": 0.012
+    },
+    "gate": {
+     "cert": 0.610067807585569,
+     "any_viol": 0.012
+    },
+    "gateall": {
+     "cert": 0.6016655874190565,
+     "any_viol": 0.008,
+     "any_viol_all_patterns": 0.008,
+     "union_viol": 0.01
+    }
+   }
+  },
+  "ilpd": {
+   "k3_a0.10": {
+    "n_pool": 117,
+    "n_cal": 58,
+    "P": 20,
+    "C(d,k)": 120,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.5991910256410256,
+     "any_viol": 0.14
+    },
+    "bonf": {
+     "cert": 0.5170991452991454,
+     "any_viol": 0.026
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.5170991452991454,
+     "any_viol": 0.026
+    },
+    "gateall": {
+     "cert": 0.38783333333333336,
+     "any_viol": 0.0,
+     "any_viol_all_patterns": 0.0,
+     "union_viol": 0.007
+    }
+   },
+   "k5_a0.10": {
+    "n_pool": 117,
+    "n_cal": 58,
+    "P": 20,
+    "C(d,k)": 252,
+    "draws": 1000,
+    "frac_gate": 0.0,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.432865811965812,
+     "any_viol": 0.136
+    },
+    "bonf": {
+     "cert": 0.3670440170940171,
+     "any_viol": 0.02
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.3670440170940171,
+     "any_viol": 0.02
+    },
+    "gateall": {
+     "cert": 0.14193205128205127,
+     "any_viol": 0.0,
+     "any_viol_all_patterns": 0.0,
+     "union_viol": 0.013
+    }
+   }
+  },
+  "cylinder_bands": {
+   "k11_a0.10": {
+    "n_pool": 108,
+    "n_cal": 54,
+    "P": 20,
+    "C(d,k)": 854992152,
+    "draws": 1000,
+    "frac_gate": 0.5,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.6994106481481482,
+     "any_viol": 0.185
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.4099541666666667,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.11807731481481483,
+     "any_viol": 0.0,
+     "union_viol": 0.012
+    }
+   },
+   "k18_a0.10": {
+    "n_pool": 108,
+    "n_cal": 54,
+    "P": 20,
+    "C(d,k)": 17672631900,
+    "draws": 1000,
+    "frac_gate": 0.5,
+    "frac_gateall": 0.5,
+    "pc": {
+     "cert": 0.4868476851851851,
+     "any_viol": 0.199
+    },
+    "bonf": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "bonfall": {
+     "cert": 0.0,
+     "any_viol": 0.0
+    },
+    "gate": {
+     "cert": 0.1426935185185185,
+     "any_viol": 0.0
+    },
+    "gateall": {
+     "cert": 0.006027777777777778,
+     "any_viol": 0.0,
+     "union_viol": 0.024
+    }
+   }
+  }
+ },
+ "lemma_check": {}
+}

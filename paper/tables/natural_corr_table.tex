@@ -1,0 +1,22 @@
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll r rr rr rr}
+\toprule
+ & & & \multicolumn{2}{c}{correctness, pattern records} & \multicolumn{2}{c}{correctness, complete} & \multicolumn{2}{c}{agreement, complete} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+dataset & pattern & $n_m$ & viol. & cert. & viol. & cert. & viol. & cert. \\
+\midrule
+\texttt{adult} & native-country & 170 & 0.3 & 0.3 & 0.0 & 0.0 & 100.0 & 100.0 \\
+\texttt{adult} & workclass,occupation & 569 & 0.0 & 98.2 & 0.0 & 92.3 & 0.0 & 100.0 \\
+\texttt{sick} & T3 & 102 & 0.0 & 100.0 & 0.0 & 23.8 & 0.0 & 15.4 \\
+\texttt{support2} & pafi,alb,bili,ph & 97 & 4.4 & 46.9 & 0.0 & 46.7 & 100.0 & 100.0 \\
+\texttt{support2} & pafi,alb,ph & 64 & 0.0 & 9.5 & 0.0 & 0.0 & 0.0 & 100.0 \\
+\texttt{support2} & pafi,ph & 255 & 0.0 & 0.0 & 0.0 & 0.0 & 100.0 & 100.0 \\
+\texttt{support2} & alb & 194 & 0.0 & 0.0 & 0.0 & 0.0 & 100.0 & 100.0 \\
+\texttt{support2} & alb,bili & 289 & 4.3 & 7.1 & 0.0 & 2.1 & 100.0 & 100.0 \\
+\texttt{support2} & bili & 102 & 0.2 & 2.1 & 0.0 & 0.0 & 100.0 & 100.0 \\
+\texttt{hmeq} & debtinc & 173 & 1.8 & 14.7 & 100.0 & 64.5 & 100.0 & 63.7 \\
+\texttt{bank\_nat} & contact & 2476 & 0.0 & 99.0 & 0.0 & 0.0 & 0.0 & 100.0 \\
+\texttt{bank\_nat} & education & 212 & 0.0 & 0.0 & 0.0 & 0.0 & 100.0 & 100.0 \\
+\texttt{bank\_nat} & education,contact & 139 & 0.0 & 17.6 & 0.0 & 0.0 & 0.0 & 100.0 \\
+\bottomrule
+\end{tabular}

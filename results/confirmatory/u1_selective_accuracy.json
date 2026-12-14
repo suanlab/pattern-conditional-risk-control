@@ -1,0 +1,707 @@
+{
+ "_note": "Accuracy against true labels on certified and abstained instances.",
+ "delta": 0.05,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "datasets": {
+  "adult": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "pc": {
+     "cov": 1.0,
+     "acc_full_all": 0.8621494370522006,
+     "acc_cert": 0.8531013306038894,
+     "agree_cert": 0.9776049129989766,
+     "acc_imputed_abst": null,
+     "acc_imputed_all": 0.8531013306038894,
+     "acc_conf_matched": 0.8531013306038894,
+     "acc_full_cert": 0.8621494370522006,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 1.0,
+     "acc_full_all": 0.8621494370522006,
+     "acc_cert": 0.8531013306038894,
+     "agree_cert": 0.9776049129989766,
+     "acc_imputed_abst": null,
+     "acc_imputed_all": 0.8531013306038894,
+     "acc_conf_matched": 0.8531013306038894,
+     "acc_full_cert": 0.8621494370522006,
+     "seeds": 5
+    }
+   },
+   "k4_a0.10": {
+    "rate": 0.3,
+    "k": 4,
+    "pc": {
+     "cov": 0.9668781985670419,
+     "acc_full_all": 0.8621494370522006,
+     "acc_cert": 0.8426515885986534,
+     "agree_cert": 0.9393618830983271,
+     "acc_imputed_abst": 0.3982991026681304,
+     "acc_imputed_all": 0.8279222108495393,
+     "acc_conf_matched": 0.8371872563981322,
+     "acc_full_cert": 0.8660255693135692,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 1.0,
+     "acc_full_all": 0.8621494370522006,
+     "acc_cert": 0.8279222108495393,
+     "agree_cert": 0.9202456499488229,
+     "acc_imputed_abst": null,
+     "acc_imputed_all": 0.8279222108495393,
+     "acc_conf_matched": 0.8279222108495393,
+     "acc_full_cert": 0.8621494370522006,
+     "seeds": 5
+    }
+   },
+   "k7_a0.10": {
+    "rate": 0.5,
+    "k": 7,
+    "pc": {
+     "cov": 0.8975230296827021,
+     "acc_full_all": 0.8621494370522006,
+     "acc_cert": 0.8378944117403417,
+     "agree_cert": 0.9269781562961255,
+     "acc_imputed_abst": 0.453753272898072,
+     "acc_imputed_all": 0.7985261003070624,
+     "acc_conf_matched": 0.8318236153209304,
+     "acc_full_cert": 0.8756988507933468,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.9141453428863869,
+     "acc_full_all": 0.8621494370522006,
+     "acc_cert": 0.8254836950371013,
+     "agree_cert": 0.9129563592798398,
+     "acc_imputed_abst": 0.5120633469075749,
+     "acc_imputed_all": 0.7985261003070624,
+     "acc_conf_matched": 0.8264279647764079,
+     "acc_full_cert": 0.871994182267499,
+     "seeds": 5
+    }
+   }
+  },
+  "spambase": {
+   "k5_a0.10": {
+    "rate": 0.1,
+    "k": 5,
+    "pc": {
+     "cov": 0.9995661605206074,
+     "acc_full_all": 0.9436008676789589,
+     "acc_cert": 0.9349004998585306,
+     "agree_cert": 0.9852428557955296,
+     "acc_imputed_abst": 0.0,
+     "acc_imputed_all": 0.9344902386117135,
+     "acc_conf_matched": 0.9349004998585306,
+     "acc_full_cert": 0.9435801188342923,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 1.0,
+     "acc_full_all": 0.9436008676789589,
+     "acc_cert": 0.9344902386117135,
+     "agree_cert": 0.9848156182212581,
+     "acc_imputed_abst": null,
+     "acc_imputed_all": 0.9344902386117135,
+     "acc_conf_matched": 0.9344902386117135,
+     "acc_full_cert": 0.9436008676789589,
+     "seeds": 5
+    }
+   },
+   "k17_a0.10": {
+    "rate": 0.3,
+    "k": 17,
+    "pc": {
+     "cov": 0.9960954446854664,
+     "acc_full_all": 0.9436008676789589,
+     "acc_cert": 0.9190301082539625,
+     "agree_cert": 0.9560315315346004,
+     "acc_imputed_abst": 0.3,
+     "acc_imputed_all": 0.9167028199566161,
+     "acc_conf_matched": 0.9185915117627343,
+     "acc_full_cert": 0.9438356454492638,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.9991323210412147,
+     "acc_full_all": 0.9436008676789589,
+     "acc_cert": 0.9175137878723435,
+     "agree_cert": 0.953978988558547,
+     "acc_imputed_abst": 0.0,
+     "acc_imputed_all": 0.9167028199566161,
+     "acc_conf_matched": 0.9175137878723435,
+     "acc_full_cert": 0.9435592795807164,
+     "seeds": 5
+    }
+   },
+   "k28_a0.10": {
+    "rate": 0.5,
+    "k": 28,
+    "pc": {
+     "cov": 0.9544468546637743,
+     "acc_full_all": 0.9436008676789589,
+     "acc_cert": 0.9032399718637343,
+     "agree_cert": 0.9332069384730877,
+     "acc_imputed_abst": 0.4880423157405255,
+     "acc_imputed_all": 0.8841648590021691,
+     "acc_conf_matched": 0.898678934209784,
+     "acc_full_cert": 0.9463858661129189,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.961822125813449,
+     "acc_full_all": 0.9436008676789589,
+     "acc_cert": 0.9010836052848589,
+     "agree_cert": 0.9271393113690424,
+     "acc_imputed_abst": 0.4187646198830409,
+     "acc_imputed_all": 0.8841648590021691,
+     "acc_conf_matched": 0.8970199641517244,
+     "acc_full_cert": 0.948721357370793,
+     "seeds": 5
+    }
+   }
+  },
+  "heart_disease": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "pc": {
+     "cov": 0.903225806451613,
+     "acc_full_all": 0.8193548387096774,
+     "acc_cert": 0.837073798364121,
+     "agree_cert": 0.9727377998345741,
+     "acc_imputed_abst": 0.5375,
+     "acc_imputed_all": 0.8193548387096774,
+     "acc_conf_matched": 0.8304071316974543,
+     "acc_full_cert": 0.8489513831449316,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.8838709677419356,
+     "acc_full_all": 0.8193548387096774,
+     "acc_cert": 0.8557274410177635,
+     "agree_cert": 0.9870967741935484,
+     "acc_imputed_abst": 0.5125,
+     "acc_imputed_all": 0.8193548387096774,
+     "acc_conf_matched": 0.8557274410177635,
+     "acc_full_cert": 0.8557274410177635,
+     "seeds": 5
+    }
+   },
+   "k3_a0.10": {
+    "rate": 0.3,
+    "k": 3,
+    "pc": {
+     "cov": 0.7161290322580645,
+     "acc_full_all": 0.8193548387096774,
+     "acc_cert": 0.8557792207792208,
+     "agree_cert": 0.9642424242424245,
+     "acc_imputed_abst": 0.665945165945166,
+     "acc_imputed_all": 0.8064516129032258,
+     "acc_conf_matched": 0.8646320346320346,
+     "acc_full_cert": 0.8733549783549783,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.6774193548387096,
+     "acc_full_all": 0.8193548387096774,
+     "acc_cert": 0.8662598839069426,
+     "agree_cert": 0.9664335664335664,
+     "acc_imputed_abst": 0.6354334554334554,
+     "acc_imputed_all": 0.8064516129032258,
+     "acc_conf_matched": 0.8598427716074776,
+     "acc_full_cert": 0.8480780657251245,
+     "seeds": 5
+    }
+   },
+   "k6_a0.10": {
+    "rate": 0.5,
+    "k": 6,
+    "pc": {
+     "cov": 0.4387096774193548,
+     "acc_full_all": 0.8193548387096774,
+     "acc_cert": 0.8082887700534759,
+     "agree_cert": 0.9429971988795518,
+     "acc_imputed_abst": 0.6492348518354711,
+     "acc_imputed_all": 0.7161290322580645,
+     "acc_conf_matched": 0.8131907308377897,
+     "acc_full_cert": 0.8652915711739242,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.49677419354838703,
+     "acc_full_all": 0.8193548387096774,
+     "acc_cert": 0.7741736694677871,
+     "agree_cert": 0.9302614379084968,
+     "acc_imputed_abst": 0.6736180486180486,
+     "acc_imputed_all": 0.7161290322580645,
+     "acc_conf_matched": 0.753716153127918,
+     "acc_full_cert": 0.8439122315592904,
+     "seeds": 5
+    }
+   }
+  },
+  "credit": {
+   "k2_a0.10": {
+    "rate": 0.1,
+    "k": 2,
+    "pc": {
+     "cov": 0.8640000000000001,
+     "acc_full_all": 0.744,
+     "acc_cert": 0.7323238550889049,
+     "agree_cert": 0.9698438925744162,
+     "acc_imputed_abst": 0.4095238095238095,
+     "acc_imputed_all": 0.686,
+     "acc_conf_matched": 0.7155910133418827,
+     "acc_full_cert": 0.7529507509433032,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.9399999999999998,
+     "acc_full_all": 0.744,
+     "acc_cert": 0.7010652157703829,
+     "agree_cert": 0.9384069044768133,
+     "acc_imputed_abst": 0.32916666666666666,
+     "acc_imputed_all": 0.686,
+     "acc_conf_matched": 0.6974692912626044,
+     "acc_full_cert": 0.7497694224046807,
+     "seeds": 5
+    }
+   },
+   "k6_a0.10": {
+    "rate": 0.3,
+    "k": 6,
+    "pc": {
+     "cov": 0.622,
+     "acc_full_all": 0.744,
+     "acc_cert": 0.7433618923449432,
+     "agree_cert": 0.9574360608169707,
+     "acc_imputed_abst": 0.47906152931961204,
+     "acc_imputed_all": 0.6460000000000001,
+     "acc_conf_matched": 0.7285298317501707,
+     "acc_full_cert": 0.7584444161250584,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.632,
+     "acc_full_all": 0.744,
+     "acc_cert": 0.7398439177603642,
+     "agree_cert": 0.9553625750241299,
+     "acc_imputed_abst": 0.48497465382914307,
+     "acc_imputed_all": 0.6460000000000001,
+     "acc_conf_matched": 0.7307126506491922,
+     "acc_full_cert": 0.7780297298330086,
+     "seeds": 5
+    }
+   },
+   "k10_a0.10": {
+    "rate": 0.5,
+    "k": 10,
+    "pc": {
+     "cov": 0.454,
+     "acc_full_all": 0.744,
+     "acc_cert": 0.7571616019045092,
+     "agree_cert": 0.9514664133523052,
+     "acc_imputed_abst": 0.4899449679062646,
+     "acc_imputed_all": 0.6119999999999999,
+     "acc_conf_matched": 0.7149817868346685,
+     "acc_full_cert": 0.7780474739479677,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.45,
+     "acc_full_all": 0.744,
+     "acc_cert": 0.7585448478106989,
+     "agree_cert": 0.935288880486443,
+     "acc_imputed_abst": 0.4979008511617208,
+     "acc_imputed_all": 0.6119999999999999,
+     "acc_conf_matched": 0.7352062238675384,
+     "acc_full_cert": 0.7874687289786193,
+     "seeds": 5
+    }
+   }
+  },
+  "breast_cancer": {
+   "k3_a0.10": {
+    "rate": 0.1,
+    "k": 3,
+    "pc": {
+     "cov": 0.9929824561403509,
+     "acc_full_all": 0.9403508771929824,
+     "acc_cert": 0.9401002506265664,
+     "agree_cert": 0.9859022556390977,
+     "acc_imputed_abst": 0.5,
+     "acc_imputed_all": 0.9368421052631579,
+     "acc_conf_matched": 0.9401002506265664,
+     "acc_full_cert": 0.9471804511278196,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 1.0,
+     "acc_full_all": 0.9403508771929824,
+     "acc_cert": 0.9368421052631579,
+     "agree_cert": 0.9824561403508772,
+     "acc_imputed_abst": null,
+     "acc_imputed_all": 0.9368421052631579,
+     "acc_conf_matched": 0.9368421052631579,
+     "acc_full_cert": 0.9403508771929824,
+     "seeds": 5
+    }
+   },
+   "k9_a0.10": {
+    "rate": 0.3,
+    "k": 9,
+    "pc": {
+     "cov": 0.9543859649122807,
+     "acc_full_all": 0.9403508771929824,
+     "acc_cert": 0.9560122337480828,
+     "agree_cert": 0.9780397869077115,
+     "acc_imputed_abst": 0.5666666666666667,
+     "acc_imputed_all": 0.9403508771929824,
+     "acc_conf_matched": 0.9597159374517865,
+     "acc_full_cert": 0.9634221822901068,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.9719298245614034,
+     "acc_full_all": 0.9403508771929824,
+     "acc_cert": 0.9569991898939267,
+     "agree_cert": 0.9747982329561277,
+     "acc_imputed_abst": 0.4583333333333333,
+     "acc_imputed_all": 0.9403508771929824,
+     "acc_conf_matched": 0.9569991898939267,
+     "acc_full_cert": 0.9532305511252879,
+     "seeds": 5
+    }
+   },
+   "k15_a0.10": {
+    "rate": 0.5,
+    "k": 15,
+    "pc": {
+     "cov": 0.7824561403508772,
+     "acc_full_all": 0.9403508771929824,
+     "acc_cert": 0.978409090909091,
+     "agree_cert": 0.9731677237491191,
+     "acc_imputed_abst": 0.5717948717948718,
+     "acc_imputed_all": 0.887719298245614,
+     "acc_conf_matched": 0.9552936340145642,
+     "acc_full_cert": 0.9773343904157858,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.8,
+     "acc_full_all": 0.9403508771929824,
+     "acc_cert": 0.9787932564330081,
+     "agree_cert": 0.9564744158532978,
+     "acc_imputed_abst": 0.5264069264069264,
+     "acc_imputed_all": 0.887719298245614,
+     "acc_conf_matched": 0.960905378666465,
+     "acc_full_cert": 0.9608222419402545,
+     "seeds": 5
+    }
+   }
+  },
+  "diabetes": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "pc": {
+     "cov": 0.8935064935064936,
+     "acc_full_all": 0.7454545454545455,
+     "acc_cert": 0.7564283310378848,
+     "agree_cert": 0.9647746173491129,
+     "acc_imputed_abst": 0.6473504273504274,
+     "acc_imputed_all": 0.7454545454545454,
+     "acc_conf_matched": 0.7684646567622043,
+     "acc_full_cert": 0.7564540577052711,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.9688311688311687,
+     "acc_full_all": 0.7454545454545455,
+     "acc_cert": 0.751156894951082,
+     "agree_cert": 0.9574269799328714,
+     "acc_imputed_abst": 0.8333333333333334,
+     "acc_imputed_all": 0.7454545454545454,
+     "acc_conf_matched": 0.7541419695779477,
+     "acc_full_cert": 0.7571612205547791,
+     "seeds": 5
+    }
+   },
+   "k2_a0.10": {
+    "rate": 0.3,
+    "k": 2,
+    "pc": {
+     "cov": 0.7974025974025974,
+     "acc_full_all": 0.7454545454545455,
+     "acc_cert": 0.7689075533217022,
+     "agree_cert": 0.9487776161173361,
+     "acc_imputed_abst": 0.5536373969877807,
+     "acc_imputed_all": 0.7298701298701299,
+     "acc_conf_matched": 0.7768062405129466,
+     "acc_full_cert": 0.7832945348273278,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.7766233766233767,
+     "acc_full_all": 0.7454545454545455,
+     "acc_cert": 0.7770898948358715,
+     "agree_cert": 0.9606584125580013,
+     "acc_imputed_abst": 0.5882872200263505,
+     "acc_imputed_all": 0.7298701298701299,
+     "acc_conf_matched": 0.7800709546315366,
+     "acc_full_cert": 0.7835440865977867,
+     "seeds": 5
+    }
+   },
+   "k4_a0.10": {
+    "rate": 0.5,
+    "k": 4,
+    "pc": {
+     "cov": 0.574025974025974,
+     "acc_full_all": 0.7454545454545455,
+     "acc_cert": 0.8067767295597484,
+     "agree_cert": 0.9176834381551362,
+     "acc_imputed_abst": 0.5670824162386892,
+     "acc_imputed_all": 0.7064935064935065,
+     "acc_conf_matched": 0.8194392033542977,
+     "acc_full_cert": 0.817101677148847,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.49610389610389605,
+     "acc_full_all": 0.7454545454545455,
+     "acc_cert": 0.8401228673287496,
+     "agree_cert": 0.9492201426024955,
+     "acc_imputed_abst": 0.5667243809384949,
+     "acc_imputed_all": 0.7064935064935065,
+     "acc_conf_matched": 0.8251496052966643,
+     "acc_full_cert": 0.8332824038706391,
+     "seeds": 5
+    }
+   }
+  },
+  "phoneme": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "pc": {
+     "cov": 0.9175600739371534,
+     "acc_full_all": 0.8136783733826247,
+     "acc_cert": 0.8070747193397994,
+     "agree_cert": 0.927103700526461,
+     "acc_imputed_abst": 0.3836826313943171,
+     "acc_imputed_all": 0.7722735674676524,
+     "acc_conf_matched": 0.7941794155509797,
+     "acc_full_cert": 0.8251862852459183,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.9138632162661737,
+     "acc_full_all": 0.8136783733826247,
+     "acc_cert": 0.8027833998300867,
+     "agree_cert": 0.9122124608728324,
+     "acc_imputed_abst": 0.4366968096218701,
+     "acc_imputed_all": 0.7722735674676524,
+     "acc_conf_matched": 0.7959707099101342,
+     "acc_full_cert": 0.8293155712543419,
+     "seeds": 5
+    }
+   },
+   "k2_a0.10": {
+    "rate": 0.5,
+    "k": 2,
+    "pc": {
+     "cov": 0.7863216266173751,
+     "acc_full_all": 0.8136783733826247,
+     "acc_cert": 0.8147300495733116,
+     "agree_cert": 0.9074031244299776,
+     "acc_imputed_abst": 0.5031453773720678,
+     "acc_imputed_all": 0.7482439926062845,
+     "acc_conf_matched": 0.7907066217869583,
+     "acc_full_cert": 0.8359320354452431,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.77634011090573,
+     "acc_full_all": 0.8136783733826247,
+     "acc_cert": 0.8127884975559276,
+     "agree_cert": 0.8895205811726731,
+     "acc_imputed_abst": 0.5224075273859274,
+     "acc_imputed_all": 0.7482439926062845,
+     "acc_conf_matched": 0.7950475040024703,
+     "acc_full_cert": 0.8357436913018701,
+     "seeds": 5
+    }
+   }
+  },
+  "ilpd": {
+   "k1_a0.10": {
+    "rate": 0.1,
+    "k": 1,
+    "pc": {
+     "cov": 0.9084745762711866,
+     "acc_full_all": 0.7152542372881355,
+     "acc_cert": 0.7205925925925926,
+     "agree_cert": 0.977979797979798,
+     "acc_imputed_abst": 0.33444444444444443,
+     "acc_imputed_all": 0.6847457627118644,
+     "acc_conf_matched": 0.7163636363636363,
+     "acc_full_cert": 0.7279326599326599,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.9593220338983052,
+     "acc_full_all": 0.7152542372881355,
+     "acc_cert": 0.696540113781493,
+     "agree_cert": 0.9682665737838152,
+     "acc_imputed_abst": 0.7,
+     "acc_imputed_all": 0.6847457627118644,
+     "acc_conf_matched": 0.699988389643562,
+     "acc_full_cert": 0.7139695808661326,
+     "seeds": 5
+    }
+   },
+   "k3_a0.10": {
+    "rate": 0.3,
+    "k": 3,
+    "pc": {
+     "cov": 0.6745762711864407,
+     "acc_full_all": 0.7152542372881355,
+     "acc_cert": 0.7862652310821647,
+     "agree_cert": 0.951796729840208,
+     "acc_imputed_abst": 0.4995823169965046,
+     "acc_imputed_all": 0.6881355932203389,
+     "acc_conf_matched": 0.8099316434899959,
+     "acc_full_cert": 0.7857096755266092,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.6983050847457627,
+     "acc_full_all": 0.7152542372881355,
+     "acc_cert": 0.791421052631579,
+     "agree_cert": 0.9412368421052631,
+     "acc_imputed_abst": 0.48628258210835346,
+     "acc_imputed_all": 0.6881355932203389,
+     "acc_conf_matched": 0.7943245614035088,
+     "acc_full_cert": 0.7736578947368421,
+     "seeds": 5
+    }
+   },
+   "k5_a0.10": {
+    "rate": 0.5,
+    "k": 5,
+    "pc": {
+     "cov": 0.43050847457627117,
+     "acc_full_all": 0.7152542372881355,
+     "acc_cert": 0.8459886218506908,
+     "agree_cert": 0.962962962962963,
+     "acc_imputed_abst": 0.5852927927927928,
+     "acc_imputed_all": 0.6983050847457626,
+     "acc_conf_matched": 0.8390920701265528,
+     "acc_full_cert": 0.8533960292580982,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.4542372881355933,
+     "acc_full_all": 0.7152542372881355,
+     "acc_cert": 0.8280774127832953,
+     "agree_cert": 0.9359791189202953,
+     "acc_imputed_abst": 0.5878975984782436,
+     "acc_imputed_all": 0.6983050847457626,
+     "acc_conf_matched": 0.8563840081487142,
+     "acc_full_cert": 0.8308097784568373,
+     "seeds": 5
+    }
+   }
+  },
+  "cylinder_bands": {
+   "k3_a0.10": {
+    "rate": 0.1,
+    "k": 3,
+    "pc": {
+     "cov": 0.9037037037037038,
+     "acc_full_all": 0.7703703703703703,
+     "acc_cert": 0.8080606155505681,
+     "agree_cert": 0.967827130852341,
+     "acc_imputed_abst": 0.43500000000000005,
+     "acc_imputed_all": 0.774074074074074,
+     "acc_conf_matched": 0.8085408076273988,
+     "acc_full_cert": 0.7918941489639334,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.8888888888888887,
+     "acc_full_all": 0.7703703703703703,
+     "acc_cert": 0.8224186876952835,
+     "agree_cert": 0.9755069186133017,
+     "acc_imputed_abst": 0.3842857142857143,
+     "acc_imputed_all": 0.774074074074074,
+     "acc_conf_matched": 0.8061981847939295,
+     "acc_full_cert": 0.8144362446064575,
+     "seeds": 5
+    }
+   },
+   "k11_a0.10": {
+    "rate": 0.3,
+    "k": 11,
+    "pc": {
+     "cov": 0.6518518518518519,
+     "acc_full_all": 0.7703703703703703,
+     "acc_cert": 0.8418836649742722,
+     "agree_cert": 0.9686534749034749,
+     "acc_imputed_abst": 0.5766589165310393,
+     "acc_imputed_all": 0.7518518518518519,
+     "acc_conf_matched": 0.8528032573098987,
+     "acc_full_cert": 0.8308717602123675,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.6481481481481481,
+     "acc_full_all": 0.7703703703703703,
+     "acc_cert": 0.8194088980621489,
+     "agree_cert": 0.95536521041165,
+     "acc_imputed_abst": 0.6273412698412698,
+     "acc_imputed_all": 0.7518518518518519,
+     "acc_conf_matched": 0.8558903795436305,
+     "acc_full_cert": 0.8287025570462102,
+     "seeds": 5
+    }
+   },
+   "k18_a0.10": {
+    "rate": 0.5,
+    "k": 18,
+    "pc": {
+     "cov": 0.4296296296296296,
+     "acc_full_all": 0.7703703703703703,
+     "acc_cert": 0.864344193817878,
+     "agree_cert": 0.9584021164021165,
+     "acc_imputed_abst": 0.58031779204193,
+     "acc_imputed_all": 0.7037037037037036,
+     "acc_conf_matched": 0.8806775271512113,
+     "acc_full_cert": 0.8868944583681426,
+     "seeds": 5
+    },
+    "marg": {
+     "cov": 0.4185185185185185,
+     "acc_full_all": 0.7703703703703703,
+     "acc_cert": 0.8838515406162465,
+     "agree_cert": 0.9708928571428572,
+     "acc_imputed_abst": 0.5689208918156285,
+     "acc_imputed_all": 0.7037037037037036,
+     "acc_conf_matched": 0.8856372549019607,
+     "acc_full_cert": 0.8901015406162465,
+     "seeds": 5
+    }
+   }
+  }
+ }
+}

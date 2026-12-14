@@ -1,0 +1,280 @@
+{
+  "_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "_datasets": [
+    "adult",
+    "spambase",
+    "heart_disease",
+    "credit",
+    "breast_cancer",
+    "diabetes",
+    "phoneme",
+    "ilpd",
+    "cylinder_bands"
+  ],
+  "_alphas": [
+    0.1,
+    0.2
+  ],
+  "_missing_rate": 0.1,
+  "_mask_mode": "mcar",
+  "datasets": {
+    "adult": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.9183623336745137,
+          "cert_error_rate": 0.0017604912998976457,
+          "cert_error_among_certified": 0.0019134497882395286
+        },
+        "marginal": {
+          "cert_coverage": 0.9363766632548618,
+          "cert_error_rate": 0.003316274309109519,
+          "cert_error_among_certified": 0.0035406552375031215
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.9363766632548618,
+          "cert_error_rate": 0.003316274309109519,
+          "cert_error_among_certified": 0.0035406552375031215
+        },
+        "marginal": {
+          "cert_coverage": 0.9363766632548618,
+          "cert_error_rate": 0.003316274309109519,
+          "cert_error_among_certified": 0.0035406552375031215
+        }
+      }
+    },
+    "spambase": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.8234273318872016,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.8967462039045554,
+          "cert_error_rate": 0.0013015184381778744,
+          "cert_error_among_certified": 0.0014611672771819473
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.8299349240780911,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.8967462039045554,
+          "cert_error_rate": 0.0013015184381778744,
+          "cert_error_among_certified": 0.0014611672771819473
+        }
+      }
+    },
+    "heart_disease": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.8387096774193548,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.8516129032258064,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.8451612903225806,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.8516129032258064,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      }
+    },
+    "credit": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.6080000000000001,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.7139999999999999,
+          "cert_error_rate": 0.004,
+          "cert_error_among_certified": 0.0056740442655935615
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.648,
+          "cert_error_rate": 0.002,
+          "cert_error_among_certified": 0.0032258064516129032
+        },
+        "marginal": {
+          "cert_coverage": 0.7139999999999999,
+          "cert_error_rate": 0.004,
+          "cert_error_among_certified": 0.0056740442655935615
+        }
+      }
+    },
+    "breast_cancer": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.8421052631578949,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.9368421052631579,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.8421052631578949,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.9368421052631579,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      }
+    },
+    "diabetes": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.7246753246753247,
+          "cert_error_rate": 0.0025974025974025974,
+          "cert_error_among_certified": 0.0038461538461538464
+        },
+        "marginal": {
+          "cert_coverage": 0.7714285714285715,
+          "cert_error_rate": 0.005194805194805195,
+          "cert_error_among_certified": 0.00696969696969697
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.7532467532467533,
+          "cert_error_rate": 0.005194805194805195,
+          "cert_error_among_certified": 0.007151979565772669
+        },
+        "marginal": {
+          "cert_coverage": 0.7714285714285715,
+          "cert_error_rate": 0.005194805194805195,
+          "cert_error_among_certified": 0.00696969696969697
+        }
+      }
+    },
+    "phoneme": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.6813308687615527,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.6839186691312384,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.6842883548983364,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.6839186691312384,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      }
+    },
+    "ilpd": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.7016949152542373,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.7694915254237289,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.7457627118644068,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.7694915254237289,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      }
+    },
+    "cylinder_bands": {
+      "alpha_0.1": {
+        "alpha": 0.1,
+        "conformal": {
+          "cert_coverage": 0.4814814814814815,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.7222222222222221,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      },
+      "alpha_0.2": {
+        "alpha": 0.2,
+        "conformal": {
+          "cert_coverage": 0.4814814814814815,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        },
+        "marginal": {
+          "cert_coverage": 0.7222222222222221,
+          "cert_error_rate": 0.0,
+          "cert_error_among_certified": 0.0
+        }
+      }
+    }
+  }
+}

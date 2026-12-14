@@ -1,0 +1,994 @@
+{
+ "_comment": "Every bibliography entry of the submission (paper/ecml/main.tex), confirmed against the primary source at source_url. scripts/check_references.py fails the build if an entry drifts from its record here. Add a record ONLY after confirming it at a primary source.",
+ "_verified_on": "2026-10-06",
+ "agarwal2021nam": {
+  "title": "Neural additive models: Interpretable machine learning with neural nets",
+  "authors": [
+   "R. Agarwal",
+   "L. Melnick",
+   "N. Frosst",
+   "X. Zhang",
+   "B. Lengerich",
+   "R. Caruana",
+   "G. E. Hinton"
+  ],
+  "year": 2021,
+  "venue": "NeurIPS 34:4699-4711",
+  "source_url": "https://proceedings.neurips.cc/paper/2021/hash/251bd0442dfcc53b5a761e050f8022b8-Abstract.html",
+  "verified_on": "2026-09-25"
+ },
+ "angelopoulos2021ltt": {
+  "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+  "authors": [
+   "A. N. Angelopoulos",
+   "S. Bates",
+   "E. J. Candes",
+   "M. I. Jordan",
+   "L. Lei"
+  ],
+  "year": 2025,
+  "venue": "Annals of Applied Statistics 19(2):1641-1662",
+  "source_url": "https://doi.org/10.1214/24-aoas1998",
+  "verified_on": "2026-09-30"
+ },
+ "bassan2025sst": {
+  "title": "Explain yourself, briefly! Self-explaining neural networks with concise sufficient reasons",
+  "authors": [
+   "S. Bassan",
+   "R. Eliav",
+   "S. Gur"
+  ],
+  "year": 2025,
+  "venue": "ICLR 2025",
+  "source_url": "https://arxiv.org/abs/2502.03391",
+  "verified_on": "2026-09-25"
+ },
+ "bassan2026": {
+  "title": "Provably explaining neural additive models",
+  "authors": [
+   "S. Bassan",
+   "Y. Y. Elboher",
+   "T. Ladner",
+   "V. Sahin",
+   "J. Kretinsky",
+   "M. Althoff",
+   "G. Katz"
+  ],
+  "year": 2026,
+  "venue": "ICLR 2026; arXiv:2602.17530",
+  "source_url": "https://arxiv.org/abs/2602.17530",
+  "verified_on": "2026-09-25"
+ },
+ "bates2021": {
+  "title": "Distribution-free, risk-controlling prediction sets",
+  "authors": [
+   "S. Bates",
+   "A. Angelopoulos",
+   "L. Lei",
+   "J. Malik",
+   "M. Jordan"
+  ],
+  "year": 2021,
+  "venue": "J. ACM 68(6):43",
+  "source_url": "https://doi.org/10.1145/3478535",
+  "verified_on": "2026-09-25"
+ },
+ "bauer1991": {
+  "title": "Multiple testing in clinical trials",
+  "authors": [
+   "P. Bauer"
+  ],
+  "year": 1991,
+  "venue": "Statistics in Medicine 10(6):871-890",
+  "source_url": "https://doi.org/10.1002/sim.4780100609",
+  "verified_on": "2026-09-25"
+ },
+ "blanc2021": {
+  "title": "Provably efficient, succinct, and precise explanations",
+  "authors": [
+   "G. Blanc",
+   "J. Lange",
+   "L.-Y. Tan"
+  ],
+  "year": 2021,
+  "venue": "NeurIPS 34:6129-6141",
+  "source_url": "https://proceedings.neurips.cc/paper/2021/hash/30d4e6422cd65c7913bc9ce62e078b79-Abstract.html",
+  "verified_on": "2026-09-25"
+ },
+ "bunel2018": {
+  "title": "A unified view of piecewise linear neural network verification",
+  "authors": [
+   "R. Bunel",
+   "I. Turkaslan",
+   "P. Torr",
+   "P. Kohli",
+   "P. K. Mudigonda"
+  ],
+  "year": 2018,
+  "venue": "NeurIPS 31",
+  "source_url": "https://proceedings.neurips.cc/paper/2018/hash/be53d253d6bc3258a8160556dda3e9b2-Abstract.html",
+  "verified_on": "2026-09-25"
+ },
+ "chen2016xgboost": {
+  "title": "XGBoost: A scalable tree boosting system",
+  "authors": [
+   "T. Chen",
+   "C. Guestrin"
+  ],
+  "year": 2016,
+  "venue": "KDD 2016:785-794",
+  "source_url": "https://doi.org/10.1145/2939672.2939785",
+  "verified_on": "2026-09-25"
+ },
+ "clopper1934": {
+  "title": "The use of confidence or fiducial limits illustrated in the case of the binomial",
+  "authors": [
+   "C. J. Clopper",
+   "E. S. Pearson"
+  ],
+  "year": 1934,
+  "venue": "Biometrika 26(4):404-413",
+  "source_url": "https://doi.org/10.1093/biomet/26.4.404",
+  "verified_on": "2026-09-25"
+ },
+ "covert2023": {
+  "title": "Learning to maximize mutual information for dynamic feature selection",
+  "authors": [
+   "I. C. Covert",
+   "W. Qiu",
+   "M. Lu",
+   "N. Y. Kim",
+   "N. J. White",
+   "S.-I. Lee"
+  ],
+  "year": 2023,
+  "venue": "ICML 2023, PMLR 202:6424-6447",
+  "source_url": "https://proceedings.mlr.press/v202/covert23a.html",
+  "verified_on": "2026-09-25"
+ },
+ "gowal2018": {
+  "title": "Scalable verified training for provably robust image classification",
+  "authors": [
+   "S. Gowal",
+   "K. Dvijotham",
+   "R. Stanforth",
+   "R. Bunel",
+   "C. Qin",
+   "J. Uesato",
+   "R. Arandjelovic",
+   "T. Mann",
+   "P. Kohli"
+  ],
+  "year": 2019,
+  "venue": "ICCV 2019, pp. 4841-4850 (arXiv:1810.12715 v4, earlier title \"On the effectiveness of interval bound propagation for training verifiably robust models\")",
+  "source_url": "https://doi.org/10.1109/ICCV.2019.00494",
+  "verified_on": "2026-09-30"
+ },
+ "hanada2018": {
+  "title": "Interval-based prediction uncertainty bound computation in learning with missing values",
+  "authors": [
+   "H. Hanada",
+   "T. Takada",
+   "J. Sakuma",
+   "I. Takeuchi"
+  ],
+  "year": 2018,
+  "venue": "arXiv:1803.00218",
+  "source_url": "https://arxiv.org/abs/1803.00218",
+  "verified_on": "2026-09-25"
+ },
+ "hastie1986gam": {
+  "title": "Generalized additive models",
+  "authors": [
+   "T. Hastie",
+   "R. Tibshirani"
+  ],
+  "year": 1986,
+  "venue": "Statistical Science 1(3):297-310",
+  "source_url": "https://doi.org/10.1214/ss/1177013604",
+  "verified_on": "2026-09-25"
+ },
+ "hu2026crc": {
+  "title": "Conformal robustness control: A new strategy for robust decision",
+  "authors": [
+   "Y. Hu",
+   "J. Tan",
+   "C. Zou",
+   "Y. Bao",
+   "H. Ren"
+  ],
+  "year": 2026,
+  "venue": "ICLR 2026 (oral)",
+  "source_url": "https://openreview.net/forum?id=bt4Ahpemmi",
+  "verified_on": "2026-09-25"
+ },
+ "izza2023": {
+  "title": "On computing probabilistic abductive explanations",
+  "authors": [
+   "Y. Izza",
+   "X. Huang",
+   "A. Ignatiev",
+   "N. Narodytska",
+   "M. C. Cooper",
+   "J. Marques-Silva"
+  ],
+  "year": 2023,
+  "venue": "IJAR 159:108939",
+  "source_url": "https://doi.org/10.1016/j.ijar.2023.108939",
+  "verified_on": "2026-09-25"
+ },
+ "jeary2024vrcp": {
+  "title": "Verifiably robust conformal prediction",
+  "authors": [
+   "L. Jeary",
+   "T. Kuipers",
+   "M. Hosseini",
+   "N. Paoletti"
+  ],
+  "year": 2024,
+  "venue": "NeurIPS 2024, 37:4295-4314",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0814a342597d65e0832fc7ec9b42c317-Abstract-Conference.html",
+  "verified_on": "2026-09-30"
+ },
+ "ke2017lightgbm": {
+  "title": "LightGBM: A highly efficient gradient boosting decision tree",
+  "authors": [
+   "G. Ke",
+   "Q. Meng",
+   "T. Finley",
+   "T. Wang",
+   "W. Chen",
+   "W. Ma",
+   "Q. Ye",
+   "T.-Y. Liu"
+  ],
+  "year": 2017,
+  "venue": "NeurIPS 30",
+  "source_url": "https://papers.nips.cc/paper/6907-lightgbm-a-highly-efficient-gradient-boosting-decision-tree",
+  "verified_on": "2026-09-25"
+ },
+ "lemorvan2020neumiss": {
+  "title": "NeuMiss networks: Differentiable programming for supervised learning with missing values",
+  "authors": [
+   "M. Le Morvan",
+   "J. Josse",
+   "T. Moreau",
+   "E. Scornet",
+   "G. Varoquaux"
+  ],
+  "year": 2020,
+  "venue": "NeurIPS 33:5980-5990",
+  "source_url": "https://proceedings.neurips.cc/paper/2020/hash/42ae1544956fbe6e09242e6cd752444c-Abstract.html",
+  "verified_on": "2026-09-25"
+ },
+ "lemorvan2021": {
+  "title": "What's a good imputation to predict with missing values?",
+  "authors": [
+   "M. Le Morvan",
+   "J. Josse",
+   "E. Scornet",
+   "G. Varoquaux"
+  ],
+  "year": 2021,
+  "venue": "NeurIPS 34:11530-11540",
+  "source_url": "https://proceedings.neurips.cc/paper/2021/hash/5fe8fdc79ce292c39c5f209d734b7206-Abstract.html",
+  "verified_on": "2026-09-25"
+ },
+ "lou2013ebm": {
+  "title": "Accurate intelligible models with pairwise interactions",
+  "authors": [
+   "Y. Lou",
+   "R. Caruana",
+   "J. Gehrke",
+   "G. Hooker"
+  ],
+  "year": 2013,
+  "venue": "KDD 2013:623-631",
+  "source_url": "https://doi.org/10.1145/2487575.2487579",
+  "verified_on": "2026-09-25"
+ },
+ "mctavish2024": {
+  "title": "Interpretable generalized additive models for datasets with missing values",
+  "authors": [
+   "H. McTavish",
+   "J. Donnelly",
+   "M. Seltzer",
+   "C. Rudin"
+  ],
+  "year": 2024,
+  "venue": "NeurIPS 2024, 37:11904-11945",
+  "source_url": "https://neurips.cc/virtual/2024/poster/93372",
+  "verified_on": "2026-09-30"
+ },
+ "nori2019interpretml": {
+  "title": "InterpretML: A unified framework for machine learning interpretability",
+  "authors": [
+   "H. Nori",
+   "S. Jenkins",
+   "P. Koch",
+   "R. Caruana"
+  ],
+  "year": 2019,
+  "venue": "arXiv:1909.09223",
+  "source_url": "https://arxiv.org/abs/1909.09223",
+  "verified_on": "2026-09-25"
+ },
+ "patel2024cpo": {
+  "title": "Conformal contextual robust optimization",
+  "authors": [
+   "Y. P. Patel",
+   "S. Rayan",
+   "A. Tewari"
+  ],
+  "year": 2024,
+  "venue": "AISTATS 2024, PMLR 238:2485-2493",
+  "source_url": "https://proceedings.mlr.press/v238/patel24a.html",
+  "verified_on": "2026-09-25"
+ },
+ "pedregosa2011sklearn": {
+  "title": "Scikit-learn: Machine learning in Python",
+  "authors": [
+   "F. Pedregosa",
+   "G. Varoquaux",
+   "A. Gramfort",
+   "V. Michel",
+   "B. Thirion",
+   "O. Grisel",
+   "M. Blondel",
+   "P. Prettenhofer",
+   "R. Weiss",
+   "V. Dubourg",
+   "J. Vanderplas",
+   "A. Passos",
+   "D. Cournapeau",
+   "M. Brucher",
+   "M. Perrot",
+   "E. Duchesnay"
+  ],
+  "year": 2011,
+  "venue": "JMLR 12(85):2825-2830",
+  "source_url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+  "verified_on": "2026-09-25"
+ },
+ "prokhorenkova2018catboost": {
+  "title": "CatBoost: Unbiased boosting with categorical features",
+  "authors": [
+   "L. Prokhorenkova",
+   "G. Gusev",
+   "A. Vorobev",
+   "A. V. Dorogush",
+   "A. Gulin"
+  ],
+  "year": 2018,
+  "venue": "NeurIPS 31",
+  "source_url": "https://arxiv.org/abs/1706.09516",
+  "verified_on": "2026-09-25"
+ },
+ "rubin1976": {
+  "title": "Inference and missing data",
+  "authors": [
+   "D. B. Rubin"
+  ],
+  "year": 1976,
+  "venue": "Biometrika 63(3):581-592",
+  "source_url": "https://doi.org/10.1093/biomet/63.3.581",
+  "verified_on": "2026-09-25"
+ },
+ "vanschoren2014openml": {
+  "title": "OpenML: Networked science in machine learning",
+  "authors": [
+   "J. Vanschoren",
+   "J. N. van Rijn",
+   "B. Bischl",
+   "L. Torgo"
+  ],
+  "year": 2014,
+  "venue": "SIGKDD Explorations 15(2):49-60",
+  "source_url": "https://doi.org/10.1145/2641190.2641198",
+  "verified_on": "2026-09-25"
+ },
+ "waldchen2021": {
+  "title": "The computational complexity of understanding binary classifier decisions",
+  "authors": [
+   "S. Waeldchen",
+   "J. Macdonald",
+   "S. Hauch",
+   "G. Kutyniok"
+  ],
+  "year": 2021,
+  "venue": "JAIR 70:351-387",
+  "source_url": "https://doi.org/10.1613/jair.1.12359",
+  "verified_on": "2026-09-25"
+ },
+ "zaffran2023": {
+  "title": "Conformal prediction with missing values",
+  "authors": [
+   "M. Zaffran",
+   "A. Dieuleveut",
+   "J. Josse",
+   "Y. Romano"
+  ],
+  "year": 2023,
+  "venue": "ICML 2023, PMLR 202:40578-40604",
+  "source_url": "https://proceedings.mlr.press/v202/zaffran23a.html",
+  "verified_on": "2026-09-25"
+ },
+ "zaffran2024": {
+  "title": "Predictive uncertainty quantification with missing covariates",
+  "authors": [
+   "M. Zaffran",
+   "J. Josse",
+   "Y. Romano",
+   "A. Dieuleveut"
+  ],
+  "year": 2024,
+  "venue": "arXiv:2405.15641 (preprint)",
+  "source_url": "https://arxiv.org/abs/2405.15641",
+  "verified_on": "2026-09-25"
+ },
+ "zhou2025icrc": {
+  "title": "Calibrating decision robustness via inverse conformal risk control",
+  "authors": [
+   "W. Zhou",
+   "S. Zhu"
+  ],
+  "year": 2026,
+  "venue": "ICML 2026, PMLR 306:166640-166661",
+  "source_url": "https://proceedings.mlr.press/v306/zhou26bv.html",
+  "verified_on": "2026-10-06"
+ },
+ "angelopoulos2024crc": {
+  "title": "Conformal risk control",
+  "authors": [
+   "A. N. Angelopoulos",
+   "S. Bates",
+   "A. Fisch",
+   "L. Lei",
+   "T. Schuster"
+  ],
+  "year": 2024,
+  "venue": "ICLR 2024; arXiv:2208.02814",
+  "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+  "verified_on": "2026-09-25"
+ },
+ "geifman2017sgr": {
+  "title": "Selective classification for deep neural networks",
+  "authors": [
+   "Y. Geifman",
+   "R. El-Yaniv"
+  ],
+  "year": 2017,
+  "venue": "NeurIPS 30",
+  "source_url": "https://papers.nips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html",
+  "verified_on": "2026-09-25"
+ },
+ "globerson2006nightmare": {
+  "title": "Nightmare at test time: Robust learning by feature deletion",
+  "authors": [
+   "A. Globerson",
+   "S. Roweis"
+  ],
+  "year": 2006,
+  "venue": "ICML 2006:353-360",
+  "source_url": "https://doi.org/10.1145/1143844.1143889",
+  "verified_on": "2026-09-25"
+ },
+ "karlas2020certain": {
+  "title": "Nearest neighbor classifiers over incomplete information: From certain answers to certain predictions",
+  "authors": [
+   "B. Karlas",
+   "P. Li",
+   "R. Wu",
+   "N. M. Gurel",
+   "X. Chu",
+   "W. Wu",
+   "C. Zhang"
+  ],
+  "year": 2021,
+  "venue": "PVLDB 14(3):255-267",
+  "source_url": "https://www.vldb.org/pvldb/vol14/p255-karlas.pdf",
+  "verified_on": "2026-09-25"
+ },
+ "park2020pac": {
+  "title": "PAC confidence sets for deep neural networks via calibrated prediction",
+  "authors": [
+   "S. Park",
+   "O. Bastani",
+   "N. Matni",
+   "I. Lee"
+  ],
+  "year": 2020,
+  "venue": "ICLR 2020; arXiv:2001.00106",
+  "source_url": "https://arxiv.org/abs/2001.00106",
+  "verified_on": "2026-09-25"
+ },
+ "zhu2024possible": {
+  "title": "Learning from uncertain data: From possible worlds to possible models",
+  "authors": [
+   "J. Zhu",
+   "S. Feng",
+   "B. Glavic",
+   "B. Salimi"
+  ],
+  "year": 2024,
+  "venue": "NeurIPS 37:106955-107002",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/c17fab1bcef325d0d30989c9bf506c0b-Bibtex.bib",
+  "verified_on": "2026-09-25"
+ },
+ "zaffalon2002credal": {
+  "title": "Exact credal treatment of missing data",
+  "authors": [
+   "M. Zaffalon"
+  ],
+  "year": 2002,
+  "venue": "Journal of Statistical Planning and Inference 105(1):105-122",
+  "source_url": "https://doi.org/10.1016/S0378-3758(01)00206-3",
+  "verified_on": "2026-09-26"
+ },
+ "corani2008ncc2": {
+  "title": "Learning reliable classifiers from small or incomplete data sets: The naive credal classifier 2",
+  "authors": [
+   "G. Corani",
+   "M. Zaffalon"
+  ],
+  "year": 2008,
+  "venue": "JMLR 9(20):581-621",
+  "source_url": "https://www.jmlr.org/papers/v9/corani08a.html",
+  "verified_on": "2026-09-26"
+ },
+ "choi2012sdp": {
+  "title": "Same-decision probability: A confidence measure for threshold-based decisions",
+  "authors": [
+   "A. Choi",
+   "Y. Xue",
+   "A. Darwiche"
+  ],
+  "year": 2012,
+  "venue": "International Journal of Approximate Reasoning 53(9):1415-1428",
+  "source_url": "https://doi.org/10.1016/j.ijar.2012.04.005",
+  "verified_on": "2026-09-26"
+ },
+ "bertsimas2021probabilistic": {
+  "title": "Probabilistic guarantees in robust optimization",
+  "authors": [
+   "D. Bertsimas",
+   "D. den Hertog",
+   "J. Pauphilet"
+  ],
+  "year": 2021,
+  "venue": "SIAM Journal on Optimization 31(4):2893-2920",
+  "source_url": "https://doi.org/10.1137/21M1390967",
+  "verified_on": "2026-09-26"
+ },
+ "dekel2008missing": {
+  "title": "Learning to classify with missing and corrupted features",
+  "authors": [
+   "O. Dekel",
+   "O. Shamir"
+  ],
+  "year": 2008,
+  "venue": "ICML 2008, pp. 216-223",
+  "source_url": "https://icml.cc/Conferences/2008/papers/202.pdf",
+  "verified_on": "2026-09-27"
+ },
+ "khosravi2019expect": {
+  "title": "What to expect of classifiers? Reasoning about logistic regression with missing features",
+  "authors": [
+   "P. Khosravi",
+   "Y. Liang",
+   "Y. Choi",
+   "G. Van den Broeck"
+  ],
+  "year": 2019,
+  "venue": "IJCAI 2019, pp. 2716-2724",
+  "source_url": "https://www.ijcai.org/proceedings/2019/377",
+  "verified_on": "2026-09-27"
+ },
+ "fan2025weightedmcv": {
+  "title": "Mask-conditional conformal prediction: Valid uncertainty for all missing data mechanisms",
+  "authors": [
+   "J. Fan",
+   "J. Park",
+   "T. P. T. Vo",
+   "N. J-B. Brunel"
+  ],
+  "year": 2026,
+  "venue": "AISTATS 2026, PMLR 300:3034-3042 (final version of arXiv:2512.14221)",
+  "source_url": "https://proceedings.mlr.press/v300/fan26a.html",
+  "verified_on": "2026-09-28"
+ },
+ "kong2025fairconformal": {
+  "title": "Fair conformal prediction for incomplete covariate data",
+  "authors": [
+   "J. Kong",
+   "Y. Liu",
+   "G. Yang",
+   "D. Zhong"
+  ],
+  "year": 2026,
+  "venue": "Statistics and Computing 36(1):23 (online 2025-11-19; volume 36 is 2026)",
+  "source_url": "https://doi.org/10.1007/s11222-025-10775-8",
+  "verified_on": "2026-09-27"
+ },
+ "burnett2026mvu": {
+  "title": "Missing value uncertainty: Could collecting missing values change the prediction?",
+  "authors": [
+   "D. J. Burnett",
+   "S. Ganguli",
+   "L. M. Kaplan",
+   "D. Upadhyay",
+   "D. I. Inouye"
+  ],
+  "year": 2026,
+  "venue": "TMLR, August 2026 (DBLP journals/tmlr/BurnettGKUI26)",
+  "source_url": "https://openreview.net/forum?id=BRWTS5e03Z",
+  "verified_on": "2026-09-28"
+ },
+ "stempfle2025avoid": {
+  "title": "Prediction models that learn to avoid missing values",
+  "authors": [
+   "L. Stempfle",
+   "A. Matsson",
+   "N. Mwai",
+   "F. D. Johansson"
+  ],
+  "year": 2025,
+  "venue": "ICML 2025, PMLR 267:56899-56919",
+  "source_url": "https://proceedings.mlr.press/v267/stempfle25a.html",
+  "verified_on": "2026-09-28"
+ },
+ "park2022pacshift": {
+  "title": "PAC prediction sets under covariate shift",
+  "authors": [
+   "S. Park",
+   "E. Dobriban",
+   "I. Lee",
+   "O. Bastani"
+  ],
+  "year": 2022,
+  "venue": "ICLR 2022",
+  "source_url": "https://arxiv.org/abs/2106.09848",
+  "verified_on": "2026-09-28"
+ },
+ "little1993pmm": {
+  "title": "Pattern-mixture models for multivariate incomplete data",
+  "authors": [
+   "R. J. A. Little"
+  ],
+  "year": 1993,
+  "venue": "JASA 88(421):125-134",
+  "source_url": "https://doi.org/10.1080/01621459.1993.10594302",
+  "verified_on": "2026-09-28"
+ },
+ "tchetgen2018ccmv": {
+  "title": "Discrete choice models for nonmonotone nonignorable missing data: Identification and inference",
+  "authors": [
+   "E. J. Tchetgen Tchetgen",
+   "L. Wang",
+   "B. Sun"
+  ],
+  "year": 2018,
+  "venue": "Statistica Sinica 28(4):2069-2088",
+  "source_url": "https://doi.org/10.5705/ss.202016.0325",
+  "verified_on": "2026-09-28"
+ },
+ "paul2025mrcrc": {
+  "title": "Multiply robust conformal risk control with coarsened data",
+  "authors": [
+   "M. Paul",
+   "A. K. Kuchibhotla",
+   "E. J. Tchetgen Tchetgen"
+  ],
+  "year": 2025,
+  "venue": "arXiv:2508.15489",
+  "source_url": "https://arxiv.org/abs/2508.15489",
+  "verified_on": "2026-09-28"
+ },
+ "tibshirani2019covshift": {
+  "title": "Conformal prediction under covariate shift",
+  "authors": [
+   "R. J. Tibshirani",
+   "R. Foygel Barber",
+   "E. J. Candès",
+   "A. Ramdas"
+  ],
+  "year": 2019,
+  "venue": "NeurIPS 32",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/8fb21ee7a2207526da55a679f0332de2-Abstract.html",
+  "verified_on": "2026-09-28"
+ },
+ "barber2023beyond": {
+  "title": "Conformal prediction beyond exchangeability",
+  "authors": [
+   "R. Foygel Barber",
+   "E. J. Candès",
+   "A. Ramdas",
+   "R. J. Tibshirani"
+  ],
+  "year": 2023,
+  "venue": "Ann. Statist. 51(2):816-845",
+  "source_url": "https://doi.org/10.1214/23-AOS2276",
+  "verified_on": "2026-09-28"
+ },
+ "lei2021counterfactual": {
+  "title": "Conformal inference of counterfactuals and individual treatment effects",
+  "authors": [
+   "L. Lei",
+   "E. J. Candès"
+  ],
+  "year": 2021,
+  "venue": "JRSSB 83(5):911-938",
+  "source_url": "https://doi.org/10.1111/rssb.12445",
+  "verified_on": "2026-09-28"
+ },
+ "qiu2023adaptive": {
+  "title": "Prediction sets adaptive to unknown covariate shift",
+  "authors": [
+   "H. Qiu",
+   "E. Dobriban",
+   "E. Tchetgen Tchetgen"
+  ],
+  "year": 2023,
+  "venue": "JRSSB 85(5):1680-1705",
+  "source_url": "https://doi.org/10.1093/jrsssb/qkad069",
+  "verified_on": "2026-09-28"
+ },
+ "vovk2005alrw": {
+  "title": "Algorithmic learning in a random world",
+  "authors": [
+   "V. Vovk",
+   "A. Gammerman",
+   "G. Shafer"
+  ],
+  "year": 2005,
+  "venue": "Springer, New York",
+  "source_url": "https://doi.org/10.1007/b106715",
+  "verified_on": "2026-09-28"
+ },
+ "gibbs2025conditional": {
+  "title": "Conformal prediction with conditional guarantees",
+  "authors": [
+   "I. Gibbs",
+   "J. J. Cherian",
+   "E. J. Candès"
+  ],
+  "year": 2025,
+  "venue": "JRSSB 87(4):1100-1126",
+  "source_url": "https://doi.org/10.1093/jrsssb/qkaf008",
+  "verified_on": "2026-09-28"
+ },
+ "yang2024doubly": {
+  "title": "Doubly robust calibration of prediction sets under covariate shift",
+  "authors": [
+   "Y. Yang",
+   "A. K. Kuchibhotla",
+   "E. Tchetgen Tchetgen"
+  ],
+  "year": 2024,
+  "venue": "JRSSB 86(4):943-965",
+  "source_url": "https://doi.org/10.1093/jrsssb/qkae009",
+  "verified_on": "2026-09-28"
+ },
+ "waudbysmith2024betting": {
+  "title": "Estimating means of bounded random variables by betting",
+  "authors": [
+   "I. Waudby-Smith",
+   "A. Ramdas"
+  ],
+  "year": 2024,
+  "venue": "JRSSB 86(1):1-27",
+  "source_url": "https://doi.org/10.1093/jrsssb/qkad009",
+  "verified_on": "2026-09-28"
+ },
+ "jung2023batch": {
+  "title": "Batch multivalid conformal prediction",
+  "authors": [
+   "C. Jung",
+   "G. Noarov",
+   "R. Ramalingam",
+   "A. Roth"
+  ],
+  "year": 2023,
+  "venue": "ICLR 2023",
+  "source_url": "https://openreview.net/forum?id=RIhrpkfjF4",
+  "verified_on": "2026-09-28"
+ },
+ "bastani2022multivalid": {
+  "title": "Practical adversarial multivalid conformal prediction",
+  "authors": [
+   "O. Bastani",
+   "V. Gupta",
+   "C. Jung",
+   "G. Noarov",
+   "R. Ramalingam",
+   "A. Roth"
+  ],
+  "year": 2022,
+  "venue": "NeurIPS 35:29362-29373",
+  "source_url": "https://doi.org/10.52202/068431-2129",
+  "verified_on": "2026-09-28"
+ },
+ "maurer2009bernstein": {
+  "title": "Empirical Bernstein bounds and sample-variance penalization",
+  "authors": [
+   "A. Maurer",
+   "M. Pontil"
+  ],
+  "year": 2009,
+  "venue": "COLT 2009",
+  "source_url": "https://arxiv.org/abs/0907.3740",
+  "verified_on": "2026-10-06"
+ },
+ "almeida2025hprc": {
+  "title": "High probability risk control under covariate shift",
+  "authors": [
+   "D. C. Almeida",
+   "J. Bravo",
+   "J. Bono",
+   "P. Bizarro",
+   "M. A. T. Figueiredo"
+  ],
+  "year": 2025,
+  "venue": "COPA 2025, PMLR 266:133-152",
+  "source_url": "https://proceedings.mlr.press/v266/almeida25a.html",
+  "verified_on": "2026-09-28"
+ },
+ "blot2025adaptive": {
+  "title": "Automatically adaptive conformal risk control",
+  "authors": [
+   "V. Blot",
+   "A. N. Angelopoulos",
+   "M. I. Jordan",
+   "N. J-B. Brunel"
+  ],
+  "year": 2025,
+  "venue": "AISTATS 2025, PMLR 258:19-27",
+  "source_url": "https://proceedings.mlr.press/v258/blot25a.html",
+  "verified_on": "2026-09-28"
+ },
+ "bretz2009graphical": {
+  "title": "A graphical approach to sequentially rejective multiple test procedures",
+  "authors": [
+   "F. Bretz",
+   "W. Maurer",
+   "W. Brannath",
+   "M. Posch"
+  ],
+  "year": 2009,
+  "venue": "Statistics in Medicine 28(4):586-604",
+  "source_url": "https://doi.org/10.1002/sim.3495",
+  "verified_on": "2026-10-16"
+ },
+ "dmitrienko2007gatekeeping": {
+  "title": "Gatekeeping procedures with clinical trial applications",
+  "authors": [
+   "A. Dmitrienko",
+   "A. C. Tamhane"
+  ],
+  "year": 2007,
+  "venue": "Pharmaceutical Statistics 6(3):171-180",
+  "source_url": "https://doi.org/10.1002/pst.291",
+  "verified_on": "2026-10-16"
+ },
+ "wiens2003fallback": {
+  "title": "A fixed sequence Bonferroni procedure for testing multiple endpoints",
+  "authors": [
+   "B. L. Wiens"
+  ],
+  "year": 2003,
+  "venue": "Pharmaceutical Statistics 2(3):211-215",
+  "source_url": "https://doi.org/10.1002/pst.64",
+  "verified_on": "2026-10-16"
+ },
+ "jin2023sensitivity": {
+  "title": "Sensitivity analysis of individual treatment effects: A robust conformal inference approach",
+  "authors": [
+   "Y. Jin",
+   "Z. Ren",
+   "E. J. Candès"
+  ],
+  "year": 2023,
+  "venue": "Proceedings of the National Academy of Sciences 120(6):e2214889120",
+  "source_url": "https://doi.org/10.1073/pnas.2214889120",
+  "verified_on": "2026-10-27"
+ },
+ "yin2024conformal": {
+  "title": "Conformal sensitivity analysis for individual treatment effects",
+  "authors": [
+   "M. Yin",
+   "C. Shi",
+   "Y. Wang",
+   "D. M. Blei"
+  ],
+  "year": 2024,
+  "venue": "Journal of the American Statistical Association 119(545):122-135",
+  "source_url": "https://doi.org/10.1080/01621459.2022.2102503",
+  "verified_on": "2026-10-27"
+ },
+ "baghi2026routecert": {
+  "title": "Conditional Validity for Adaptive Modality Acquisition: When the Policy Chooses Its Own Calibration Group",
+  "authors": [
+   "M. Baghi"
+  ],
+  "year": 2026,
+  "venue": "arXiv:2608.15520 (v3)",
+  "source_url": "https://arxiv.org/abs/2608.15520",
+  "verified_on": "2026-11-19",
+  "note": "title/author/date from the abs page; body claims (Prop. 2, Prop. S5, Cor. S3, Sec. 7 limitations) read in the v3 PDF"
+ },
+ "ringel2024early": {
+  "title": "Early Time Classification with Accumulated Accuracy Gap Control",
+  "authors": [
+   "L. Ringel",
+   "R. Cohen",
+   "D. Freedman",
+   "M. Elad",
+   "Y. Romano"
+  ],
+  "year": 2024,
+  "venue": "Proceedings of the 41st International Conference on Machine Learning, PMLR 235:42584-42600",
+  "source_url": "https://proceedings.mlr.press/v235/ringel24a.html",
+  "verified_on": "2026-11-19"
+ },
+ "siddappa2026remaining": {
+  "title": "Can the Remaining Answers Change the Prediction? Worst-Case Stability Checks for Personalized Rating Models",
+  "authors": [
+   "P. Siddappa",
+   "M. A. Raju",
+   "S. H. A. Amin",
+   "R. Ma"
+  ],
+  "year": 2026,
+  "venue": "arXiv:2611.11733",
+  "source_url": "https://arxiv.org/abs/2611.11733",
+  "verified_on": "2026-11-19",
+  "note": "abstract only"
+ },
+ "chow1970": {
+  "title": "On optimum recognition error and reject tradeoff",
+  "authors": [
+   "C. Chow"
+  ],
+  "year": 1970,
+  "venue": "IEEE Transactions on Information Theory 16(1):41-46",
+  "source_url": "https://doi.org/10.1109/TIT.1970.1054406",
+  "verified_on": "2026-11-30"
+ },
+ "maryhuard2022": {
+  "title": "Error rate control for classification rules in multiclass mixture models",
+  "authors": [
+   "T. Mary-Huard",
+   "V. Perduca",
+   "M.-L. Martin-Magniette",
+   "G. Blanchard"
+  ],
+  "year": 2022,
+  "venue": "The International Journal of Biostatistics 18(2):381-396 (online 2021-11-29)",
+  "source_url": "https://doi.org/10.1515/ijb-2020-0105",
+  "verified_on": "2026-11-30",
+  "note": "Prop. 1 (MNPR control) checked in arXiv:2109.14235"
+ },
+ "herbei2006": {
+  "title": "Classification with reject option",
+  "authors": [
+   "R. Herbei",
+   "M. H. Wegkamp"
+  ],
+  "year": 2006,
+  "venue": "Canadian Journal of Statistics 34(4):709-721",
+  "source_url": "https://doi.org/10.1002/cjs.5550340410",
+  "verified_on": "2026-11-30"
+ },
+ "franc2023": {
+  "title": "Optimal strategies for reject option classifiers",
+  "authors": [
+   "V. Franc",
+   "D. Prusa",
+   "V. Voracek"
+  ],
+  "year": 2023,
+  "venue": "Journal of Machine Learning Research 24(11):1-49",
+  "source_url": "https://jmlr.org/papers/v24/21-0048.html",
+  "verified_on": "2026-11-30"
+ }
+}
